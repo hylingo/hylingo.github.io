@@ -168,8 +168,11 @@ export const useAppStore = defineStore('app', () => {
     if (studyLang.value === lang) return
     // 切语言时落到一个安全的 cat
     let cat = currentCat.value
-    if (lang === 'en' && cat === 'kana') cat = 'articles'
-    if (lang === 'en' && cat === 'verbs') cat = 'nouns'
+    // alphabet 只有法语有；kana / verbs 只有日语有；dialogues 法语没有
+    if (lang !== 'fr' && cat === 'alphabet') cat = 'articles'
+    if (lang !== 'ja' && cat === 'kana') cat = lang === 'fr' ? 'alphabet' : 'articles'
+    if (lang !== 'ja' && cat === 'verbs') cat = 'nouns'
+    if (lang === 'fr' && cat === 'dialogues') cat = 'articles'
     await router.push({ name: 'list', params: { lang, cat } })
   }
 

@@ -144,11 +144,17 @@ function lcsLen(a: string, b: string): number {
   return curr[n]
 }
 
+/** 口述 / 听写比对用的归一化：法语按拉丁文字处理（小写、去标点空白），其余走日语规则 */
+function normSpeech(s: string): string {
+  if (store.studyLang === 'fr') return s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '')
+  return normalizeJpSpeech(s)
+}
+
 function calcScore(transcript: string, item: { word: string; reading: string }, alts: string[] = []): number {
-  const w = normalizeJpSpeech(item.word)
-  const r = normalizeJpSpeech(item.reading)
+  const w = normSpeech(item.word)
+  const r = normSpeech(item.reading)
   if (!w.length && !r.length) return 0
-  const base = [transcript, ...alts].map(normalizeJpSpeech).filter(Boolean)
+  const base = [transcript, ...alts].map(normSpeech).filter(Boolean)
   if (!base.length) return 0
   const candidates = [...base, ...base.flatMap((tr) => homophoneAliases(tr, r))]
   let best = 0
@@ -193,7 +199,7 @@ function editDistance(a: string, b: string): number {
 }
 
 function calcListenScore(input: string, item: { word: string; reading?: string }): number {
-  const norm = (s: string) => normalizeJpSpeech(s || '')
+  const norm = (s: string) => normSpeech(s || '')
   const a = norm(input)
   if (!a) return 0
   const w = norm(item.word)

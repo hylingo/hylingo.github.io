@@ -20,6 +20,7 @@ const store = useAppStore()
           <rp>)</rp>
         </ruby>
       </template>
+      <span v-else-if="store.studyLang === 'fr'" class="tracking-wide">Français</span>
       <span v-else class="tracking-wide">English Study</span>
     </h1>
     <span

@@ -96,7 +96,10 @@ export interface ArticleDialogue {
 export type ArticleItem = ArticleEssay | ArticleDialogue
 export type ModeKey = 'list' | 'practice' | 'stats'
 export type LangKey = 'zh' | 'en' | 'ja'
-export type StudyLang = 'ja' | 'en'
+/** 参与学习进度云同步的语言（Firebase 桶只有这两个） */
+export type SyncedLang = 'ja' | 'en'
+/** fr 的学习进度只存本机，不参与云同步 */
+export type StudyLang = SyncedLang | 'fr'
 
 /** 单日学习统计：useStats 写入、useFirebase 合并、StatsPanel 读取共用此结构。 */
 export interface DayStats {

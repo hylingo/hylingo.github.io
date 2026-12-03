@@ -7,6 +7,7 @@
  */
 import { ref, onUnmounted } from 'vue'
 import { pushSttDebug } from '@/utils/sttDebug'
+import { useAppStore } from '@/stores/app'
 
 type DoneCb = (text: string) => void
 
@@ -44,7 +45,7 @@ export function useLocalStt(endpointUrl: string) {
     // whisper.cpp server 要求字段名 file；response_format=json 是默认
     fd.append('file', blob, 'audio.webm')
     fd.append('response_format', 'json')
-    fd.append('language', 'ja')
+    fd.append('language', useAppStore().studyLang === 'fr' ? 'fr' : 'ja')
     fd.append('temperature', '0')
     const res = await fetch(endpointUrl, { method: 'POST', body: fd })
     if (!res.ok) throw new Error(`HTTP ${res.status}`)

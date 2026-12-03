@@ -11,27 +11,27 @@ const routes: RouteRecordRaw[] = [
     redirect: () => {
       const lang = safeGet(LS.STUDY_LANG) || 'ja'
       const last = safeGet(LS.LAST_PATH)
-      if (last && /^\/(ja|en)\//.test(last)) return last
+      if (last && /^\/(ja|en|fr)\//.test(last)) return last
       return `/${lang}/articles`
     },
   },
   {
-    path: '/:lang(ja|en)/stats',
+    path: '/:lang(ja|en|fr)/stats',
     name: 'stats',
     component: Empty,
   },
   {
-    path: '/:lang(ja|en)/:cat/practice/:articleId',
+    path: '/:lang(ja|en|fr)/:cat/practice/:articleId',
     name: 'practice-article',
     component: Empty,
   },
   {
-    path: '/:lang(ja|en)/:cat/practice',
+    path: '/:lang(ja|en|fr)/:cat/practice',
     name: 'practice',
     component: Empty,
   },
   {
-    path: '/:lang(ja|en)/:cat',
+    path: '/:lang(ja|en|fr)/:cat',
     name: 'list',
     component: Empty,
   },

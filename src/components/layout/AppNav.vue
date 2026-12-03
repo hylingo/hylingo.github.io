@@ -65,6 +65,11 @@ const navItems = [
         <rect width="300" height="200" rx="6" fill="#ffffff" />
         <circle cx="150" cy="100" r="60" fill="#bc002d" />
       </svg>
+      <svg v-else-if="store.studyLang === 'fr'" viewBox="0 0 300 200" class="nav-flag-svg">
+        <rect width="300" height="200" rx="6" fill="#ffffff" />
+        <rect width="100" height="200" fill="#0055a4" />
+        <rect x="200" width="100" height="200" fill="#ef4135" />
+      </svg>
       <svg v-else viewBox="0 0 300 200" class="nav-flag-svg">
         <rect width="300" height="200" fill="#012169" rx="6" />
         <path d="M0,0 L300,200 M300,0 L0,200" stroke="#ffffff" stroke-width="40" />

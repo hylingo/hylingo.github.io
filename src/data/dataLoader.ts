@@ -23,10 +23,10 @@ function base(): string {
   return import.meta.env.BASE_URL
 }
 
-/** 抓 nouns + verbs（学习语言决定文件路径；en 没有 verbs，返回空数组） */
+/** 抓 nouns + verbs（学习语言决定文件路径；en / fr 没有 verbs，返回空数组） */
 export async function fetchVocabBundle(lang: StudyLang): Promise<VocabBundle> {
   const ja = lang === 'ja'
-  const nounPath = ja ? 'data/nouns.json' : 'data/en_nouns.json'
+  const nounPath = ja ? 'data/nouns.json' : `data/${lang}_nouns.json`
   const verbPath = ja ? 'data/verbs.json' : ''
 
   const [nouns, verbsRes] = await Promise.all([
@@ -44,8 +44,7 @@ export async function fetchVocabBundle(lang: StudyLang): Promise<VocabBundle> {
 
 /** 抓 articles + grammar；grammar 失败时降级为空表，不影响 articles */
 export async function fetchArticleBundle(lang: StudyLang): Promise<ArticleBundle> {
-  const ja = lang === 'ja'
-  const artPath = ja ? 'data/ja_articles.json' : 'data/en_articles.json'
+  const artPath = `data/${lang}_articles.json`
 
   const [articlesData, grammarData] = await Promise.all([
     fetch(`${base()}${artPath}`).then((r) => r.json()),

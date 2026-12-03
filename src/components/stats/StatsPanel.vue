@@ -17,6 +17,7 @@ const store = useAppStore()
 const studyLangs = [
   { key: 'ja' as const, icon: 'JP', label: '日本語' },
   { key: 'en' as const, icon: 'EN', label: 'English' },
+  { key: 'fr' as const, icon: 'FR', label: 'Français' },
 ]
 
 const uiLangs = [
@@ -95,7 +96,7 @@ function resetStats() {
     <div class="theme-card mt-4 p-4 flex items-center justify-between">
       <div>
         <div class="text-sm font-semibold">学习语言</div>
-        <div class="text-xs opacity-75">{{ store.studyLang === 'ja' ? 'JP 日本語' : 'EN English' }}</div>
+        <div class="text-xs opacity-75">{{ store.studyLang === 'ja' ? 'JP 日本語' : store.studyLang === 'fr' ? 'FR Français' : 'EN English' }}</div>
       </div>
       <div class="study-lang-toggle">
         <button
@@ -206,6 +207,16 @@ function resetStats() {
       </div>
     </div>
     </template>
+    <!-- 法语语料署名（CC BY / BY-SA / BY-NC 要求注明来源） -->
+    <div
+      v-if="store.studyLang === 'fr'"
+      class="text-[11px] leading-relaxed text-[var(--text-secondary)] opacity-70 mt-6 px-1"
+    >
+      法语语料来源：句子与录音 Tatoeba（文本 CC BY 2.0 FR；录音 CC BY-SA 4.0 / CC BY-NC 4.0，朗读者
+      vlecomte、Phoenix、Aiji、sacredceltic、Adrien_FR）；单词释义与发音 Wiktionary、Lingua Libre（CC BY-SA 4.0）；
+      词频 Lexique 3.83（CC BY-SA 4.0）。仅供个人非商业学习使用，详见 docs/fr-data-sources.md。
+    </div>
+
     <div class="text-center text-[11px] text-[var(--text-secondary)] opacity-50 mt-6 pb-2 select-none">v{{ APP_VERSION }}</div>
     <!-- note: 仅末位递增，例 1.0.1 → 1.0.2 -->
   </div>

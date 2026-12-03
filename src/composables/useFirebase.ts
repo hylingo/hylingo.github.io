@@ -12,7 +12,7 @@ import {
   SYNCED_CLOUD_KEYS,
   type LangBundle,
 } from '@/learning/learnStorage'
-import type { StudyLang, StatsMap, DayStats } from '@/types'
+import type { SyncedLang, StatsMap, DayStats } from '@/types'
 import { safeSet, safeRemove, safeGetNumber } from '@/storage/safeLS'
 import { LS } from '@/storage/keys'
 import { readPracticeSlot, writePracticeSlot } from '@/storage/practiceSlot'
@@ -77,8 +77,8 @@ function asFullBundle(partial: Partial<LangBundle> | undefined | null): LangBund
 }
 
 /** 只认 schemaVersion:2 + langs；其余形状视为空桶 */
-function parseCloudLangs(cloud: unknown): Record<StudyLang, LangBundle> {
-  const blank = (): Record<StudyLang, LangBundle> => ({ ja: emptyBundle(), en: emptyBundle() })
+function parseCloudLangs(cloud: unknown): Record<SyncedLang, LangBundle> {
+  const blank = (): Record<SyncedLang, LangBundle> => ({ ja: emptyBundle(), en: emptyBundle() })
   if (!cloud || typeof cloud !== 'object' || Array.isArray(cloud)) {
     return blank()
   }
@@ -193,7 +193,7 @@ function langBundleHasAny(b: LangBundle): boolean {
   return false
 }
 
-function readBothBundlesFromLS(): Record<StudyLang, LangBundle> {
+function readBothBundlesFromLS(): Record<SyncedLang, LangBundle> {
   return {
     ja: readLangBundle('ja'),
     en: readLangBundle('en'),

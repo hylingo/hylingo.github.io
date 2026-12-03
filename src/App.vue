@@ -23,6 +23,8 @@ const StatsPanel = defineAsyncComponent({
 })
 import LoopBar from '@/components/loop/LoopBar.vue'
 import KanaGrid from '@/components/kana/KanaGrid.vue'
+import FrenchAlphabet from '@/components/french/FrenchAlphabet.vue'
+import FrenchCardTest from '@/components/french/FrenchCardTest.vue'
 import ArticlesPanel from '@/components/articles/ArticlesPanel.vue'
 import ToastStack from '@/components/common/ToastStack.vue'
 import SttDebugOverlay from '@/components/common/SttDebugOverlay.vue'
@@ -133,7 +135,8 @@ onMounted(async () => {
         v-show="store.currentMode === 'list'"
         class="w-full min-w-0 md:max-w-[800px] md:mx-auto"
       >
-        <KanaGrid v-if="store.currentCat === 'kana'" />
+        <FrenchAlphabet v-if="store.currentCat === 'alphabet'" />
+        <KanaGrid v-else-if="store.currentCat === 'kana'" />
         <ArticlesPanel
           v-else-if="store.currentCat === 'articles' || store.currentCat === 'dialogues'"
           :key="store.currentCat"
@@ -150,7 +153,8 @@ onMounted(async () => {
         </template>
       </div>
       <div v-if="store.currentMode === 'practice'" class="px-4 pb-5 md:px-10 md:max-w-[800px] md:mx-auto">
-        <PracticePanel />
+        <FrenchCardTest v-if="store.currentCat === 'alphabet'" />
+        <PracticePanel v-else />
       </div>
       <div v-if="store.currentMode === 'stats'" class="px-4 pb-5 md:px-10 md:max-w-[800px] md:mx-auto">
         <StatsPanel />

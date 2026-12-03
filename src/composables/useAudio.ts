@@ -1,6 +1,8 @@
 import { ref } from 'vue'
 import { recordListenTime } from './useStats'
 import { SILENT_KEEPALIVE_WAV, getGapWavUri } from '@/utils/silentWavGap'
+import { safeGet } from '@/storage/safeLS'
+import { LS } from '@/storage/keys'
 
 // Single persistent Audio element — essential on iOS to avoid exhausting audio channels
 const audioEl = new Audio()
@@ -30,10 +32,11 @@ export function playMainTrack(src: string, onBothFailed?: () => void): void {
   })
 }
 
-export function speakTTS(text: string) {
+/** 无音频文件时的浏览器朗读兜底；未指定 lang 时按当前学习语言（法语 fr-FR，其余沿用 ja-JP） */
+export function speakTTS(text: string, lang?: string) {
   speechSynthesis.cancel()
   const u = new SpeechSynthesisUtterance(text)
-  u.lang = 'ja-JP'
+  u.lang = lang ?? (safeGet(LS.STUDY_LANG) === 'fr' ? 'fr-FR' : 'ja-JP')
   u.rate = 0.8
   speechSynthesis.speak(u)
 }

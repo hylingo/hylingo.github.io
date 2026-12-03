@@ -19,9 +19,9 @@ const masteredItems = computed<MasteredItem[]>(() => {
   store.studyLang
   const result: MasteredItem[] = []
   const categories =
-    store.studyLang === 'en'
-      ? (['nouns'] as const)
-      : (['nouns', 'verbs', 'kana'] as const)
+    store.studyLang === 'ja'
+      ? (['nouns', 'verbs', 'kana'] as const)
+      : (['nouns'] as const)
   for (const cat of categories) {
     for (const it of store.data[cat]) {
       if (hasMasteryQuizPassed(cat, it.id)) {

@@ -142,7 +142,8 @@ export function writeArticlePrefRaw(lang: StudyLang, id: keyof typeof LEARN_ARTI
 
 /** 清除 learn_* 学习数据（不含 jp_user_id / jp_lang / 主题等） */
 export function clearAllLearnProgressLocal() {
-  for (const lang of STUDY_LANGS) {
+  // fr 不参与云同步（不在 STUDY_LANGS 里），但重置时本地进度一并清掉
+  for (const lang of [...STUDY_LANGS, 'fr'] as StudyLang[]) {
     for (const ck of SYNCED_CLOUD_KEYS) {
       safeRemove(learnLocalStorageKey(lang, ck))
     }

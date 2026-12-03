@@ -31,7 +31,8 @@ const articleVoiceMale = ref(false)
 let inited = false
 
 function initFromCurrentLang() {
-  singleMode.value = readBool('mode', false)
+  // 法语的「短文」是互不相关的句子组，默认逐句显示而不是拼成段落
+  singleMode.value = readBool('mode', useAppStore().studyLang === 'fr')
   showTranslation.value = readBool('show_zh', true)
   showReading.value = readBool('show_reading', true)
   articleVoiceMale.value = readVoiceMale()

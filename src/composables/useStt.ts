@@ -9,6 +9,7 @@
  */
 import { ref, onUnmounted } from 'vue'
 import { pushSttDebug } from '@/utils/sttDebug'
+import { useAppStore } from '@/stores/app'
 
 type SpeechRecCtor = new () => SpeechRecognition
 
@@ -79,7 +80,7 @@ export function useStt() {
     const Ctor = getCtor()
     if (!Ctor) return
     const r = new Ctor()
-    r.lang = 'ja-JP'
+    r.lang = useAppStore().studyLang === 'fr' ? 'fr-FR' : 'ja-JP'
     r.continuous = !IS_ANDROID
     r.interimResults = true
     rec = r

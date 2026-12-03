@@ -35,6 +35,14 @@ const categories = computed(() => {
   if (store.studyLang === 'ja') {
     return [...base, { key: 'kana' as const, labelKey: 'catKana' as const, count: '' }]
   }
+  if (store.studyLang === 'fr') {
+    // 法语：句子（按组存成短文）/ 单词 / 字母，没有对话
+    return [
+      { key: 'articles' as const, labelKey: 'catSentences' as const, count: String(essayCount.value) },
+      base[2],
+      { key: 'alphabet' as const, labelKey: 'frAlphabet' as const, count: '' },
+    ]
+  }
   return [...base]
 })
 
