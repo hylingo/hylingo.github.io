@@ -21,6 +21,11 @@
   - 真人录音：[Lingua Libre](https://lingualibre.org/)（Wikimedia Commons，CC BY-SA 4.0），文件名形如 `LL-Q150 (fra)-<朗读者>-<词>.wav`。
   - 暂无真人录音或尚未下载到的词：Edge TTS（fr-FR-DeniseNeural）合成。
 
-## 字母与拼读规则（`src/data/french.ts`）
+## 字母、数字与拼读规则（`src/data/french.ts`）
 
-手工整理，发音使用浏览器内置法语语音。
+手工整理。
+
+- 26 个字母、数字 1–100 的发音（`public/audio/fr/letters/`、`public/audio/fr/numbers/`）：
+  从本人下载的短视频中截取的真人录音，**原作者与许可不明**，不属于上面的公开语料，仅供个人学习；
+  公开发布前需确认授权或换成有许可的录音。
+- 变音符号、拼读规则：发音使用浏览器内置法语语音。

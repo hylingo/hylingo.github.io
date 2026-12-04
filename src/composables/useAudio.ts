@@ -70,6 +70,11 @@ export function speakWithExample(word: string, audio?: string) {
   playSimple(audioPath(audio), (d) => recordListenTime(d))
 }
 
+/** 播放随站点发布的本地录音（public/audio/ 下的相对路径），如法语字母、数字 */
+export function playLocalAudio(path: string) {
+  playSimple(`${import.meta.env.BASE_URL}audio/${path}`)
+}
+
 /** 播放例句音频（单次） */
 export function playExampleAudio(audioFile: string) {
   audioEl.onended = () => {

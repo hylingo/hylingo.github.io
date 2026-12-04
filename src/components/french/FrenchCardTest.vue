@@ -1,13 +1,13 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import { speakTTS } from '@/composables/useAudio'
+import { playLocalAudio, speakTTS } from '@/composables/useAudio'
 import { useLang } from '@/i18n'
-import { FRENCH_ALL, type FrenchItem } from '@/data/french'
+import { FRENCH_CARDS, type FrenchItem } from '@/data/french'
 
 const { t } = useLang()
 
 function shuffled(): FrenchItem[] {
-  const arr = [...FRENCH_ALL]
+  const arr = [...FRENCH_CARDS]
   for (let i = arr.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
     ;[arr[i], arr[j]] = [arr[j], arr[i]]
@@ -17,19 +17,18 @@ function shuffled(): FrenchItem[] {
 
 const deck = ref<FrenchItem[]>(shuffled())
 const index = ref(0)
-const revealed = ref(false)
 
 const current = computed(() => deck.value[index.value])
 
-/** 点卡片：未翻开则翻开并朗读；已翻开则再读一遍 */
+/** 点卡片：播放录音核对自己的读法；卡片上只显示字母 / 数字 */
 function onCardClick() {
-  revealed.value = true
-  speakTTS(current.value.say, 'fr-FR')
+  const item = current.value
+  if (item.audio) playLocalAudio(item.audio)
+  else speakTTS(item.say, 'fr-FR')
 }
 
 /** 下一张；抽完后重新洗牌 */
 function next() {
-  revealed.value = false
   if (index.value + 1 < deck.value.length) {
     index.value++
   } else {
@@ -46,12 +45,7 @@ function next() {
       class="theme-card w-full min-h-[260px] p-6 flex flex-col items-center justify-center cursor-pointer transition-all duration-150 active:scale-[0.99]"
       @click="onCardClick"
     >
-      <span class="text-4xl font-bold text-center leading-tight">{{ current.char }}</span>
-      <template v-if="revealed">
-        <span class="mt-4 text-xl" style="color: var(--primary)">{{ current.hint }}</span>
-        <span v-if="current.example" class="mt-2 text-lg">{{ current.example }}</span>
-      </template>
-      <span v-else class="mt-4 text-[13px] theme-muted">{{ t('showAnswer') }}</span>
+      <span class="text-6xl font-bold text-center leading-tight">{{ current.char }}</span>
     </button>
 
     <div class="mt-4 flex items-center justify-between">

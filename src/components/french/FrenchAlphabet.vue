@@ -1,17 +1,18 @@
 <script setup lang="ts">
 import { ref } from 'vue'
-import { speakTTS } from '@/composables/useAudio'
+import { playLocalAudio, speakTTS } from '@/composables/useAudio'
 import { useLang } from '@/i18n'
-import { FRENCH_LETTERS, FRENCH_ACCENTS, FRENCH_RULES, type FrenchItem } from '@/data/french'
+import { FRENCH_LETTERS, FRENCH_ACCENTS, FRENCH_NUMBERS, FRENCH_RULES, type FrenchItem } from '@/data/french'
 
 const { t } = useLang()
 
-const tab = ref<'letters' | 'rules'>('letters')
+const tab = ref<'letters' | 'numbers' | 'rules'>('letters')
 const activeChar = ref('')
 
 function play(item: FrenchItem) {
   activeChar.value = item.char
-  speakTTS(item.say, 'fr-FR')
+  if (item.audio) playLocalAudio(item.audio)
+  else speakTTS(item.say, 'fr-FR')
   setTimeout(() => { activeChar.value = '' }, 800)
 }
 </script>
@@ -25,6 +26,11 @@ function play(item: FrenchItem) {
         :class="tab === 'letters' ? 'border-2 kana-tab-pill--active' : 'border-2 border-[var(--border)] bg-transparent theme-muted'"
         @click="tab = 'letters'"
       >{{ t('frLetters') }}</button>
+      <button
+        class="px-5 py-[7px] rounded-full text-[13px] font-medium cursor-pointer transition-all duration-300"
+        :class="tab === 'numbers' ? 'border-2 kana-tab-pill--active' : 'border-2 border-[var(--border)] bg-transparent theme-muted'"
+        @click="tab = 'numbers'"
+      >{{ t('frNumbers') }}</button>
       <button
         class="px-5 py-[7px] rounded-full text-[13px] font-medium cursor-pointer transition-all duration-300"
         :class="tab === 'rules' ? 'border-2 kana-tab-pill--active' : 'border-2 border-[var(--border)] bg-transparent theme-muted'"
@@ -58,6 +64,21 @@ function play(item: FrenchItem) {
         </button>
       </div>
     </template>
+
+    <!-- 数字 1–100 -->
+    <div v-else-if="tab === 'numbers'" class="grid grid-cols-5 gap-1">
+      <button
+        v-for="item in FRENCH_NUMBERS"
+        :key="item.char"
+        class="aspect-square rounded-xl flex items-center justify-center cursor-pointer transition-all duration-150 active:scale-95"
+        :class="activeChar === item.char
+          ? 'btn-grad-primary btn-grad-primary--borderless text-white shadow-md'
+          : 'kana-cell theme-text'"
+        @click="play(item)"
+      >
+        <span class="text-xl font-bold leading-none">{{ item.char }}</span>
+      </button>
+    </div>
 
     <!-- 拼读规则 -->
     <div v-else class="space-y-1">

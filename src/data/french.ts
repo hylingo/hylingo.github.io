@@ -1,5 +1,5 @@
 /**
- * 法语静态数据：26 字母 + 变音符号 + 拼读规则。
+ * 法语静态数据：26 字母 + 数字 1–100 + 变音符号 + 拼读规则。
  * 只用于「听」页表格与「练」页随机卡片，不参与 SRS / 云同步。
  */
 
@@ -12,10 +12,12 @@ export interface FrenchItem {
   example?: string
   /** 交给浏览器朗读的文本：字母读名称，其余读例词 */
   say: string
+  /** 真人录音（public/audio/ 下的相对路径）；有则播放录音，不走浏览器朗读 */
+  audio?: string
 }
 
 function letter(char: string, name: string): FrenchItem {
-  return { char, hint: name, say: name }
+  return { char, hint: name, say: name, audio: `fr/letters/${char[0].toLowerCase()}.mp3` }
 }
 
 function sound(char: string, ipa: string, example: string): FrenchItem {
@@ -96,8 +98,14 @@ export const FRENCH_RULES: FrenchItem[] = [
   sound('-d / -s / -t / -x', '∅', 'petit'),
 ]
 
-export const FRENCH_ALL: FrenchItem[] = [
+/** 数字 1–100：只显示数字本身，发音用录音 */
+export const FRENCH_NUMBERS: FrenchItem[] = Array.from({ length: 100 }, (_, i) => {
+  const n = String(i + 1)
+  return { char: n, hint: '', say: n, audio: `fr/numbers/${n}.mp3` }
+})
+
+/** 「练」页随机卡片：只考字母和数字 */
+export const FRENCH_CARDS: FrenchItem[] = [
   ...FRENCH_LETTERS,
-  ...FRENCH_ACCENTS,
-  ...FRENCH_RULES,
+  ...FRENCH_NUMBERS,
 ]
