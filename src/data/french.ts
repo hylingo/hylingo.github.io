@@ -12,12 +12,18 @@ export interface FrenchItem {
   example?: string
   /** 交给浏览器朗读的文本：字母读名称，其余读例词 */
   say: string
-  /** 真人录音（public/audio/ 下的相对路径）；有则播放录音，不走浏览器朗读 */
-  audio?: string
+  /** 数字的法语写法，如 21 → vingt et un（只有数字有） */
+  word?: string
+  /** 真人录音（public/audio/ 下的相对路径），按声音序号排列；有则播放录音，不走浏览器朗读 */
+  audio?: string[]
 }
 
+/** 录音的声音数量：字母 3 种都有；数字 1–100 只有声音 1，1–20 有声音 2，1–10 有声音 3 */
+export const FRENCH_VOICE_COUNT = 3
+
 function letter(char: string, name: string): FrenchItem {
-  return { char, hint: name, say: name, audio: `fr/letters/${char[0].toLowerCase()}.mp3` }
+  const file = `${char[0].toLowerCase()}.mp3`
+  return { char, hint: name, say: name, audio: [1, 2, 3].map(v => `fr/letters/${v}/${file}`) }
 }
 
 function sound(char: string, ipa: string, example: string): FrenchItem {
@@ -98,14 +104,33 @@ export const FRENCH_RULES: FrenchItem[] = [
   sound('-d / -s / -t / -x', '∅', 'petit'),
 ]
 
-/** 数字 1–100：只显示数字本身，发音用录音 */
-export const FRENCH_NUMBERS: FrenchItem[] = Array.from({ length: 100 }, (_, i) => {
-  const n = String(i + 1)
-  return { char: n, hint: '', say: n, audio: `fr/numbers/${n}.mp3` }
-})
-
-/** 「练」页随机卡片：只考字母和数字 */
-export const FRENCH_CARDS: FrenchItem[] = [
-  ...FRENCH_LETTERS,
-  ...FRENCH_NUMBERS,
+const FR_UNITS = [
+  '', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six', 'sept', 'huit', 'neuf', 'dix',
+  'onze', 'douze', 'treize', 'quatorze', 'quinze', 'seize', 'dix-sept', 'dix-huit', 'dix-neuf',
 ]
+const FR_TENS: Record<number, string> = {
+  20: 'vingt', 30: 'trente', 40: 'quarante', 50: 'cinquante', 60: 'soixante',
+}
+
+/** 1–100 的法语写法（法国本土说法：soixante-dix、quatre-vingts） */
+export function frenchNumberWord(n: number): string {
+  if (n === 100) return 'cent'
+  if (n < 20) return FR_UNITS[n]
+  if (n < 70) {
+    const tens = FR_TENS[Math.floor(n / 10) * 10]
+    const unit = n % 10
+    if (unit === 0) return tens
+    return unit === 1 ? `${tens} et un` : `${tens}-${FR_UNITS[unit]}`
+  }
+  if (n < 80) return n === 71 ? 'soixante et onze' : `soixante-${FR_UNITS[n - 60]}`
+  if (n === 80) return 'quatre-vingts'
+  return `quatre-vingt-${FR_UNITS[n - 80]}`
+}
+
+/** 数字 1–100：发音用录音，写法由 frenchNumberWord 生成 */
+export const FRENCH_NUMBERS: FrenchItem[] = Array.from({ length: 100 }, (_, i) => {
+  const n = i + 1
+  const voices = n <= 10 ? [1, 2, 3] : n <= 20 ? [1, 2] : [1]
+  const word = frenchNumberWord(n)
+  return { char: String(n), hint: '', word, say: word, audio: voices.map(v => `fr/numbers/${v}/${n}.mp3`) }
+})

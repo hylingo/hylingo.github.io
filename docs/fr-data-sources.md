@@ -14,7 +14,11 @@
 
 ## 单词（`public/data/fr_nouns.json`，音频 `fr/w<id>.mp3`）
 
-- 词频与选词：[Lexique 3.83](http://www.lexique.org/)（CC BY-SA 4.0），按电影字幕 + 书籍词频取前 5,000 个词元。
+- 词频与选词：[Lexique 3.83](http://www.lexique.org/)（CC BY-SA 4.0），原先按电影字幕 + 书籍词频取前 5,000 个词元；
+  现在只保留其中约 740 个日常生活用词，按 15 个主题手工挑选并排序
+  （基础常用、问候寒暄、数字时间、人与家庭、身体健康、饮食餐厅、住家用品、城市出行、购物、
+  学校教育、工作职场、天气自然、兴趣娱乐、常用动词、形容描述），主题写在每个词的 `topic` 字段。
+  词的 id、释义、音标、音频沿用原 5,000 词表；原表里没有的词（如 septembre、musée、euro）未收录。
 - 释义、音标：英文 Wiktionary，经 [kaikki.org / wiktextract](https://kaikki.org/dictionary/French/) 提取（CC BY-SA 4.0）。
   释义为英文；中文 Wiktionary 的法语释义质量不稳定，没有采用。最高频的二十几个虚词释义为手工简化。
 - 音频：
@@ -25,7 +29,8 @@
 
 手工整理。
 
-- 26 个字母、数字 1–100 的发音（`public/audio/fr/letters/`、`public/audio/fr/numbers/`）：
+- 26 个字母、数字 1–100 的发音（`public/audio/fr/letters/<声音>/`、`public/audio/fr/numbers/<声音>/`）：
+  共 3 种声音（字母 3 种齐全；数字 1–100 只有声音 1，1–20 有声音 2，1–10 有声音 3），
   从本人下载的短视频中截取的真人录音，**原作者与许可不明**，不属于上面的公开语料，仅供个人学习；
   公开发布前需确认授权或换成有许可的录音。
 - 变音符号、拼读规则：发音使用浏览器内置法语语音。

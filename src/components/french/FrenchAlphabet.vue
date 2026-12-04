@@ -1,17 +1,20 @@
 <script setup lang="ts">
 import { ref } from 'vue'
 import { playLocalAudio, speakTTS } from '@/composables/useAudio'
+import { useFrenchVoice } from '@/composables/useFrenchVoice'
 import { useLang } from '@/i18n'
 import { FRENCH_LETTERS, FRENCH_ACCENTS, FRENCH_NUMBERS, FRENCH_RULES, type FrenchItem } from '@/data/french'
 
 const { t } = useLang()
+const { voice, voiceCount, nextVoice, audioFor } = useFrenchVoice()
 
 const tab = ref<'letters' | 'numbers' | 'rules'>('letters')
 const activeChar = ref('')
 
 function play(item: FrenchItem) {
   activeChar.value = item.char
-  if (item.audio) playLocalAudio(item.audio)
+  const audio = audioFor(item)
+  if (audio) playLocalAudio(audio)
   else speakTTS(item.say, 'fr-FR')
   setTimeout(() => { activeChar.value = '' }, 800)
 }
@@ -36,6 +39,14 @@ function play(item: FrenchItem) {
         :class="tab === 'rules' ? 'border-2 kana-tab-pill--active' : 'border-2 border-[var(--border)] bg-transparent theme-muted'"
         @click="tab = 'rules'"
       >{{ t('frRules') }}</button>
+    </div>
+
+    <!-- 切换录音的声音（字母、数字用录音；拼读用浏览器朗读，不显示） -->
+    <div v-if="tab !== 'rules'" class="flex justify-end mb-2">
+      <button
+        class="px-3 py-1 rounded-full text-[12px] font-medium cursor-pointer border border-[var(--border)] bg-transparent theme-muted"
+        @click="nextVoice"
+      >{{ t('frVoice') }} {{ voice + 1 }}/{{ voiceCount }}</button>
     </div>
 
     <!-- 字母 + 变音符号 -->
@@ -66,17 +77,22 @@ function play(item: FrenchItem) {
     </template>
 
     <!-- 数字 1–100 -->
-    <div v-else-if="tab === 'numbers'" class="grid grid-cols-5 gap-1">
+    <div v-else-if="tab === 'numbers'" class="grid grid-cols-2 gap-1">
       <button
         v-for="item in FRENCH_NUMBERS"
         :key="item.char"
-        class="aspect-square rounded-xl flex items-center justify-center cursor-pointer transition-all duration-150 active:scale-95"
+        class="rounded-xl px-3 py-2.5 flex items-center gap-2 text-left cursor-pointer transition-all duration-150 active:scale-[0.99]"
         :class="activeChar === item.char
           ? 'btn-grad-primary btn-grad-primary--borderless text-white shadow-md'
           : 'kana-cell theme-text'"
         @click="play(item)"
       >
-        <span class="text-xl font-bold leading-none">{{ item.char }}</span>
+        <span class="w-8 shrink-0 text-lg font-bold leading-none tabular-nums">{{ item.char }}</span>
+        <span
+          class="min-w-0 text-[13px] leading-tight"
+          :class="activeChar === item.char ? 'text-white/85' : ''"
+          :style="activeChar === item.char ? '' : 'color: var(--primary)'"
+        >{{ item.word }}</span>
       </button>
     </div>
 

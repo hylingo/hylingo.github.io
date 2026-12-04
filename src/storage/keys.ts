@@ -29,6 +29,8 @@ export const LS = {
   SCHEMA_VERSION: 'hylingo_schema_version',
   /** 本地 whisper.cpp 服务器地址（可选）。设置后 STT 走本地而非 Web Speech API */
   LOCAL_STT_URL: 'local_stt_url',
+  /** 法语字母 / 数字录音当前选用的声音序号（从 0 开始） */
+  FR_VOICE: 'fr_voice',
 } as const
 
 // ---- 动态 key builder ----
