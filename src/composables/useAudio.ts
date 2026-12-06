@@ -137,6 +137,15 @@ function schedulePracticeGap(delayMs: number, session: number, action: () => voi
 }
 
 export function speakLoop(word: string, audio?: string) {
+  loopSrc(word, audio ? audioPath(audio) : undefined)
+}
+
+/** 循环播放本地音频（public/audio/ 下的相对路径），如法语字母 / 数字录音 */
+export function speakLoopLocal(word: string, path: string) {
+  loopSrc(word, `${import.meta.env.BASE_URL}audio/${path}`)
+}
+
+function loopSrc(word: string, src?: string) {
   clearPracticeGap()
   practiceLoopSession++
   const session = practiceLoopSession
@@ -146,7 +155,7 @@ export function speakLoop(word: string, audio?: string) {
   function playOnce() {
     if (session !== practiceLoopSession) return
     if (!looping.value) return
-    if (!audio) {
+    if (!src) {
       looping.value = false
       stopPracticeKeepAlive()
       return
@@ -157,7 +166,7 @@ export function speakLoop(word: string, audio?: string) {
       if (!looping.value) return
       schedulePracticeGap(800, session, playOnce)
     }
-    playMainTrack(audioPath(audio))
+    playMainTrack(src)
   }
   playOnce()
 }

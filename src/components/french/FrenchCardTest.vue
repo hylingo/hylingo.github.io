@@ -1,8 +1,8 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { safeGet, safeGetJSON, safeSet, safeSetJSON } from '@/storage/safeLS'
 import { LS } from '@/storage/keys'
-import { playLocalAudio, speakTTS } from '@/composables/useAudio'
+import { playLocalAudio, speakLoopLocal, speakTTS, stopLoop } from '@/composables/useAudio'
 import { useFrenchVoice } from '@/composables/useFrenchVoice'
 import { useLang } from '@/i18n'
 import { FRENCH_LETTERS, FRENCH_NUMBERS, type FrenchItem } from '@/data/french'
@@ -72,11 +72,32 @@ function setGroup(g: number) {
   revealed.value = false
 }
 
+/** 循环播放当前卡片的录音；换卡 / 换组 / 换声音时自动跟着换 */
+const loopOn = ref(false)
+function startLoopFor(item: FrenchItem | undefined) {
+  const audio = item && audioFor(item)
+  if (audio) speakLoopLocal(item.char, audio)
+  else stopLoop()
+}
+function toggleLoop() {
+  loopOn.value = !loopOn.value
+  if (loopOn.value) startLoopFor(current.value)
+  else stopLoop()
+}
+watch([current, voice], () => {
+  if (loopOn.value) startLoopFor(current.value)
+})
+onBeforeUnmount(() => {
+  if (loopOn.value) stopLoop()
+})
+
 /** 点卡片：播放录音核对自己的读法；数字卡同时显示写法 */
 function onCardClick() {
   revealed.value = true
   const item = current.value
   if (!item) return
+  // 循环中：从头再放一遍，避免和单次播放叠在一起
+  if (loopOn.value) { startLoopFor(item); return }
   const audio = audioFor(item)
   if (audio) playLocalAudio(audio)
   else speakTTS(item.say, 'fr-FR')
@@ -133,7 +154,13 @@ function next() {
         @click="setKind(k)"
       >{{ t(k === 'letters' ? 'frLetters' : 'frNumbers') }}</button>
       <button
-        class="ml-auto px-3 py-1 rounded-full text-[12px] font-medium cursor-pointer border border-[var(--border)] bg-transparent theme-muted"
+        class="ml-auto px-3 py-1 rounded-full text-[12px] font-medium cursor-pointer transition-all duration-300"
+        :class="loopOn ? 'border kana-tab-pill--active' : 'border border-[var(--border)] bg-transparent theme-muted'"
+        :aria-pressed="loopOn"
+        @click="toggleLoop"
+      >↻ {{ t('loopPlay') }}</button>
+      <button
+        class="px-3 py-1 rounded-full text-[12px] font-medium cursor-pointer border border-[var(--border)] bg-transparent theme-muted"
         @click="nextVoice"
       >{{ t('frVoice') }} {{ voice + 1 }}/{{ voiceCount }}</button>
     </div>
