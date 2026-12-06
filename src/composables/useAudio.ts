@@ -1,6 +1,6 @@
 import { ref } from 'vue'
 import { recordListenTime } from './useStats'
-import { SILENT_KEEPALIVE_WAV, getGapWavUri } from '@/utils/silentWavGap'
+import { getGapWavUri } from '@/utils/silentWavGap'
 import { safeGet } from '@/storage/safeLS'
 import { LS } from '@/storage/keys'
 
@@ -92,17 +92,34 @@ let practiceLoopSession = 0
 let practiceGapAudio: HTMLAudioElement | null = null
 let practiceSilentAudio: HTMLAudioElement | null = null
 
+/** 停掉进行中的间隙音；元素本身保留复用（锁屏后新建的 Audio 在 iOS 上可能 play 不出来） */
 function clearPracticeGap() {
   if (!practiceGapAudio) return
   practiceGapAudio.onended = null
   practiceGapAudio.pause()
-  practiceGapAudio.src = ''
-  practiceGapAudio = null
+}
+
+/**
+ * 在用户点击（手势）里调用：先建好间隙音元素并播一小段静音「解锁」，
+ * 锁屏后再用它播间隙才不会被 iOS 拦下。
+ */
+function primePracticeGap() {
+  if (!practiceGapAudio) {
+    practiceGapAudio = new Audio()
+    practiceGapAudio.setAttribute('playsinline', '')
+  }
+  practiceGapAudio.onended = null
+  practiceGapAudio.src = getGapWavUri(50)
+  practiceGapAudio.play().catch(() => {})
 }
 
 function startPracticeKeepAlive() {
-  if (practiceSilentAudio) return
-  practiceSilentAudio = new Audio(SILENT_KEEPALIVE_WAV)
+  if (practiceSilentAudio) {
+    if (practiceSilentAudio.paused) practiceSilentAudio.play().catch(() => {})
+    return
+  }
+  // 与列表循环一致用 2 秒静音：太短的循环 data-URI 在 iOS 后台几分钟后会被丢掉
+  practiceSilentAudio = new Audio(getGapWavUri(2000))
   practiceSilentAudio.loop = true
   practiceSilentAudio.volume = 0.01
   practiceSilentAudio.play().catch(() => {})
@@ -123,13 +140,14 @@ function schedulePracticeGap(delayMs: number, session: number, action: () => voi
     return
   }
   if (!practiceGapAudio) practiceGapAudio = new Audio()
-  practiceGapAudio.onended = () => {
+  const gap = practiceGapAudio
+  gap.onended = () => {
     if (session !== practiceLoopSession) return
     if (!looping.value) return
     action()
   }
-  practiceGapAudio.src = getGapWavUri(delayMs)
-  practiceGapAudio.play().catch(() => {
+  gap.src = getGapWavUri(delayMs)
+  gap.play().catch(() => {
     if (session !== practiceLoopSession) return
     if (!looping.value) return
     action()
@@ -157,14 +175,48 @@ function loopSrc(word: string, src?: string) {
   loopSrcs(word, src ? [src] : [])
 }
 
+/** 锁屏界面显示当前播放的内容，并告诉系统「正在播放」，有助于 iOS 后台继续放 */
+function setPracticeMediaSession(title: string) {
+  if (!('mediaSession' in navigator)) return
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title,
+      album: 'HyLingo',
+      artwork: [{ src: 'cover.jpg', sizes: '1024x1024', type: 'image/jpeg' }],
+    })
+    navigator.mediaSession.playbackState = 'playing'
+  } catch {
+    /* ignore */
+  }
+}
+
+/** 循环卡住时（锁屏回来发现主轨已放完、间隙音也没在放）用来手动推进 */
+let practiceAdvance: (() => void) | null = null
+
+if (typeof document !== 'undefined') {
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden || !looping.value) return
+    if (practiceSilentAudio?.paused) practiceSilentAudio.play().catch(() => {})
+    const gapIdle = !practiceGapAudio || practiceGapAudio.paused
+    if (audioEl.paused && !audioEl.ended && audioEl.currentTime > 0) {
+      audioEl.play().catch(() => {})
+    } else if (audioEl.paused && gapIdle) {
+      practiceAdvance?.()
+    }
+  })
+}
+
 function loopSrcs(word: string, srcs: string[], onIndex?: (i: number) => void) {
   clearPracticeGap()
   practiceLoopSession++
   const session = practiceLoopSession
   looping.value = true
   loopingWord.value = word
+  // 这里通常在点击里执行：顺手解锁间隙音和保活音，锁屏后才能继续
+  primePracticeGap()
   startPracticeKeepAlive()
   let i = 0
+  practiceAdvance = () => playOnce()
   function playOnce() {
     if (session !== practiceLoopSession) return
     if (!looping.value) return
@@ -176,6 +228,7 @@ function loopSrcs(word: string, srcs: string[], onIndex?: (i: number) => void) {
     const idx = i
     i = (i + 1) % srcs.length
     onIndex?.(idx)
+    setPracticeMediaSession(srcs.length > 1 ? `${word} · ${idx + 1}/${srcs.length}` : word)
     audioEl.onended = () => {
       recordListenTime(audioEl.duration)
       if (session !== practiceLoopSession) return
@@ -190,6 +243,8 @@ function loopSrcs(word: string, srcs: string[], onIndex?: (i: number) => void) {
 
 export function stopLoop() {
   practiceLoopSession++
+  practiceAdvance = null
+  if (looping.value && 'mediaSession' in navigator) navigator.mediaSession.playbackState = 'none'
   looping.value = false
   loopingWord.value = ''
   clearPracticeGap()
