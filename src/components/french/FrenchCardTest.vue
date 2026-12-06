@@ -193,12 +193,12 @@ function next() {
         @click="setKind(k)"
       >{{ t(k === 'letters' ? 'frLetters' : 'frNumbers') }}</button>
       <button
-        class="ml-auto px-3 py-1 rounded-full text-[12px] font-medium cursor-pointer transition-all duration-300"
+        class="ml-auto px-3 py-1 rounded-full text-[12px] font-medium cursor-pointer transition-all duration-300 inline-flex items-center gap-1"
         :class="loopMode === 'group' ? 'border kana-tab-pill--active' : 'border border-[var(--border)] bg-transparent theme-muted'"
         :aria-pressed="loopMode === 'group'"
         :title="t('loopPlay') + ' ' + rangeLabel"
         @click="toggleGroupLoop"
-      >↻ <span class="tabular-nums">{{ rangeLabel }}</span><span
+      ><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 014-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 01-4 4H3"/></svg><span class="tabular-nums">{{ rangeLabel }}</span><span
         v-if="loopMode === 'group' && groupPlaying"
         class="tabular-nums"
       > · {{ groupPlaying.char.split(' ')[0] }}</span></button>
@@ -247,13 +247,13 @@ function next() {
       <!-- 卡片右上角：循环播放这一张 -->
       <button
         type="button"
-        class="absolute top-3 right-3 w-10 h-10 rounded-full flex items-center justify-center text-lg cursor-pointer transition-all duration-300"
+        class="absolute top-3 right-3 w-10 h-10 rounded-full flex items-center justify-center cursor-pointer transition-all duration-300"
         :class="loopMode === 'card' ? 'border-2 kana-tab-pill--active' : 'border-2 border-[var(--border)] bg-transparent theme-muted'"
         :aria-pressed="loopMode === 'card'"
         :aria-label="t('loopPlay')"
         :title="t('loopPlay')"
         @click="toggleCardLoop"
-      >↻</button>
+      ><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 014-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 01-4 4H3"/><path d="M11 10h1v4"/></svg></button>
     </div>
 
     <div v-if="current" class="mt-4 flex items-center gap-2">
