@@ -2,7 +2,7 @@
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { safeGet, safeGetJSON, safeSet, safeSetJSON } from '@/storage/safeLS'
 import { LS } from '@/storage/keys'
-import { playLocalAudio, speakLoopLocal, speakTTS, stopLoop } from '@/composables/useAudio'
+import { playLocalAudio, speakLoopListLocal, speakLoopLocal, speakTTS, stopLoop } from '@/composables/useAudio'
 import { useFrenchVoice } from '@/composables/useFrenchVoice'
 import { useLang } from '@/i18n'
 import { FRENCH_LETTERS, FRENCH_NUMBERS, type FrenchItem } from '@/data/french'
@@ -72,23 +72,60 @@ function setGroup(g: number) {
   revealed.value = false
 }
 
-/** 循环播放当前卡片的录音；换卡 / 换组 / 换声音时自动跟着换 */
-const loopOn = ref(false)
-function startLoopFor(item: FrenchItem | undefined) {
+/**
+ * 循环播放，两种模式：
+ * - card：卡片右上角按钮，反复播放当前这张卡；换卡时跟着换
+ * - group：顶部按钮，按顺序循环播放当前范围（字母 A–Z / 选中的那组数字，如 1–10）
+ * 换组 / 换声音 / 切字母数字时自动按新范围重新开始。
+ */
+type LoopMode = 'off' | 'card' | 'group'
+const loopMode = ref<LoopMode>('off')
+/** group 模式下正在播放的条目 */
+const groupPlaying = ref<FrenchItem | null>(null)
+
+/** 顶部按钮上的范围文字：字母 A–Z，数字如 1–10 */
+const rangeLabel = computed(() => (kind.value === 'letters' ? 'A–Z' : groupLabel(numGroup.value)))
+
+function startCardLoop(item: FrenchItem | undefined) {
   const audio = item && audioFor(item)
   if (audio) speakLoopLocal(item.char, audio)
   else stopLoop()
 }
-function toggleLoop() {
-  loopOn.value = !loopOn.value
-  if (loopOn.value) startLoopFor(current.value)
+
+function startGroupLoop() {
+  const items = source(kind.value).filter(it => audioFor(it))
+  speakLoopListLocal(rangeLabel.value, items.map(it => audioFor(it)!), i => {
+    groupPlaying.value = items[i]
+  })
+}
+
+function setLoopMode(mode: LoopMode) {
+  loopMode.value = mode
+  groupPlaying.value = null
+  if (mode === 'card') startCardLoop(current.value)
+  else if (mode === 'group') startGroupLoop()
   else stopLoop()
 }
-watch([current, voice], () => {
-  if (loopOn.value) startLoopFor(current.value)
+
+function toggleCardLoop() {
+  setLoopMode(loopMode.value === 'card' ? 'off' : 'card')
+}
+
+function toggleGroupLoop() {
+  setLoopMode(loopMode.value === 'group' ? 'off' : 'group')
+}
+
+watch(current, () => {
+  if (loopMode.value === 'card') startCardLoop(current.value)
+})
+watch([kind, numGroup], () => {
+  if (loopMode.value === 'group') setLoopMode('group')
+})
+watch(voice, () => {
+  if (loopMode.value !== 'off') setLoopMode(loopMode.value)
 })
 onBeforeUnmount(() => {
-  if (loopOn.value) stopLoop()
+  if (loopMode.value !== 'off') stopLoop()
 })
 
 /** 点卡片：播放录音核对自己的读法；数字卡同时显示写法 */
@@ -96,8 +133,10 @@ function onCardClick() {
   revealed.value = true
   const item = current.value
   if (!item) return
-  // 循环中：从头再放一遍，避免和单次播放叠在一起
-  if (loopOn.value) { startLoopFor(item); return }
+  // 卡片循环中：从头再放一遍，避免和单次播放叠在一起
+  if (loopMode.value === 'card') { startCardLoop(item); return }
+  // 整组循环中点卡片：先停掉整组循环，再单独播这张
+  if (loopMode.value === 'group') setLoopMode('off')
   const audio = audioFor(item)
   if (audio) playLocalAudio(audio)
   else speakTTS(item.say, 'fr-FR')
@@ -155,10 +194,14 @@ function next() {
       >{{ t(k === 'letters' ? 'frLetters' : 'frNumbers') }}</button>
       <button
         class="ml-auto px-3 py-1 rounded-full text-[12px] font-medium cursor-pointer transition-all duration-300"
-        :class="loopOn ? 'border kana-tab-pill--active' : 'border border-[var(--border)] bg-transparent theme-muted'"
-        :aria-pressed="loopOn"
-        @click="toggleLoop"
-      >↻ {{ t('loopPlay') }}</button>
+        :class="loopMode === 'group' ? 'border kana-tab-pill--active' : 'border border-[var(--border)] bg-transparent theme-muted'"
+        :aria-pressed="loopMode === 'group'"
+        :title="t('loopPlay') + ' ' + rangeLabel"
+        @click="toggleGroupLoop"
+      >↻ <span class="tabular-nums">{{ rangeLabel }}</span><span
+        v-if="loopMode === 'group' && groupPlaying"
+        class="tabular-nums"
+      > · {{ groupPlaying.char.split(' ')[0] }}</span></button>
       <button
         class="px-3 py-1 rounded-full text-[12px] font-medium cursor-pointer border border-[var(--border)] bg-transparent theme-muted"
         @click="nextVoice"
@@ -188,19 +231,30 @@ function next() {
       >{{ t('frResetKnown') }}</button>
     </div>
 
-    <button
-      v-else
-      type="button"
-      class="theme-card w-full min-h-[260px] p-6 flex flex-col items-center justify-center cursor-pointer transition-all duration-150 active:scale-[0.99]"
-      @click="onCardClick"
-    >
-      <span class="text-6xl font-bold text-center leading-tight">{{ current.char }}</span>
-      <span
-        v-if="revealed && current.word"
-        class="mt-4 text-xl text-center"
-        style="color: var(--primary)"
-      >{{ current.word }}</span>
-    </button>
+    <div v-else class="relative">
+      <button
+        type="button"
+        class="theme-card w-full min-h-[260px] p-6 flex flex-col items-center justify-center cursor-pointer transition-all duration-150 active:scale-[0.99]"
+        @click="onCardClick"
+      >
+        <span class="text-6xl font-bold text-center leading-tight">{{ current.char }}</span>
+        <span
+          v-if="revealed && current.word"
+          class="mt-4 text-xl text-center"
+          style="color: var(--primary)"
+        >{{ current.word }}</span>
+      </button>
+      <!-- 卡片右上角：循环播放这一张 -->
+      <button
+        type="button"
+        class="absolute top-3 right-3 w-10 h-10 rounded-full flex items-center justify-center text-lg cursor-pointer transition-all duration-300"
+        :class="loopMode === 'card' ? 'border-2 kana-tab-pill--active' : 'border-2 border-[var(--border)] bg-transparent theme-muted'"
+        :aria-pressed="loopMode === 'card'"
+        :aria-label="t('loopPlay')"
+        :title="t('loopPlay')"
+        @click="toggleCardLoop"
+      >↻</button>
+    </div>
 
     <div v-if="current" class="mt-4 flex items-center gap-2">
       <span class="text-[13px] tabular-nums theme-muted">{{ index + 1 }} / {{ deck.length }}</span>

@@ -142,31 +142,48 @@ export function speakLoop(word: string, audio?: string) {
 
 /** 循环播放本地音频（public/audio/ 下的相对路径），如法语字母 / 数字录音 */
 export function speakLoopLocal(word: string, path: string) {
-  loopSrc(word, `${import.meta.env.BASE_URL}audio/${path}`)
+  loopSrcs(word, [`${import.meta.env.BASE_URL}audio/${path}`])
+}
+
+/**
+ * 按顺序循环播放一组本地音频（如法语数字 1–10），放完最后一条回到第一条。
+ * onIndex：每开始播放一条时回调其下标，用于界面显示当前播到哪。
+ */
+export function speakLoopListLocal(word: string, paths: string[], onIndex?: (i: number) => void) {
+  loopSrcs(word, paths.map(p => `${import.meta.env.BASE_URL}audio/${p}`), onIndex)
 }
 
 function loopSrc(word: string, src?: string) {
+  loopSrcs(word, src ? [src] : [])
+}
+
+function loopSrcs(word: string, srcs: string[], onIndex?: (i: number) => void) {
   clearPracticeGap()
   practiceLoopSession++
   const session = practiceLoopSession
   looping.value = true
   loopingWord.value = word
   startPracticeKeepAlive()
+  let i = 0
   function playOnce() {
     if (session !== practiceLoopSession) return
     if (!looping.value) return
-    if (!src) {
+    if (!srcs.length) {
       looping.value = false
       stopPracticeKeepAlive()
       return
     }
+    const idx = i
+    i = (i + 1) % srcs.length
+    onIndex?.(idx)
     audioEl.onended = () => {
       recordListenTime(audioEl.duration)
       if (session !== practiceLoopSession) return
       if (!looping.value) return
       schedulePracticeGap(800, session, playOnce)
     }
-    playMainTrack(src)
+    // 某条加载失败时跳到下一条，不让整个循环卡住
+    playMainTrack(srcs[idx], () => schedulePracticeGap(800, session, playOnce))
   }
   playOnce()
 }
