@@ -1,5 +1,7 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
+import { safeGet, safeGetJSON, safeSet, safeSetJSON } from '@/storage/safeLS'
+import { LS } from '@/storage/keys'
 import { playLocalAudio, speakTTS } from '@/composables/useAudio'
 import { useFrenchVoice } from '@/composables/useFrenchVoice'
 import { useLang } from '@/i18n'
@@ -10,8 +12,31 @@ const { voice, voiceCount, nextVoice, audioFor } = useFrenchVoice()
 
 type DeckKind = 'letters' | 'numbers'
 
+/** 标为「记住了」的条目（按 char），存本机；字母和数字的 char 不重叠，共用一个集合 */
+const known = ref(new Set<string>(safeGetJSON<string[]>(LS.FR_KNOWN, [])))
+function saveKnown() {
+  safeSetJSON(LS.FR_KNOWN, [...known.value])
+}
+
+/** 数字每 20 个一组：0 → 1–20，1 → 21–40 …；选的组存本机 */
+const NUM_GROUP_SIZE = 20
+const NUM_GROUPS = Math.ceil(FRENCH_NUMBERS.length / NUM_GROUP_SIZE)
+const savedGroup = Number(safeGet(LS.FR_NUM_GROUP))
+const numGroup = ref(Number.isInteger(savedGroup) && savedGroup >= 0 && savedGroup < NUM_GROUPS ? savedGroup : 0)
+function groupLabel(g: number): string {
+  return `${g * NUM_GROUP_SIZE + 1}–${Math.min((g + 1) * NUM_GROUP_SIZE, FRENCH_NUMBERS.length)}`
+}
+
+/** 当前练习范围：字母全部；数字只取选中的那组 */
+function source(kind: DeckKind): FrenchItem[] {
+  if (kind === 'letters') return FRENCH_LETTERS
+  const start = numGroup.value * NUM_GROUP_SIZE
+  return FRENCH_NUMBERS.slice(start, start + NUM_GROUP_SIZE)
+}
+
+/** 洗牌，跳过已记住的 */
 function shuffled(kind: DeckKind): FrenchItem[] {
-  const arr = [...(kind === 'letters' ? FRENCH_LETTERS : FRENCH_NUMBERS)]
+  const arr = source(kind).filter(it => !known.value.has(it.char))
   for (let i = arr.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1))
     ;[arr[i], arr[j]] = [arr[j], arr[i]]
@@ -26,7 +51,9 @@ const index = ref(0)
 /** 点过卡片后为 true：数字卡此时才显示法语写法 */
 const revealed = ref(false)
 
-const current = computed(() => deck.value[index.value])
+const current = computed<FrenchItem | undefined>(() => deck.value[index.value])
+/** 当前这组里已记住的数量 */
+const knownCount = computed(() => source(kind.value).filter(it => known.value.has(it.char)).length)
 
 function setKind(k: DeckKind) {
   if (kind.value === k) return
@@ -36,13 +63,50 @@ function setKind(k: DeckKind) {
   revealed.value = false
 }
 
+function setGroup(g: number) {
+  if (numGroup.value === g) return
+  numGroup.value = g
+  safeSet(LS.FR_NUM_GROUP, String(g))
+  deck.value = shuffled(kind.value)
+  index.value = 0
+  revealed.value = false
+}
+
 /** 点卡片：播放录音核对自己的读法；数字卡同时显示写法 */
 function onCardClick() {
   revealed.value = true
   const item = current.value
+  if (!item) return
   const audio = audioFor(item)
   if (audio) playLocalAudio(audio)
   else speakTTS(item.say, 'fr-FR')
+}
+
+/** 记住了：从牌组移除并存本机，接着显示下一张 */
+function markKnown() {
+  const item = current.value
+  if (!item) return
+  known.value.add(item.char)
+  saveKnown()
+  revealed.value = false
+  deck.value.splice(index.value, 1)
+  if (index.value >= deck.value.length) {
+    deck.value = shuffled(kind.value)
+    index.value = 0
+  }
+}
+
+/** 清掉当前这组的「记住了」，重新全部练 */
+function resetKnown() {
+  for (const it of source(kind.value)) known.value.delete(it.char)
+  saveKnown()
+  deck.value = shuffled(kind.value)
+  index.value = 0
+  revealed.value = false
+}
+
+function confirmReset() {
+  if (window.confirm(t('frResetKnown') + '?')) resetKnown()
 }
 
 /** 下一张；抽完后重新洗牌 */
@@ -74,7 +138,31 @@ function next() {
       >{{ t('frVoice') }} {{ voice + 1 }}/{{ voiceCount }}</button>
     </div>
 
+    <!-- 数字分组：每 20 个一组 -->
+    <div v-if="kind === 'numbers'" class="flex flex-wrap gap-1.5 mb-4">
+      <button
+        v-for="g in NUM_GROUPS"
+        :key="g"
+        class="px-3 py-1 rounded-full text-[12px] font-medium tabular-nums cursor-pointer transition-all duration-300"
+        :class="numGroup === g - 1 ? 'border-2 kana-tab-pill--active' : 'border-2 border-[var(--border)] bg-transparent theme-muted'"
+        @click="setGroup(g - 1)"
+      >{{ groupLabel(g - 1) }}</button>
+    </div>
+
+    <div
+      v-if="!current"
+      class="theme-card w-full min-h-[260px] p-6 flex flex-col items-center justify-center gap-4"
+    >
+      <span class="text-xl font-semibold">{{ t('frAllKnown') }}</span>
+      <button
+        type="button"
+        class="px-6 py-2 rounded-full text-white text-sm font-semibold cursor-pointer btn-grad-primary btn-grad-primary--borderless"
+        @click="resetKnown"
+      >{{ t('frResetKnown') }}</button>
+    </div>
+
     <button
+      v-else
       type="button"
       class="theme-card w-full min-h-[260px] p-6 flex flex-col items-center justify-center cursor-pointer transition-all duration-150 active:scale-[0.99]"
       @click="onCardClick"
@@ -87,8 +175,20 @@ function next() {
       >{{ current.word }}</span>
     </button>
 
-    <div class="mt-4 flex items-center justify-between">
+    <div v-if="current" class="mt-4 flex items-center gap-2">
       <span class="text-[13px] tabular-nums theme-muted">{{ index + 1 }} / {{ deck.length }}</span>
+      <button
+        v-if="knownCount"
+        type="button"
+        class="text-[12px] theme-muted underline underline-offset-2 cursor-pointer bg-transparent border-0"
+        :title="t('frResetKnown')"
+        @click="confirmReset"
+      >{{ t('frKnownCount', { n: knownCount }) }} ↺</button>
+      <button
+        type="button"
+        class="ml-auto px-4 py-2 rounded-full text-sm font-medium cursor-pointer border-2 border-[var(--border)] bg-transparent"
+        @click="markKnown"
+      >{{ t('frKnown') }}</button>
       <button
         type="button"
         class="px-6 py-2 rounded-full text-white text-sm font-semibold cursor-pointer btn-grad-primary btn-grad-primary--borderless"

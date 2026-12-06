@@ -31,6 +31,10 @@ export const LS = {
   LOCAL_STT_URL: 'local_stt_url',
   /** 法语字母 / 数字录音当前选用的声音序号（从 0 开始） */
   FR_VOICE: 'fr_voice',
+  /** 法语卡片练习里标为「记住了」的条目（按 char），不再抽到 */
+  FR_KNOWN: 'fr_known',
+  /** 法语数字卡片练习选中的组（0 起，每组 20 个） */
+  FR_NUM_GROUP: 'fr_num_group',
 } as const
 
 // ---- 动态 key builder ----
