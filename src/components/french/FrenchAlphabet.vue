@@ -76,20 +76,20 @@ function play(item: FrenchItem) {
       </div>
     </template>
 
-    <!-- 数字 1–100 -->
-    <div v-else-if="tab === 'numbers'" class="grid grid-cols-2 gap-1">
+    <!-- 数字 1–100：和字母一样的方格（4 列，长写法如 quatre-vingt-dix-neuf 放得下）-->
+    <div v-else-if="tab === 'numbers'" class="grid grid-cols-4 gap-1">
       <button
         v-for="item in FRENCH_NUMBERS"
         :key="item.char"
-        class="rounded-xl px-3 py-2.5 flex items-center gap-2 text-left cursor-pointer transition-all duration-150 active:scale-[0.99]"
+        class="aspect-square rounded-xl px-1 flex flex-col items-center justify-center cursor-pointer transition-all duration-150 active:scale-95"
         :class="activeChar === item.char
           ? 'btn-grad-primary btn-grad-primary--borderless text-white shadow-md'
           : 'kana-cell theme-text'"
         @click="play(item)"
       >
-        <span class="w-8 shrink-0 text-lg font-bold leading-none tabular-nums">{{ item.char }}</span>
+        <span class="text-xl font-bold leading-none tabular-nums">{{ item.char }}</span>
         <span
-          class="min-w-0 text-[13px] leading-tight"
+          class="text-[11px] leading-tight mt-1 text-center"
           :class="activeChar === item.char ? 'text-white/85' : ''"
           :style="activeChar === item.char ? '' : 'color: var(--primary)'"
         >{{ item.word }}</span>

@@ -33,7 +33,7 @@ export const LS = {
   FR_VOICE: 'fr_voice',
   /** 法语卡片练习里标为「记住了」的条目（按 char），不再抽到 */
   FR_KNOWN: 'fr_known',
-  /** 法语数字卡片练习选中的组（0 起，每组 20 个） */
+  /** 法语数字卡片练习选中的组（0 起，每组 10 个） */
   FR_NUM_GROUP: 'fr_num_group',
 } as const
 

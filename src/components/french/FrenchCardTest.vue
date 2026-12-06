@@ -18,8 +18,8 @@ function saveKnown() {
   safeSetJSON(LS.FR_KNOWN, [...known.value])
 }
 
-/** 数字每 20 个一组：0 → 1–20，1 → 21–40 …；选的组存本机 */
-const NUM_GROUP_SIZE = 20
+/** 数字每 10 个一组：0 → 1–10，1 → 11–20 …；选的组存本机 */
+const NUM_GROUP_SIZE = 10
 const NUM_GROUPS = Math.ceil(FRENCH_NUMBERS.length / NUM_GROUP_SIZE)
 const savedGroup = Number(safeGet(LS.FR_NUM_GROUP))
 const numGroup = ref(Number.isInteger(savedGroup) && savedGroup >= 0 && savedGroup < NUM_GROUPS ? savedGroup : 0)
@@ -138,7 +138,7 @@ function next() {
       >{{ t('frVoice') }} {{ voice + 1 }}/{{ voiceCount }}</button>
     </div>
 
-    <!-- 数字分组：每 20 个一组 -->
+    <!-- 数字分组：每 10 个一组 -->
     <div v-if="kind === 'numbers'" class="flex flex-wrap gap-1.5 mb-4">
       <button
         v-for="g in NUM_GROUPS"
