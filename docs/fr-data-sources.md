@@ -1,29 +1,27 @@
 # 法语语料来源与许可
 
-法语数据全部来自公开语料，仅供个人、非商业学习使用。
+法语内容按所学课本 **Édito A1（2022，Didier）** 逐课添加，仅供个人、非商业学习使用。
+原先的 Lexique 740 词表和 Tatoeba 500 句已于 2026-12-08 删除。
 
-## 句子（`public/data/fr_articles.json`，音频 `fr/tatoeba_<audioId>.mp3`）
+## 单词（`public/data/fr_nouns.json`）
 
-- 来源：[Tatoeba](https://tatoeba.org/downloads)
-- 文本许可：CC BY 2.0 FR（法语原句、中文 / 英文译文）
-- 录音：真人朗读，许可由朗读者各自指定，只选用了以下两种：
-  - CC BY-SA 4.0：vlecomte
-  - CC BY-NC 4.0（**仅限非商业**）：Phoenix、Aiji、sacredceltic、Adrien_FR
-- 筛选条件：有许可明确的录音、同时有中文和英文译文、长度 6–70 字符；按长度排序后每 20 句一组。
-- 无许可声明的录音（约 1,950 条）没有使用。
+- `topic: "Unité N"`：该单元课文和词汇页上的词，id 为 `10000 × N + 序号`，音频 `fr/w<id>.mp3`。
+  词表内按重要程度排序：基础词、爱好和身份信息在前；然后是中国、法国，其他国家，
+  课文里顺带出现的词，零散词放在最后。
+- `topic: "课本指令"`：课本题目里的指令词（Écoutez、Associez…），id 9001–9022。
+- 中文、英文释义和音标为手工整理。
 
-## 单词（`public/data/fr_nouns.json`，音频 `fr/w<id>.mp3`）
+## 句子（`public/data/fr_articles.json`）
 
-- 词频与选词：[Lexique 3.83](http://www.lexique.org/)（CC BY-SA 4.0），原先按电影字幕 + 书籍词频取前 5,000 个词元；
-  现在只保留其中约 740 个日常生活用词，按 15 个主题手工挑选并排序
-  （基础常用、问候寒暄、数字时间、人与家庭、身体健康、饮食餐厅、住家用品、城市出行、购物、
-  学校教育、工作职场、天气自然、兴趣娱乐、常用动词、形容描述），主题写在每个词的 `topic` 字段。
-  词的 id、释义、音标、音频沿用原 5,000 词表；原表里没有的词（如 septembre、musée、euro）未收录。
-- 释义、音标：英文 Wiktionary，经 [kaikki.org / wiktextract](https://kaikki.org/dictionary/French/) 提取（CC BY-SA 4.0）。
-  释义为英文；中文 Wiktionary 的法语释义质量不稳定，没有采用。最高频的二十几个虚词释义为手工简化。
-- 音频：
-  - 真人录音：[Lingua Libre](https://lingualibre.org/)（Wikimedia Commons，CC BY-SA 4.0），文件名形如 `LL-Q150 (fra)-<朗读者>-<词>.wav`。
-  - 暂无真人录音或尚未下载到的词：Edge TTS（fr-FR-DeniseNeural）合成。
+- 每单元若干组，id `fr-edito-u<N>-<组号>`，音频 `fr/edito_u<N>_<组号>_<句号>.mp3`。
+- 文本取自课本课文和书后的录音原文（Transcriptions）；对话句子带 `speaker`（说话人名字）。
+
+## 音频
+
+- **课本录音切片**：书中有录音的句子和词汇，用 Whisper（medium）打出逐词时间点，再用 ffmpeg 切成单句；
+  切完的片段会重新识别一遍，与原文核对。录音版权归出版社 Didier 所有，**仅限个人学习，不得公开分发**。
+- **合成音**：书中没有录音的内容（例如 Duo 聊天、漫画节介绍和部分单词），用 Edge TTS 合成：
+  女声 fr-FR-DeniseNeural，男声 fr-FR-HenriNeural。
 
 ## 字母、数字与拼读规则（`src/data/french.ts`）
 
