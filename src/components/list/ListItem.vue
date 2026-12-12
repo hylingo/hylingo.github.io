@@ -70,16 +70,22 @@ function onPointerDown(e: PointerEvent) {
   isHorizontal = null
   pointerDown = true
   swiping.value = false
-  ;(e.currentTarget as HTMLElement)?.setPointerCapture(e.pointerId)
 }
 
 function onPointerMove(e: PointerEvent) {
   if (!pointerDown) return
+  // 鼠标在卡片外松开时收不到 pointerup：按键已松开就当作结束，避免悬停时误触发滑动
+  if (e.pointerType === 'mouse' && e.buttons === 0) {
+    onPointerUp()
+    return
+  }
   const dx = e.clientX - startX
   const dy = e.clientY - startY
   if (isHorizontal === null) {
     if (Math.abs(dx) > 8 || Math.abs(dy) > 8) {
       isHorizontal = Math.abs(dx) > Math.abs(dy)
+      // 确认是横向滑动后才捕获指针。若在 pointerdown 就捕获，click 会派发到外层，卡片点击发音就失效了
+      if (isHorizontal) (e.currentTarget as HTMLElement)?.setPointerCapture(e.pointerId)
     }
     return
   }
