@@ -1,0 +1,2158 @@
+{
+ "unit": 6,
+ "sets": [
+  {
+   "title": "6A Une journée active",
+   "titleZh": "6A 充实的一天（体育记者 Mathilde 的日程）",
+   "page": 88,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Bonjour, je m'appelle Mathilde Boulesteix.",
+     "en": "Hello, my name is Mathilde Boulesteix.",
+     "zh": "你好，我叫 Mathilde Boulesteix。"
+    },
+    {
+     "fr": "Je suis journaliste sportive à Trek TV.",
+     "en": "I'm a sports journalist at Trek TV.",
+     "zh": "我是 Trek TV 的体育记者。"
+    },
+    {
+     "fr": "C'est une chaîne de télévision française.",
+     "en": "It's a French television channel.",
+     "zh": "这是一个法国电视频道。"
+    },
+    {
+     "fr": "Je travaille pour l'émission \"Le Spot\".",
+     "en": "I work for the programme \"Le Spot\".",
+     "zh": "我为《Le Spot》这个节目工作。"
+    },
+    {
+     "fr": "Elle présente des sports de montagne, par exemple, le vélo (VTT) en été et le ski en hiver.",
+     "en": "It presents mountain sports, for example mountain biking in summer and skiing in winter.",
+     "zh": "节目介绍山地运动，比如夏天的山地自行车和冬天的滑雪。"
+    },
+    {
+     "fr": "Voici ma journée !",
+     "en": "Here is my day!",
+     "zh": "这就是我的一天！"
+    },
+    {
+     "fr": "6 h 30 : Je me réveille, j'écoute la radio et je bois un café.",
+     "en": "6:30 a.m.: I wake up, listen to the radio and drink a coffee.",
+     "zh": "6 点半：我醒来，听广播，喝一杯咖啡。"
+    },
+    {
+     "fr": "Avec mon chien, Léon, nous allons au lac d'Annecy.",
+     "en": "With my dog, Léon, we go to Lake Annecy.",
+     "zh": "我和我的狗 Léon 一起去 Annecy 湖。"
+    },
+    {
+     "fr": "On aime se promener le matin. C'est calme.",
+     "en": "We like going for a walk in the morning. It's quiet.",
+     "zh": "我们喜欢早上散步。很安静。"
+    },
+    {
+     "fr": "8 h : Je rentre à la maison.",
+     "en": "8 a.m.: I come back home.",
+     "zh": "8 点：我回到家。"
+    },
+    {
+     "fr": "Je me douche et je me prépare.",
+     "en": "I have a shower and get ready.",
+     "zh": "我洗澡，做好出门准备。"
+    },
+    {
+     "fr": "Je m'habille : je mets des vêtements de montagne pour mon travail.",
+     "en": "I get dressed: I put on mountain clothes for my work.",
+     "zh": "我穿衣服：为了工作我穿上登山服。"
+    },
+    {
+     "fr": "Je me coiffe et je me maquille.",
+     "en": "I do my hair and put on make-up.",
+     "zh": "我梳头、化妆。"
+    },
+    {
+     "fr": "Mon mari se lève, se douche et se rase et nous prenons notre petit déjeuner : des œufs, du pain, du beurre et encore du café !",
+     "en": "My husband gets up, showers and shaves, and we have our breakfast: eggs, bread, butter and more coffee!",
+     "zh": "我丈夫起床、洗澡、刮胡子，然后我们一起吃早餐：鸡蛋、面包、黄油，还有咖啡！"
+    },
+    {
+     "fr": "9 h : Je commence à travailler à la maison.",
+     "en": "9 a.m.: I start working at home.",
+     "zh": "9 点：我开始在家工作。"
+    },
+    {
+     "fr": "J'organise mes futures émissions.",
+     "en": "I plan my future programmes.",
+     "zh": "我安排以后的节目。"
+    },
+    {
+     "fr": "J'utilise beaucoup mon ordinateur !",
+     "en": "I use my computer a lot!",
+     "zh": "我经常用电脑！"
+    },
+    {
+     "fr": "12 h 30 : Je retrouve Romain, mon collègue.",
+     "en": "12:30 p.m.: I meet Romain, my colleague.",
+     "zh": "12 点半：我和同事 Romain 碰面。"
+    },
+    {
+     "fr": "Il est cameraman.",
+     "en": "He is a cameraman.",
+     "zh": "他是摄像师。"
+    },
+    {
+     "fr": "Nous mangeons ensemble et nous discutons de notre travail.",
+     "en": "We eat together and talk about our work.",
+     "zh": "我们一起吃饭，讨论工作。"
+    },
+    {
+     "fr": "14 h : L'après-midi, nous allons voir une compétition sportive.",
+     "en": "2 p.m.: In the afternoon, we go to see a sports competition.",
+     "zh": "14 点：下午，我们去看一场体育比赛。"
+    },
+    {
+     "fr": "Nous interviewons un sportif.",
+     "en": "We interview a sportsman.",
+     "zh": "我们采访一位运动员。"
+    },
+    {
+     "fr": "Je pose les questions et Romain filme.",
+     "en": "I ask the questions and Romain films.",
+     "zh": "我提问，Romain 拍摄。"
+    },
+    {
+     "fr": "À 18 h 30, nous arrêtons de travailler et nous rentrons.",
+     "en": "At 6:30 p.m., we stop working and go home.",
+     "zh": "18 点半，我们结束工作回家。"
+    },
+    {
+     "fr": "19 h : Je suis à la maison.",
+     "en": "7 p.m.: I'm at home.",
+     "zh": "19 点：我在家。"
+    },
+    {
+     "fr": "J'aime lire des livres, écouter de la musique, surfer sur Internet ou faire du bricolage.",
+     "en": "I like reading books, listening to music, surfing the Internet or doing DIY.",
+     "zh": "我喜欢看书、听音乐、上网或者做手工修理。"
+    },
+    {
+     "fr": "Mais souvent, je fais du sport. Je fais du jogging.",
+     "en": "But often I do sport. I go jogging.",
+     "zh": "不过我经常运动。我跑步。"
+    },
+    {
+     "fr": "20 h : C'est l'heure du dîner !",
+     "en": "8 p.m.: It's dinner time!",
+     "zh": "20 点：晚饭时间到了！"
+    },
+    {
+     "fr": "Mon mari fait la cuisine. Moi, je fais la vaisselle.",
+     "en": "My husband cooks. I do the dishes.",
+     "zh": "我丈夫做饭。我呢，洗碗。"
+    },
+    {
+     "fr": "Le soir, nous aimons regarder la télévision ou aller au cinéma.",
+     "en": "In the evening, we like watching television or going to the cinema.",
+     "zh": "晚上，我们喜欢看电视或者去看电影。"
+    },
+    {
+     "fr": "On adore les comédies et les films policiers.",
+     "en": "We love comedies and detective films.",
+     "zh": "我们特别喜欢喜剧片和警匪片。"
+    },
+    {
+     "fr": "Le week-end, nous aimons aussi voir des amis.",
+     "en": "At the weekend, we also like seeing friends.",
+     "zh": "周末，我们也喜欢见朋友。"
+    },
+    {
+     "fr": "22 h 30 : Je me brosse les dents et je me couche.",
+     "en": "10:30 p.m.: I brush my teeth and go to bed.",
+     "zh": "22 点半：我刷牙，上床睡觉。"
+    },
+    {
+     "fr": "Mon mari et moi, nous ne nous couchons pas à la même heure.",
+     "en": "My husband and I don't go to bed at the same time.",
+     "zh": "我和我丈夫不在同一时间睡觉。"
+    },
+    {
+     "fr": "Il aime travailler le soir (et jouer à des jeux vidéo !).",
+     "en": "He likes working in the evening (and playing video games!).",
+     "zh": "他喜欢晚上工作（还有打电子游戏！）。"
+    },
+    {
+     "fr": "Il se couche vers minuit.",
+     "en": "He goes to bed around midnight.",
+     "zh": "他午夜左右才睡。"
+    },
+    {
+     "fr": "Moi, je préfère travailler le matin !",
+     "en": "I prefer working in the morning!",
+     "zh": "我呢，更喜欢早上工作！"
+    }
+   ]
+  },
+  {
+   "title": "6B Quel programme !",
+   "titleZh": "6B 好满的安排！（Nina 和 Romain 的一天）",
+   "page": 89,
+   "tracks": [
+    87
+   ],
+   "segments": [
+    {
+     "fr": "Nina, tu es où ?",
+     "en": "Nina, where are you?",
+     "zh": "Nina，你在哪儿？",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Dans la cuisine, je fais une lessive.",
+     "en": "In the kitchen, I'm doing a load of washing.",
+     "zh": "在厨房，我在洗衣服。",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Qu'est-ce qu'on fait à manger à midi, pour Jacques et Mathilde ? Un barbecue ?",
+     "en": "What shall we cook for lunch, for Jacques and Mathilde? A barbecue?",
+     "zh": "中午给 Jacques 和 Mathilde 做什么吃的？烧烤？",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Oui, bonne idée ! Il fait beau aujourd'hui…",
+     "en": "Yes, good idea! The weather is nice today…",
+     "zh": "好啊，好主意！今天天气很好……",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Tu vas faire les courses ?",
+     "en": "Are you going to do the shopping?",
+     "zh": "你去买菜吗？",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Oui ! Quelle heure il est ?",
+     "en": "Yes! What time is it?",
+     "zh": "去！现在几点了？",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Il est neuf heures cinq.",
+     "en": "It's five past nine.",
+     "zh": "九点零五分。",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "C'est bon, le supermarché ouvre à neuf heures.",
+     "en": "That's fine, the supermarket opens at nine.",
+     "zh": "没问题，超市九点开门。",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Tu t'occupes des enfants ?",
+     "en": "Will you look after the children?",
+     "zh": "你照看孩子们吗？",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Cette semaine, c'est le cours de dessin ?",
+     "en": "This week, is it the drawing class?",
+     "zh": "这个星期是上绘画课吗？",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Oui, ils ont un cours de dessin à dix heures et demie.",
+     "en": "Yes, they have a drawing class at half past ten.",
+     "zh": "对，他们十点半有绘画课。",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "À quelle heure vous rentrez ?",
+     "en": "What time will you be back?",
+     "zh": "你们几点回来？",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "À midi moins dix.",
+     "en": "At ten to twelve.",
+     "zh": "十二点差十分。",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Très bien. À tout à l'heure !",
+     "en": "Very good. See you later!",
+     "zh": "很好。一会儿见！",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Super, ce barbecue !",
+     "en": "Great barbecue!",
+     "zh": "这顿烧烤真棒！",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Oui, très bien !",
+     "en": "Yes, very good!",
+     "zh": "是啊，很不错！",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Bon, il est seize heures vingt !",
+     "en": "Right, it's twenty past four!",
+     "zh": "好了，现在十六点二十了！",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Et c'est à quelle heure le match de basket ce soir ?",
+     "en": "And what time is the basketball match tonight?",
+     "zh": "今晚的篮球比赛是几点？",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "À dix-huit heures quarante-cinq.",
+     "en": "At six forty-five p.m.",
+     "zh": "十八点四十五分。",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Ok, on a le temps ! Je vais jardiner.",
+     "en": "OK, we have time! I'm going to do some gardening.",
+     "zh": "好，我们还有时间！我去弄弄花园。",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Je prépare des sandwiches pour ce soir ?",
+     "en": "Shall I make sandwiches for tonight?",
+     "zh": "我准备些今晚吃的三明治吧？",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Non, pas pour moi, merci, je n'ai plus faim… Toi, oui ?",
+     "en": "No, not for me, thanks, I'm not hungry any more… Are you?",
+     "zh": "不用，我不要，谢谢，我已经不饿了……你要吗？",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Ah non ! Mais les enfants, ils vont avoir faim ce soir au match.",
+     "en": "Oh no! But the children are going to be hungry tonight at the match.",
+     "zh": "啊，不要！不过孩子们今晚看比赛时会饿的。",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Je prépare un sandwich pour les enfants et je vais faire le ménage !",
+     "en": "I'll make a sandwich for the children and I'm going to do the housework!",
+     "zh": "我给孩子们做个三明治，然后去打扫卫生！",
+     "speaker": "Romain"
+    }
+   ]
+  },
+  {
+   "title": "6C On sort ce soir ?",
+   "titleZh": "6C 今晚出去玩吗？（Thomas 打电话约朋友）",
+   "page": 90,
+   "tracks": [
+    88
+   ],
+   "segments": [
+    {
+     "fr": "Allô, Florian, c'est Thomas. Tu vas bien ?",
+     "en": "Hello, Florian, it's Thomas. Are you well?",
+     "zh": "喂，Florian，我是 Thomas。你好吗？",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Oui merci Thomas, et toi ?",
+     "en": "Yes thanks, Thomas, and you?",
+     "zh": "挺好的，谢谢 Thomas，你呢？",
+     "speaker": "Florian"
+    },
+    {
+     "fr": "Ça va. Tu es libre ce soir ? On va au théâtre ?",
+     "en": "I'm fine. Are you free tonight? Shall we go to the theatre?",
+     "zh": "还行。你今晚有空吗？我们去看戏吧？",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Je ne peux pas, je suis désolé.",
+     "en": "I can't, I'm sorry.",
+     "zh": "我去不了，很抱歉。",
+     "speaker": "Florian"
+    },
+    {
+     "fr": "Je vais au concert de Boulevard des airs.",
+     "en": "I'm going to the Boulevard des airs concert.",
+     "zh": "我要去听 Boulevard des airs 的演唱会。",
+     "speaker": "Florian"
+    },
+    {
+     "fr": "Super, je peux venir avec toi ?",
+     "en": "Great, can I come with you?",
+     "zh": "太好了，我能跟你一起去吗？",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Malheureusement non. Leurs concerts sont toujours complets.",
+     "en": "Unfortunately not. Their concerts are always sold out.",
+     "zh": "可惜不行。他们的演唱会总是满座。",
+     "speaker": "Florian"
+    },
+    {
+     "fr": "Il y a parfois des places au dernier moment.",
+     "en": "There are sometimes tickets at the last minute.",
+     "zh": "有时候最后一刻会有票。",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Je regarde sur Internet.",
+     "en": "I'll look on the Internet.",
+     "zh": "我上网看看。",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Bonne idée. Tu trouves ?",
+     "en": "Good idea. Can you find any?",
+     "zh": "好主意。找到了吗？",
+     "speaker": "Florian"
+    },
+    {
+     "fr": "Zut, il n'y a pas de places.",
+     "en": "Darn, there are no tickets.",
+     "zh": "糟糕，没有票了。",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Bon…",
+     "en": "Oh well…",
+     "zh": "好吧……",
+     "speaker": "Florian"
+    },
+    {
+     "fr": "Bonne soirée !",
+     "en": "Have a good evening!",
+     "zh": "祝你晚上愉快！",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Merci. À bientôt !",
+     "en": "Thanks. See you soon!",
+     "zh": "谢谢。回头见！",
+     "speaker": "Florian"
+    },
+    {
+     "fr": "Allô, Perrine, c'est Thomas.",
+     "en": "Hello, Perrine, it's Thomas.",
+     "zh": "喂，Perrine，我是 Thomas。",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Salut Thomas !",
+     "en": "Hi Thomas!",
+     "zh": "嗨，Thomas！",
+     "speaker": "Perrine"
+    },
+    {
+     "fr": "Qu'est-ce que tu fais ce soir ? Tu veux aller au théâtre ?",
+     "en": "What are you doing tonight? Do you want to go to the theatre?",
+     "zh": "你今晚做什么？想去看戏吗？",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Bof. On va souvent au théâtre. Je n'ai pas envie.",
+     "en": "Meh. We often go to the theatre. I don't feel like it.",
+     "zh": "一般吧。我们经常去看戏。我不太想去。",
+     "speaker": "Perrine"
+    },
+    {
+     "fr": "Qu'est-ce que tu veux faire ?",
+     "en": "What do you want to do?",
+     "zh": "那你想做什么？",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Je ne sais pas. Nous pouvons regarder sur le site quefaire.be",
+     "en": "I don't know. We can look on the website quefaire.be",
+     "zh": "我不知道。我们可以上 quefaire.be 网站看看。",
+     "speaker": "Perrine"
+    },
+    {
+     "fr": "Oui. Bonne idée. Les activités changent tous les lundis.",
+     "en": "Yes. Good idea. The activities change every Monday.",
+     "zh": "好。好主意。上面的活动每周一更新。",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Il y a une exposition sur Brancusi. Ça te dit ?",
+     "en": "There's an exhibition on Brancusi. Do you fancy it?",
+     "zh": "有一个 Brancusi 的展览。你有兴趣吗？",
+     "speaker": "Perrine"
+    },
+    {
+     "fr": "Pourquoi pas ! Je vais rarement au musée.",
+     "en": "Why not! I rarely go to the museum.",
+     "zh": "为什么不呢！我很少去博物馆。",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Et j'aime bien Brancusi. C'est ouvert ce soir ?",
+     "en": "And I quite like Brancusi. Is it open tonight?",
+     "zh": "而且我挺喜欢 Brancusi 的。今晚开门吗？",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Le jeudi, c'est ouvert jusqu'à 23 heures.",
+     "en": "On Thursdays, it's open until 11 p.m.",
+     "zh": "每周四开到 23 点。",
+     "speaker": "Perrine"
+    },
+    {
+     "fr": "Super ! On se retrouve à l'exposition à 19 heures ?",
+     "en": "Great! Shall we meet at the exhibition at 7 p.m.?",
+     "zh": "太好了！我们 19 点在展览那儿见？",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "D'accord, à ce soir !",
+     "en": "OK, see you tonight!",
+     "zh": "好的，今晚见！",
+     "speaker": "Perrine"
+    },
+    {
+     "fr": "À ce soir !",
+     "en": "See you tonight!",
+     "zh": "今晚见！",
+     "speaker": "Thomas"
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire : les activités quotidiennes",
+   "titleZh": "6 词汇练习：每天的日常活动",
+   "page": 91,
+   "tracks": [
+    90
+   ],
+   "segments": [
+    {
+     "fr": "Je me rase tous les matins.",
+     "en": "I shave every morning.",
+     "zh": "我每天早上刮胡子。"
+    },
+    {
+     "fr": "Je me brosse les dents le matin, le midi et le soir.",
+     "en": "I brush my teeth in the morning, at midday and in the evening.",
+     "zh": "我早上、中午和晚上都刷牙。"
+    },
+    {
+     "fr": "Je me réveille toujours à 7 heures.",
+     "en": "I always wake up at 7 o'clock.",
+     "zh": "我总是 7 点醒。"
+    },
+    {
+     "fr": "Le matin, je me douche, je m'habille et je me maquille.",
+     "en": "In the morning, I shower, get dressed and put on make-up.",
+     "zh": "早上，我洗澡、穿衣服、化妆。"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les consonnes [s] et [z]",
+   "titleZh": "6 发音：辅音 [s] 和 [z]",
+   "page": 92,
+   "tracks": [
+    91,
+    92,
+    93
+   ],
+   "segments": [
+    {
+     "fr": "musique",
+     "en": "music",
+     "zh": "音乐（s 读 [z]）"
+    },
+    {
+     "fr": "message",
+     "en": "message",
+     "zh": "消息（ss 读 [s]）"
+    },
+    {
+     "fr": "ils écoutent / ils s'écoutent",
+     "en": "they listen / they listen to each other",
+     "zh": "他们听 / 他们互相听"
+    },
+    {
+     "fr": "douce / douze",
+     "en": "soft, sweet (f.) / twelve",
+     "zh": "温柔的（阴性）/ 十二"
+    },
+    {
+     "fr": "zoo / zoo",
+     "en": "zoo / zoo",
+     "zh": "动物园 / 动物园（相同）"
+    },
+    {
+     "fr": "ils écrivent / ils s'écrivent",
+     "en": "they write / they write to each other",
+     "zh": "他们写 / 他们互相写信"
+    },
+    {
+     "fr": "ils s'aiment / ils s'aiment",
+     "en": "they love each other / they love each other",
+     "zh": "他们相爱 / 他们相爱（相同）"
+    },
+    {
+     "fr": "Je suis journaliste pour une émission sportive.",
+     "en": "I'm a journalist for a sports programme.",
+     "zh": "我是一个体育节目的记者。"
+    },
+    {
+     "fr": "La télévision française présente les nouveaux épisodes d'un magazine.",
+     "en": "French television is showing the new episodes of a magazine programme.",
+     "zh": "法国电视台播出一档专题节目的新几集。"
+    },
+    {
+     "fr": "Ils visitent souvent des expositions dans des musées en France.",
+     "en": "They often visit exhibitions in museums in France.",
+     "zh": "他们经常在法国的博物馆里参观展览。"
+    },
+    {
+     "fr": "Un groupe de onze garçons aiment aller au cinéma et cuisiner le soir.",
+     "en": "A group of eleven boys like going to the cinema and cooking in the evening.",
+     "zh": "一群十一个男孩喜欢晚上去看电影和做饭。"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : la journaliste et l'homme",
+   "titleZh": "6 单元小结：记者采访一位先生的日常",
+   "page": 92,
+   "tracks": [
+    94
+   ],
+   "segments": [
+    {
+     "fr": "Bonjour, monsieur, je suis journaliste.",
+     "en": "Hello, sir, I'm a journalist.",
+     "zh": "先生您好，我是记者。",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Je fais une émission sur les activités des Français.",
+     "en": "I'm making a programme about what French people do.",
+     "zh": "我在做一个关于法国人日常活动的节目。",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Vous voulez bien répondre à mes questions ?",
+     "en": "Would you mind answering my questions?",
+     "zh": "您愿意回答我的问题吗？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "D'accord.",
+     "en": "All right.",
+     "zh": "好的。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "À quelle heure vous vous levez ?",
+     "en": "What time do you get up?",
+     "zh": "您几点起床？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Je me lève tous les jours à sept heures moins le quart.",
+     "en": "I get up every day at a quarter to seven.",
+     "zh": "我每天七点差一刻起床。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Qu'est-ce que vous faites le matin ?",
+     "en": "What do you do in the morning?",
+     "zh": "您早上做什么？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Je prends mon petit déjeuner, je me douche, je m'habille et je vais travailler.",
+     "en": "I have my breakfast, shower, get dressed and go to work.",
+     "zh": "我吃早餐、洗澡、穿衣服，然后去上班。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Le soir, vous rentrez à quelle heure ?",
+     "en": "What time do you get home in the evening?",
+     "zh": "晚上您几点回家？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "J'arrête de travailler à dix-huit heures.",
+     "en": "I stop working at six p.m.",
+     "zh": "我十八点下班。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Je suis à la maison à dix-huit heures vingt.",
+     "en": "I'm home at twenty past six.",
+     "zh": "十八点二十到家。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "À la maison, vous faites quoi ?",
+     "en": "What do you do at home?",
+     "zh": "在家您做什么？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Je m'occupe des enfants, je fais la cuisine, la vaisselle et parfois le ménage.",
+     "en": "I look after the children, cook, do the dishes and sometimes the housework.",
+     "zh": "我照顾孩子、做饭、洗碗，有时候打扫卫生。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Et le soir, qu'est-ce que vous faites ?",
+     "en": "And in the evening, what do you do?",
+     "zh": "那晚上您做什么？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "J'aime beaucoup lire et jouer à des jeux vidéo.",
+     "en": "I really like reading and playing video games.",
+     "zh": "我很喜欢看书和打电子游戏。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Le week-end, vous faites des sorties ?",
+     "en": "Do you go out at the weekend?",
+     "zh": "周末您出去玩吗？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Oui, avec ma femme et mes enfants nous allons souvent au cinéma et au musée.",
+     "en": "Yes, with my wife and children we often go to the cinema and the museum.",
+     "zh": "出去，我和妻子、孩子们经常去电影院和博物馆。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Merci beaucoup, monsieur, bonne journée !",
+     "en": "Thank you very much, sir, have a nice day!",
+     "zh": "非常感谢，先生，祝您今天愉快！",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "À vous aussi !",
+     "en": "You too!",
+     "zh": "您也是！",
+     "speaker": "L'homme"
+    }
+   ]
+  },
+  {
+   "title": "6E Idées de lecture",
+   "titleZh": "6E 阅读推荐（四位法语漫画主角）",
+   "page": 94,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Tous les lundis, découvrez quatre héros de bande dessinée !",
+     "en": "Every Monday, discover four comic-book heroes!",
+     "zh": "每周一，来认识四位漫画主角！"
+    },
+    {
+     "fr": "Aujourd'hui : la BD francophone. Qui sont ces personnages ?",
+     "en": "Today: French-language comics. Who are these characters?",
+     "zh": "今天：法语漫画。这些人物是谁？"
+    },
+    {
+     "fr": "C'est la vie de Paul. Il habite à Montréal.",
+     "en": "It's the life of Paul. He lives in Montreal.",
+     "zh": "这是 Paul 的生活。他住在蒙特利尔。"
+    },
+    {
+     "fr": "Il a une fille et il est auteur de bandes dessinées.",
+     "en": "He has a daughter and he is a comic-book author.",
+     "zh": "他有一个女儿，是漫画作者。"
+    },
+    {
+     "fr": "Pourquoi on aime Paul ? Paul est un homme gentil et calme.",
+     "en": "Why do we like Paul? Paul is a kind and calm man.",
+     "zh": "为什么大家喜欢 Paul？Paul 是个善良、安静的男人。"
+    },
+    {
+     "fr": "Il a une vie simple.",
+     "en": "He has a simple life.",
+     "zh": "他过着简单的生活。"
+    },
+    {
+     "fr": "Il s'occupe de sa mère malade et de sa fille.",
+     "en": "He looks after his sick mother and his daughter.",
+     "zh": "他照顾生病的母亲和女儿。"
+    },
+    {
+     "fr": "C'est la vie de Joséphine. Elle habite à Paris.",
+     "en": "It's the life of Joséphine. She lives in Paris.",
+     "zh": "这是 Joséphine 的生活。她住在巴黎。"
+    },
+    {
+     "fr": "Elle a 30 ans. Elle est célibataire.",
+     "en": "She is 30. She is single.",
+     "zh": "她 30 岁，单身。"
+    },
+    {
+     "fr": "Elle a un chat. Il s'appelle Bradpitt.",
+     "en": "She has a cat. His name is Bradpitt.",
+     "zh": "她有一只猫，名叫 Bradpitt。"
+    },
+    {
+     "fr": "Pourquoi on aime Joséphine ? Elle est sympathique et drôle.",
+     "en": "Why do we like Joséphine? She is friendly and funny.",
+     "zh": "为什么大家喜欢 Joséphine？她友好又有趣。"
+    },
+    {
+     "fr": "Elle fait beaucoup de sorties avec ses amis, Cyril et Rose.",
+     "en": "She goes out a lot with her friends, Cyril and Rose.",
+     "zh": "她经常和朋友 Cyril、Rose 一起出去玩。"
+    },
+    {
+     "fr": "Ils parlent beaucoup parce qu'ils sont bavards !",
+     "en": "They talk a lot because they are chatty!",
+     "zh": "他们话很多，因为他们都爱聊天！"
+    },
+    {
+     "fr": "C'est la vie d'Aya. Elle a 19 ans.",
+     "en": "It's the life of Aya. She is 19.",
+     "zh": "这是 Aya 的生活。她 19 岁。"
+    },
+    {
+     "fr": "Elle habite à Abidjan.",
+     "en": "She lives in Abidjan.",
+     "zh": "她住在阿比让。"
+    },
+    {
+     "fr": "Elle est étudiante et veut être médecin.",
+     "en": "She is a student and wants to be a doctor.",
+     "zh": "她是大学生，想当医生。"
+    },
+    {
+     "fr": "Pourquoi on aime Aya ? Elle est généreuse : elle fait beaucoup de choses pour ses amies.",
+     "en": "Why do we like Aya? She is generous: she does a lot for her friends.",
+     "zh": "为什么大家喜欢 Aya？她很大方：为朋友们做很多事。"
+    },
+    {
+     "fr": "Elle est sérieuse et elle est parfois stressée.",
+     "en": "She is serious and she is sometimes stressed.",
+     "zh": "她很认真，有时候会紧张。"
+    },
+    {
+     "fr": "C'est la vie de Lucky Luke. Il est en Amérique.",
+     "en": "It's the life of Lucky Luke. He is in America.",
+     "zh": "这是 Lucky Luke 的生活。他在美洲。"
+    },
+    {
+     "fr": "Il a un cheval intelligent, Jolly Jumper.",
+     "en": "He has a clever horse, Jolly Jumper.",
+     "zh": "他有一匹聪明的马，叫 Jolly Jumper。"
+    },
+    {
+     "fr": "Il met des personnes méchantes en prison.",
+     "en": "He puts bad people in prison.",
+     "zh": "他把坏人关进监狱。"
+    },
+    {
+     "fr": "Pourquoi on aime Lucky Luke ? Il se promène dans l'ouest de l'Amérique.",
+     "en": "Why do we like Lucky Luke? He travels around the American West.",
+     "zh": "为什么大家喜欢 Lucky Luke？他在美国西部四处游走。"
+    },
+    {
+     "fr": "Il aime l'aventure.",
+     "en": "He loves adventure.",
+     "zh": "他喜欢冒险。"
+    },
+    {
+     "fr": "C'est un cow-boy gentil et courageux.",
+     "en": "He is a kind and brave cowboy.",
+     "zh": "他是一个善良又勇敢的牛仔。"
+    }
+   ]
+  },
+  {
+   "title": "6F Une série à suivre !",
+   "titleZh": "6F 值得追的剧！（Jade 和 Léa 聊电视剧）",
+   "page": 95,
+   "tracks": [
+    95
+   ],
+   "segments": [
+    {
+     "fr": "Allô, Léa ? C'est Jade. Ça va ?",
+     "en": "Hello, Léa? It's Jade. How are you?",
+     "zh": "喂，Léa？我是 Jade。你好吗？",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Oui, très bien, et toi ?",
+     "en": "Yes, very well, and you?",
+     "zh": "很好，你呢？",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Bien. Qu'est-ce que tu fais ?",
+     "en": "Fine. What are you doing?",
+     "zh": "挺好。你在做什么？",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Je viens de faire la vaisselle et je regarde un film.",
+     "en": "I've just done the dishes and I'm watching a film.",
+     "zh": "我刚洗完碗，正在看电影。",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Moi, je préfère les séries.",
+     "en": "I prefer series.",
+     "zh": "我呢，更喜欢看剧。",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Stan et moi, nous venons de regarder un épisode de Baron noir.",
+     "en": "Stan and I have just watched an episode of Baron noir.",
+     "zh": "我和 Stan 刚看了一集《Baron noir》。",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Une série politique avec Kad Merad.",
+     "en": "A political series with Kad Merad.",
+     "zh": "一部 Kad Merad 主演的政治剧。",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Kad Merad ? C'est qui ?",
+     "en": "Kad Merad? Who's that?",
+     "zh": "Kad Merad？是谁？",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Mais tu sais, il est brun, il a la barbe et il est un peu chauve.",
+     "en": "Oh you know, he has dark hair, a beard and he's a bit bald.",
+     "zh": "你知道的呀，他棕色头发，留着胡子，有点秃。",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Ah oui ! Et elle est bien cette série ?",
+     "en": "Oh yes! And is this series good?",
+     "zh": "啊对！这部剧好看吗？",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Oui, très bien. Et toi, tu regardes des séries ?",
+     "en": "Yes, very good. And you, do you watch series?",
+     "zh": "好看，很不错。你呢，你看剧吗？",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "J'aime beaucoup Dix pour cent.",
+     "en": "I really like Dix pour cent.",
+     "zh": "我很喜欢《Dix pour cent》。",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Ah oui, c'est avec… Comment elle s'appelle déjà ?",
+     "en": "Oh yes, it's with… What's her name again?",
+     "zh": "啊对，是那个……她叫什么来着？",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Elle est grande, mince, blonde et elle a les yeux verts.",
+     "en": "She's tall, slim, blonde and she has green eyes.",
+     "zh": "她高高的、瘦瘦的、金发，眼睛是绿色的。",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Camille Cottin ?",
+     "en": "Camille Cottin?",
+     "zh": "Camille Cottin？",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Mais elle n'est pas blonde, elle a les cheveux châtains.",
+     "en": "But she isn't blonde, she has chestnut-brown hair.",
+     "zh": "可她不是金发，她的头发是栗色的。",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Oui, peut-être. Elle parle de quoi, cette série ?",
+     "en": "Yes, maybe. What's this series about?",
+     "zh": "嗯，也许吧。这部剧讲的是什么？",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "D'une agence d'acteurs. C'est très sympa !",
+     "en": "An actors' agency. It's really nice!",
+     "zh": "讲一家演员经纪公司。很好看！",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Ok.",
+     "en": "OK.",
+     "zh": "好。",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Je veux aussi regarder la nouvelle saison du Bureau des légendes.",
+     "en": "I also want to watch the new season of Le Bureau des légendes.",
+     "zh": "我还想看《Le Bureau des légendes》的新一季。",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Elle vient de commencer.",
+     "en": "It has just started.",
+     "zh": "它刚开播。",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "J'adore l'acteur principal, Mathieu Kassovitz !",
+     "en": "I love the lead actor, Mathieu Kassovitz!",
+     "zh": "我特别喜欢男主角 Mathieu Kassovitz！",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "C'est vrai, il est beau avec ses cheveux bruns et ses yeux noirs.",
+     "en": "True, he's handsome with his dark hair and dark eyes.",
+     "zh": "确实，他棕色头发、黑眼睛，很帅。",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "J'aime beaucoup son grand nez. Il est original !",
+     "en": "I really like his big nose. It's distinctive!",
+     "zh": "我很喜欢他的大鼻子。很特别！",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "C'est surtout un très bon acteur ! Et cette série est géniale.",
+     "en": "Above all he's a very good actor! And this series is brilliant.",
+     "zh": "关键是他是个很棒的演员！而且这部剧太精彩了。",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "De quoi elle parle ?",
+     "en": "What is it about?",
+     "zh": "它讲的是什么？",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Des services secrets.",
+     "en": "The secret services.",
+     "zh": "讲情报部门。",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Dans le premier épisode, Mathieu Kassovitz arrive à Paris.",
+     "en": "In the first episode, Mathieu Kassovitz arrives in Paris.",
+     "zh": "第一集里，Mathieu Kassovitz 来到巴黎。",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Il vient de finir une mission dans un pays étranger avec une fausse identité.",
+     "en": "He has just finished a mission in a foreign country under a false identity.",
+     "zh": "他刚用假身份在国外完成了一项任务。",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "Regardez, Stan et toi, vous allez adorer !",
+     "en": "Watch it, you and Stan, you're going to love it!",
+     "zh": "你和 Stan 看看吧，你们会爱上它的！",
+     "speaker": "Léa"
+    },
+    {
+     "fr": "D'accord, merci. Bonne soirée !",
+     "en": "OK, thanks. Have a good evening!",
+     "zh": "好的，谢谢。晚上愉快！",
+     "speaker": "Jade"
+    },
+    {
+     "fr": "Bonne soirée à toi aussi ! Salut !",
+     "en": "Good evening to you too! Bye!",
+     "zh": "你也晚上愉快！拜拜！",
+     "speaker": "Léa"
+    }
+   ]
+  },
+  {
+   "title": "6G Casting",
+   "titleZh": "6G 选角启事（电影《L'anniversaire》）",
+   "page": 96,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Pour notre film, L'anniversaire, nous cherchons 4 acteurs.",
+     "en": "For our film, L'anniversaire, we are looking for 4 actors.",
+     "zh": "我们的电影《L'anniversaire》（生日）在找 4 位演员。"
+    },
+    {
+     "fr": "Arthur (23 ans) : il a la moustache et les yeux marron.",
+     "en": "Arthur (23): he has a moustache and brown eyes.",
+     "zh": "Arthur（23 岁）：他留着小胡子，眼睛是棕色的。"
+    },
+    {
+     "fr": "Il est drôle et sociable.",
+     "en": "He is funny and sociable.",
+     "zh": "他有趣，爱交际。"
+    },
+    {
+     "fr": "Il aime faire la fête avec ses amis. Il sort souvent !",
+     "en": "He likes partying with his friends. He goes out often!",
+     "zh": "他喜欢和朋友聚会玩乐。他经常出门！"
+    },
+    {
+     "fr": "Marion (24 ans) : elle est petite et elle a les cheveux courts.",
+     "en": "Marion (24): she is short and has short hair.",
+     "zh": "Marion（24 岁）：她个子小，短头发。"
+    },
+    {
+     "fr": "Elle est sympa et bavarde.",
+     "en": "She is nice and chatty.",
+     "zh": "她人很好，爱聊天。"
+    },
+    {
+     "fr": "Elle travaille tard et elle ne dort pas beaucoup.",
+     "en": "She works late and doesn't sleep much.",
+     "zh": "她工作到很晚，睡得不多。"
+    },
+    {
+     "fr": "Patrick, le père d'Arthur (50 ans) : il est mince et il a les cheveux gris.",
+     "en": "Patrick, Arthur's father (50): he is slim and has grey hair.",
+     "zh": "Patrick，Arthur 的父亲（50 岁）：他很瘦，头发灰白。"
+    },
+    {
+     "fr": "Il est calme, sérieux et timide.",
+     "en": "He is calm, serious and shy.",
+     "zh": "他安静、认真、害羞。"
+    },
+    {
+     "fr": "Il aime rester à la maison avec son gros chien.",
+     "en": "He likes staying at home with his big dog.",
+     "zh": "他喜欢和他的大狗待在家里。"
+    },
+    {
+     "fr": "Martine, la mère d'Arthur (50 ans) : elle a les cheveux roux et frisés.",
+     "en": "Martine, Arthur's mother (50): she has curly red hair.",
+     "zh": "Martine，Arthur 的母亲（50 岁）：她一头红色卷发。"
+    },
+    {
+     "fr": "Elle est dynamique et généreuse.",
+     "en": "She is energetic and generous.",
+     "zh": "她有活力，又大方。"
+    },
+    {
+     "fr": "Elle part souvent en week-end sans son mari.",
+     "en": "She often goes away for the weekend without her husband.",
+     "zh": "她经常不带丈夫自己去度周末。"
+    },
+    {
+     "fr": "Histoire : Arthur et ses parents sortent pour fêter l'anniversaire d'Arthur.",
+     "en": "Story: Arthur and his parents go out to celebrate Arthur's birthday.",
+     "zh": "剧情：Arthur 和父母出门庆祝 Arthur 的生日。"
+    },
+    {
+     "fr": "Ils vont au restaurant.",
+     "en": "They go to a restaurant.",
+     "zh": "他们去餐厅。"
+    },
+    {
+     "fr": "Ils rencontrent Marion, la serveuse, et une aventure étrange commence !",
+     "en": "They meet Marion, the waitress, and a strange adventure begins!",
+     "zh": "他们遇到了女服务员 Marion，一场奇怪的冒险开始了！"
+    },
+    {
+     "fr": "Casting : le 12 et le 13 février.",
+     "en": "Casting: 12 and 13 February.",
+     "zh": "选角时间：2 月 12 日和 13 日。"
+    },
+    {
+     "fr": "Envoyez votre photo à cette adresse : anniversaire@gmail.com",
+     "en": "Send your photo to this address: anniversaire@gmail.com",
+     "zh": "请把您的照片发到这个地址：anniversaire@gmail.com"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les voyelles [ø] et [œ]",
+   "titleZh": "6 发音：元音 [ø] 和 [œ]",
+   "page": 98,
+   "tracks": [
+    98,
+    99,
+    100
+   ],
+   "segments": [
+    {
+     "fr": "jeu",
+     "en": "game",
+     "zh": "游戏（eu 读 [ø]）"
+    },
+    {
+     "fr": "jeune",
+     "en": "young",
+     "zh": "年轻的（eu 读 [œ]）"
+    },
+    {
+     "fr": "ils peuvent / il peut",
+     "en": "they can / he can",
+     "zh": "他们能 / 他能"
+    },
+    {
+     "fr": "cheveux / cheveux",
+     "en": "hair / hair",
+     "zh": "头发 / 头发（相同）"
+    },
+    {
+     "fr": "jeu / jeune",
+     "en": "game / young",
+     "zh": "游戏 / 年轻的"
+    },
+    {
+     "fr": "seul / seul",
+     "en": "alone / alone",
+     "zh": "独自的 / 独自的（相同）"
+    },
+    {
+     "fr": "elle veut / elles veulent",
+     "en": "she wants / they (f.) want",
+     "zh": "她想要 / 她们想要"
+    },
+    {
+     "fr": "Les jeux sont parfois sérieux mais aussi dangereux.",
+     "en": "Games are sometimes serious but also dangerous.",
+     "zh": "游戏有时候很严肃，但也很危险。"
+    },
+    {
+     "fr": "Les acteurs peuvent jouer pendant des heures.",
+     "en": "Actors can perform for hours.",
+     "zh": "演员们可以一连演好几个小时。"
+    },
+    {
+     "fr": "Ma sœur est courageuse, généreuse mais elle ne peut pas rester seule.",
+     "en": "My sister is brave and generous, but she can't stay on her own.",
+     "zh": "我姐姐（妹妹）勇敢、大方，但她没法一个人待着。"
+    },
+    {
+     "fr": "Les jeunes veulent souvent avoir des cheveux et des yeux différents des leurs.",
+     "en": "Young people often want to have hair and eyes different from their own.",
+     "zh": "年轻人常常想要和自己不一样的头发和眼睛。"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Alicia et Tom",
+   "titleZh": "6 单元小结：Alicia 和 Tom 玩电子游戏",
+   "page": 98,
+   "tracks": [
+    101
+   ],
+   "segments": [
+    {
+     "fr": "Tom, tu es là ? Qu'est-ce que tu fais ? Tu dors ?",
+     "en": "Tom, are you there? What are you doing? Are you asleep?",
+     "zh": "Tom，你在吗？你在干什么？在睡觉吗？",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Non, je ne dors pas !",
+     "en": "No, I'm not asleep!",
+     "zh": "没有，我没睡！",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Je viens de lire une BD et maintenant je joue à un jeu vidéo. Et toi ?",
+     "en": "I've just read a comic and now I'm playing a video game. And you?",
+     "zh": "我刚看完一本漫画，现在在打电子游戏。你呢？",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Je viens de regarder une série et à 20 heures je sors avec des amis.",
+     "en": "I've just watched a series and at 8 p.m. I'm going out with friends.",
+     "zh": "我刚看完一部剧，20 点要和朋友出去。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Mais maintenant je suis libre !",
+     "en": "But right now I'm free!",
+     "zh": "不过现在我有空！",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Tu veux jouer avec moi ?",
+     "en": "Do you want to play with me?",
+     "zh": "你想跟我一起玩吗？",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Pourquoi pas ! J'ai 45 minutes, ça va ?",
+     "en": "Why not! I've got 45 minutes, is that OK?",
+     "zh": "为什么不呢！我有 45 分钟，可以吗？",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Oui, 45 minutes c'est bien.",
+     "en": "Yes, 45 minutes is fine.",
+     "zh": "可以，45 分钟挺好。",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Comment on fait ?",
+     "en": "How do we do it?",
+     "zh": "怎么玩？",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Pour commencer, on choisit un personnage.",
+     "en": "To start, we choose a character.",
+     "zh": "首先，选一个角色。",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "D'accord.",
+     "en": "OK.",
+     "zh": "好的。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Tu préfères un homme ou une femme ?",
+     "en": "Do you prefer a man or a woman?",
+     "zh": "你想要男的还是女的？",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Une femme, bien sûr !",
+     "en": "A woman, of course!",
+     "zh": "当然是女的！",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Grande ou petite ?",
+     "en": "Tall or short?",
+     "zh": "高个子还是矮个子？",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Grande.",
+     "en": "Tall.",
+     "zh": "高个子。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Et pour les cheveux ?",
+     "en": "And for the hair?",
+     "zh": "头发呢？",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Courts et bruns.",
+     "en": "Short and dark.",
+     "zh": "短的，棕色的。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Et les yeux ?",
+     "en": "And the eyes?",
+     "zh": "眼睛呢？",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Bleus.",
+     "en": "Blue.",
+     "zh": "蓝色的。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Voilà, c'est bon pour toi ?",
+     "en": "There, is that OK for you?",
+     "zh": "好了，这样你满意吗？",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "C'est parfait. Elle est belle ! Et pour le caractère ?",
+     "en": "It's perfect. She's beautiful! And for her personality?",
+     "zh": "太完美了。她真漂亮！性格呢？",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Il y a une liste de qualités et de défauts.",
+     "en": "There's a list of good qualities and faults.",
+     "zh": "这里有一张优点和缺点的清单。",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Tu choisis une qualité et un défaut.",
+     "en": "You choose one quality and one fault.",
+     "zh": "你选一个优点和一个缺点。",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Hum… Je choisis courageuse et bavarde !",
+     "en": "Hmm… I choose brave and chatty!",
+     "zh": "嗯……我选勇敢和话多！",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Comme toi. Et comment elle s'appelle ?",
+     "en": "Like you. And what's her name?",
+     "zh": "跟你一样。那她叫什么名字？",
+     "speaker": "Tom"
+    },
+    {
+     "fr": "Alicia, comme moi !",
+     "en": "Alicia, like me!",
+     "zh": "Alicia，跟我一样！",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Ah ! Ah ! On peut commencer le jeu !",
+     "en": "Ha ha! We can start the game!",
+     "zh": "哈哈！我们可以开始游戏了！",
+     "speaker": "Tom"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "word": "Quelle heure il est ?",
+   "ipa": "/kɛ.l‿œʁ i.l‿ɛ/",
+   "zh": "现在几点了？（回答：Il est… heures）",
+   "en": "What time is it?"
+  },
+  {
+   "word": "À quelle heure ?",
+   "ipa": "/a kɛ.l‿œʁ/",
+   "zh": "在几点？（回答：À… heures）",
+   "en": "At what time?"
+  },
+  {
+   "word": "9 h (du matin)",
+   "ipa": "/nœ.v‿œʁ dy ma.tɛ̃/",
+   "zh": "（早上）九点",
+   "en": "9 o'clock (in the morning)",
+   "vocabTrack": 89
+  },
+  {
+   "word": "9 h 05 (9 h cinq)",
+   "ipa": "/nœ.v‿œʁ sɛ̃k/",
+   "zh": "九点零五分",
+   "en": "five past nine",
+   "vocabTrack": 89
+  },
+  {
+   "word": "9 h 15 (ou 9 h et quart)",
+   "ipa": "/nœ.v‿œʁ kɛ̃z/ /nœ.v‿œʁ e kaʁ/",
+   "zh": "九点十五分；九点一刻",
+   "en": "nine fifteen; quarter past nine",
+   "vocabTrack": 89
+  },
+  {
+   "word": "9 h 30 (ou 9 h et demie)",
+   "ipa": "/nœ.v‿œʁ tʁɑ̃t/ /nœ.v‿œʁ e də.mi/",
+   "zh": "九点三十分；九点半",
+   "en": "nine thirty; half past nine",
+   "vocabTrack": 89
+  },
+  {
+   "word": "9 h 45 (ou 10 h moins le quart)",
+   "ipa": "/nœ.v‿œʁ ka.ʁɑ̃t.sɛ̃k/ /di.z‿œʁ mwɛ̃ lə kaʁ/",
+   "zh": "九点四十五分；十点差一刻",
+   "en": "nine forty-five; quarter to ten",
+   "vocabTrack": 89
+  },
+  {
+   "word": "9 h 50 (ou 10 h moins dix)",
+   "ipa": "/nœ.v‿œʁ sɛ̃.kɑ̃t/ /di.z‿œʁ mwɛ̃ dis/",
+   "zh": "九点五十分；十点差十分",
+   "en": "nine fifty; ten to ten",
+   "vocabTrack": 89
+  },
+  {
+   "word": "12 h (ou midi)",
+   "ipa": "/du.z‿œʁ/ /mi.di/",
+   "zh": "十二点；中午",
+   "en": "12 o'clock; midday",
+   "vocabTrack": 89
+  },
+  {
+   "word": "16 h (ou 4 h de l'après-midi)",
+   "ipa": "/sɛ.z‿œʁ/ /ka.tʁ‿œʁ də la.pʁɛ.mi.di/",
+   "zh": "十六点；下午四点",
+   "en": "4 p.m.; four in the afternoon",
+   "vocabTrack": 89
+  },
+  {
+   "word": "21 h (ou 9 h du soir)",
+   "ipa": "/vɛ̃.te.y.n‿œʁ/ /nœ.v‿œʁ dy swaʁ/",
+   "zh": "二十一点；晚上九点",
+   "en": "9 p.m.; nine in the evening",
+   "vocabTrack": 89
+  },
+  {
+   "word": "0 h (ou minuit)",
+   "ipa": "/ze.ʁo œʁ/ /mi.nɥi/",
+   "zh": "零点；午夜",
+   "en": "midnight",
+   "vocabTrack": 89
+  },
+  {
+   "word": "le matin",
+   "ipa": "/lə ma.tɛ̃/",
+   "zh": "早上；上午",
+   "en": "the morning; in the morning"
+  },
+  {
+   "word": "l'après-midi (m.)",
+   "ipa": "/la.pʁɛ.mi.di/",
+   "zh": "下午",
+   "en": "the afternoon; in the afternoon"
+  },
+  {
+   "word": "le soir",
+   "ipa": "/lə swaʁ/",
+   "zh": "晚上",
+   "en": "the evening; in the evening"
+  },
+  {
+   "word": "me, te, se, nous, vous",
+   "ipa": "/mə tə sə nu vu/",
+   "zh": "自反代词（代词式动词用）：je me lève, tu te lèves, il se lève",
+   "en": "reflexive pronouns (myself, yourself…)"
+  },
+  {
+   "word": "se réveiller",
+   "ipa": "/sə ʁe.ve.je/",
+   "zh": "醒来",
+   "en": "to wake up",
+   "vocabTrack": 89
+  },
+  {
+   "word": "se lever",
+   "ipa": "/sə lə.ve/",
+   "zh": "起床",
+   "en": "to get up",
+   "vocabTrack": 89
+  },
+  {
+   "word": "se doucher",
+   "ipa": "/sə du.ʃe/",
+   "zh": "洗澡；淋浴",
+   "en": "to have a shower",
+   "vocabTrack": 89
+  },
+  {
+   "word": "se brosser les dents",
+   "ipa": "/sə bʁɔ.se le dɑ̃/",
+   "zh": "刷牙",
+   "en": "to brush one's teeth",
+   "vocabTrack": 89
+  },
+  {
+   "word": "se raser",
+   "ipa": "/sə ʁa.ze/",
+   "zh": "刮胡子",
+   "en": "to shave",
+   "vocabTrack": 89
+  },
+  {
+   "word": "se coiffer",
+   "ipa": "/sə kwa.fe/",
+   "zh": "梳头；做头发",
+   "en": "to do one's hair",
+   "vocabTrack": 89
+  },
+  {
+   "word": "se maquiller",
+   "ipa": "/sə ma.ki.je/",
+   "zh": "化妆",
+   "en": "to put on make-up",
+   "vocabTrack": 89
+  },
+  {
+   "word": "s'habiller",
+   "ipa": "/sa.bi.je/",
+   "zh": "穿衣服",
+   "en": "to get dressed",
+   "vocabTrack": 89
+  },
+  {
+   "word": "se préparer",
+   "ipa": "/sə pʁe.pa.ʁe/",
+   "zh": "做准备；收拾自己",
+   "en": "to get ready",
+   "vocabTrack": 89
+  },
+  {
+   "word": "prendre son petit déjeuner",
+   "ipa": "/pʁɑ̃dʁ sɔ̃ pə.ti de.ʒœ.ne/",
+   "zh": "吃早餐",
+   "en": "to have breakfast",
+   "vocabTrack": 89
+  },
+  {
+   "word": "s'occuper des enfants",
+   "ipa": "/sɔ.ky.pe de.z‿ɑ̃.fɑ̃/",
+   "zh": "照顾孩子",
+   "en": "to look after the children",
+   "vocabTrack": 89
+  },
+  {
+   "word": "se coucher",
+   "ipa": "/sə ku.ʃe/",
+   "zh": "上床睡觉",
+   "en": "to go to bed",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire à manger",
+   "ipa": "/fɛʁ a mɑ̃.ʒe/",
+   "zh": "做饭（做吃的）",
+   "en": "to make something to eat",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire la cuisine, cuisiner",
+   "ipa": "/fɛʁ la kɥi.zin/ /kɥi.zi.ne/",
+   "zh": "做饭；烹饪",
+   "en": "to cook",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire les courses",
+   "ipa": "/fɛʁ le kuʁs/",
+   "zh": "买菜；采购",
+   "en": "to do the shopping",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire la vaisselle",
+   "ipa": "/fɛʁ la vɛ.sɛl/",
+   "zh": "洗碗",
+   "en": "to do the dishes",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire le ménage",
+   "ipa": "/fɛʁ lə me.naʒ/",
+   "zh": "打扫卫生；做家务",
+   "en": "to do the housework",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire une lessive",
+   "ipa": "/fɛʁ yn le.siv/",
+   "zh": "洗（一次）衣服",
+   "en": "to do a load of washing",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire du bricolage, bricoler",
+   "ipa": "/fɛʁ dy bʁi.kɔ.laʒ/ /bʁi.kɔ.le/",
+   "zh": "做手工修理；自己动手修修弄弄",
+   "en": "to do DIY",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire du jardinage, jardiner",
+   "ipa": "/fɛʁ dy ʒaʁ.di.naʒ/ /ʒaʁ.di.ne/",
+   "zh": "做园艺；打理花园",
+   "en": "to do gardening",
+   "vocabTrack": 89
+  },
+  {
+   "word": "aller à un cours de dessin, dessiner",
+   "ipa": "/a.le a œ̃ kuʁ də de.sɛ̃/ /de.si.ne/",
+   "zh": "去上绘画课；画画",
+   "en": "to go to a drawing class; to draw",
+   "vocabTrack": 89
+  },
+  {
+   "word": "écouter de la musique",
+   "ipa": "/e.ku.te də la my.zik/",
+   "zh": "听音乐",
+   "en": "to listen to music",
+   "vocabTrack": 89
+  },
+  {
+   "word": "écouter la radio",
+   "ipa": "/e.ku.te la ʁa.djo/",
+   "zh": "听广播",
+   "en": "to listen to the radio",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire du jogging",
+   "ipa": "/fɛʁ dy dʒɔ.ɡiŋ/",
+   "zh": "跑步；慢跑",
+   "en": "to go jogging",
+   "vocabTrack": 89
+  },
+  {
+   "word": "faire du sport",
+   "ipa": "/fɛʁ dy spɔʁ/",
+   "zh": "做运动",
+   "en": "to do sport",
+   "vocabTrack": 89
+  },
+  {
+   "word": "jouer à un jeu vidéo",
+   "ipa": "/ʒwe a œ̃ ʒø vi.de.o/",
+   "zh": "玩电子游戏",
+   "en": "to play a video game",
+   "vocabTrack": 89
+  },
+  {
+   "word": "lire",
+   "ipa": "/liʁ/",
+   "zh": "阅读；看书",
+   "en": "to read",
+   "vocabTrack": 89
+  },
+  {
+   "word": "se promener",
+   "ipa": "/sə pʁɔm.ne/",
+   "zh": "散步",
+   "en": "to go for a walk",
+   "vocabTrack": 89
+  },
+  {
+   "word": "regarder la télévision",
+   "ipa": "/ʁə.ɡaʁ.de la te.le.vi.zjɔ̃/",
+   "zh": "看电视",
+   "en": "to watch television",
+   "vocabTrack": 89
+  },
+  {
+   "word": "surfer sur Internet",
+   "ipa": "/sœʁ.fe syʁ ɛ̃.tɛʁ.nɛt/",
+   "zh": "上网",
+   "en": "to surf the Internet",
+   "vocabTrack": 89
+  },
+  {
+   "word": "voir des amis",
+   "ipa": "/vwaʁ de.z‿a.mi/",
+   "zh": "见朋友",
+   "en": "to see friends",
+   "vocabTrack": 89
+  },
+  {
+   "word": "une sortie",
+   "ipa": "/yn sɔʁ.ti/",
+   "zh": "外出（游玩）；出门活动",
+   "en": "an outing"
+  },
+  {
+   "word": "aller à un concert",
+   "ipa": "/a.le a œ̃ kɔ̃.sɛʁ/",
+   "zh": "去听音乐会 / 演唱会",
+   "en": "to go to a concert",
+   "vocabTrack": 89
+  },
+  {
+   "word": "aller au cinéma",
+   "ipa": "/a.le o si.ne.ma/",
+   "zh": "去看电影",
+   "en": "to go to the cinema",
+   "vocabTrack": 89
+  },
+  {
+   "word": "aller au musée",
+   "ipa": "/a.le o my.ze/",
+   "zh": "去博物馆",
+   "en": "to go to the museum",
+   "vocabTrack": 89
+  },
+  {
+   "word": "aller au théâtre",
+   "ipa": "/a.le o te.atʁ/",
+   "zh": "去剧院看戏",
+   "en": "to go to the theatre",
+   "vocabTrack": 89
+  },
+  {
+   "word": "voir une exposition",
+   "ipa": "/vwaʁ yn ɛk.spo.zi.sjɔ̃/",
+   "zh": "看展览",
+   "en": "to see an exhibition",
+   "vocabTrack": 89
+  },
+  {
+   "word": "toujours",
+   "ipa": "/tu.ʒuʁ/",
+   "zh": "总是",
+   "en": "always"
+  },
+  {
+   "word": "souvent",
+   "ipa": "/su.vɑ̃/",
+   "zh": "经常",
+   "en": "often"
+  },
+  {
+   "word": "parfois",
+   "ipa": "/paʁ.fwa/",
+   "zh": "有时候",
+   "en": "sometimes"
+  },
+  {
+   "word": "rarement",
+   "ipa": "/ʁaʁ.mɑ̃/",
+   "zh": "很少",
+   "en": "rarely"
+  },
+  {
+   "word": "jamais",
+   "ipa": "/ʒa.mɛ/",
+   "zh": "从不（ne… jamais）",
+   "en": "never"
+  },
+  {
+   "word": "tous les lundis",
+   "ipa": "/tu le lœ̃.di/",
+   "zh": "每周一（= le lundi）",
+   "en": "every Monday"
+  },
+  {
+   "word": "pouvoir",
+   "ipa": "/pu.vwaʁ/",
+   "zh": "能；可以（je peux, nous pouvons）",
+   "en": "can, to be able to"
+  },
+  {
+   "word": "vouloir",
+   "ipa": "/vu.lwaʁ/",
+   "zh": "想要；愿意（je veux, nous voulons）",
+   "en": "to want"
+  },
+  {
+   "word": "Ça te dit ?",
+   "ipa": "/sa tə di/",
+   "zh": "你有兴趣吗？（提议时用；对您：Ça vous dit ?）",
+   "en": "Do you fancy it?"
+  },
+  {
+   "word": "d'accord",
+   "ipa": "/da.kɔʁ/",
+   "zh": "好的；同意",
+   "en": "OK, all right"
+  },
+  {
+   "word": "pourquoi pas",
+   "ipa": "/puʁ.kwa pa/",
+   "zh": "为什么不呢；可以啊",
+   "en": "why not"
+  },
+  {
+   "word": "avec plaisir",
+   "ipa": "/a.vɛk ple.ziʁ/",
+   "zh": "很乐意",
+   "en": "with pleasure"
+  },
+  {
+   "word": "désolé / désolée",
+   "ipa": "/de.zɔ.le/",
+   "zh": "抱歉的：Je suis désolé(e)",
+   "en": "sorry"
+  },
+  {
+   "word": "avoir envie (de)",
+   "ipa": "/a.vwa.ʁ‿ɑ̃.vi/",
+   "zh": "想要（做某事）：Je n'ai pas envie",
+   "en": "to feel like (doing)"
+  },
+  {
+   "word": "libre",
+   "ipa": "/libʁ/",
+   "zh": "有空的；自由的",
+   "en": "free, available"
+  },
+  {
+   "word": "une émission",
+   "ipa": "/y.n‿e.mi.sjɔ̃/",
+   "zh": "（电视、广播）节目",
+   "en": "a (TV / radio) programme"
+  },
+  {
+   "word": "une série",
+   "ipa": "/yn se.ʁi/",
+   "zh": "电视剧；连续剧",
+   "en": "a (TV) series"
+  },
+  {
+   "word": "un personnage",
+   "ipa": "/œ̃ pɛʁ.sɔ.naʒ/",
+   "zh": "人物；角色",
+   "en": "a character"
+  },
+  {
+   "word": "qui",
+   "ipa": "/ki/",
+   "zh": "谁（问人）：C'est qui ?",
+   "en": "who"
+  },
+  {
+   "word": "grand(e) ≠ petit(e)",
+   "ipa": "/ɡʁɑ̃(d)/ ≠ /pə.ti(t)/",
+   "zh": "高大的 ≠ 矮小的",
+   "en": "tall ≠ short",
+   "vocabTrack": 96
+  },
+  {
+   "word": "gros(se) ≠ mince",
+   "ipa": "/ɡʁo(s)/ ≠ /mɛ̃s/",
+   "zh": "胖的 ≠ 瘦的；苗条的",
+   "en": "fat ≠ slim",
+   "vocabTrack": 96
+  },
+  {
+   "word": "la barbe",
+   "ipa": "/la baʁb/",
+   "zh": "（下巴上的）胡子",
+   "en": "beard",
+   "vocabTrack": 96
+  },
+  {
+   "word": "la moustache",
+   "ipa": "/la mus.taʃ/",
+   "zh": "小胡子；八字胡",
+   "en": "moustache",
+   "vocabTrack": 96
+  },
+  {
+   "word": "le nez",
+   "ipa": "/lə ne/",
+   "zh": "鼻子",
+   "en": "nose",
+   "vocabTrack": 96
+  },
+  {
+   "word": "les yeux",
+   "ipa": "/le.z‿jø/",
+   "zh": "眼睛（复数；单数 un œil）",
+   "en": "eyes",
+   "vocabTrack": 96
+  },
+  {
+   "word": "bleus",
+   "ipa": "/blø/",
+   "zh": "蓝色的（les yeux bleus）",
+   "en": "blue",
+   "vocabTrack": 96
+  },
+  {
+   "word": "marron",
+   "ipa": "/ma.ʁɔ̃/",
+   "zh": "棕色的（不变形：les yeux marron）",
+   "en": "brown",
+   "vocabTrack": 96
+  },
+  {
+   "word": "noirs",
+   "ipa": "/nwaʁ/",
+   "zh": "黑色的（les yeux noirs）",
+   "en": "black, dark",
+   "vocabTrack": 96
+  },
+  {
+   "word": "verts",
+   "ipa": "/vɛʁ/",
+   "zh": "绿色的（les yeux verts）",
+   "en": "green",
+   "vocabTrack": 96
+  },
+  {
+   "word": "les cheveux (m.)",
+   "ipa": "/le ʃə.vø/",
+   "zh": "头发",
+   "en": "hair"
+  },
+  {
+   "word": "blancs",
+   "ipa": "/blɑ̃/",
+   "zh": "白色的（头发）",
+   "en": "white",
+   "vocabTrack": 96
+  },
+  {
+   "word": "blonds",
+   "ipa": "/blɔ̃/",
+   "zh": "金色的（头发）",
+   "en": "blond",
+   "vocabTrack": 96
+  },
+  {
+   "word": "bruns",
+   "ipa": "/bʁœ̃/",
+   "zh": "棕色的；深色的（头发）",
+   "en": "dark brown",
+   "vocabTrack": 96
+  },
+  {
+   "word": "châtains",
+   "ipa": "/ʃɑ.tɛ̃/",
+   "zh": "栗色的（头发）",
+   "en": "chestnut brown",
+   "vocabTrack": 96
+  },
+  {
+   "word": "gris",
+   "ipa": "/ɡʁi/",
+   "zh": "灰白的（头发）",
+   "en": "grey",
+   "vocabTrack": 96
+  },
+  {
+   "word": "roux",
+   "ipa": "/ʁu/",
+   "zh": "红棕色的（头发）",
+   "en": "red, ginger",
+   "vocabTrack": 96
+  },
+  {
+   "word": "courts ≠ longs",
+   "ipa": "/kuʁ/ ≠ /lɔ̃/",
+   "zh": "短的 ≠ 长的（头发）",
+   "en": "short ≠ long",
+   "vocabTrack": 96
+  },
+  {
+   "word": "frisés ≠ raides",
+   "ipa": "/fʁi.ze/ ≠ /ʁɛd/",
+   "zh": "卷的 ≠ 直的（头发）",
+   "en": "curly ≠ straight",
+   "vocabTrack": 96
+  },
+  {
+   "word": "être chauve",
+   "ipa": "/ɛtʁ ʃov/",
+   "zh": "秃顶",
+   "en": "to be bald",
+   "vocabTrack": 96
+  },
+  {
+   "word": "bavard(e)",
+   "ipa": "/ba.vaʁ(d)/",
+   "zh": "话多的；爱聊天的",
+   "en": "talkative, chatty",
+   "vocabTrack": 96
+  },
+  {
+   "word": "calme",
+   "ipa": "/kalm/",
+   "zh": "安静的；沉稳的",
+   "en": "calm",
+   "vocabTrack": 96
+  },
+  {
+   "word": "courageux (courageuse)",
+   "ipa": "/ku.ʁa.ʒø/ /ku.ʁa.ʒøz/",
+   "zh": "勇敢的",
+   "en": "brave",
+   "vocabTrack": 96
+  },
+  {
+   "word": "drôle",
+   "ipa": "/dʁol/",
+   "zh": "有趣的；搞笑的",
+   "en": "funny",
+   "vocabTrack": 96
+  },
+  {
+   "word": "dynamique",
+   "ipa": "/di.na.mik/",
+   "zh": "有活力的",
+   "en": "energetic",
+   "vocabTrack": 96
+  },
+  {
+   "word": "généreux (généreuse)",
+   "ipa": "/ʒe.ne.ʁø/ /ʒe.ne.ʁøz/",
+   "zh": "慷慨的；大方的",
+   "en": "generous",
+   "vocabTrack": 96
+  },
+  {
+   "word": "gentil (gentille) ≠ méchant(e)",
+   "ipa": "/ʒɑ̃.ti/ /ʒɑ̃.tij/ ≠ /me.ʃɑ̃(t)/",
+   "zh": "善良的；友好的 ≠ 凶的；坏的",
+   "en": "kind ≠ nasty, mean",
+   "vocabTrack": 96
+  },
+  {
+   "word": "intelligent(e)",
+   "ipa": "/ɛ̃.te.li.ʒɑ̃(t)/",
+   "zh": "聪明的",
+   "en": "intelligent, clever",
+   "vocabTrack": 96
+  },
+  {
+   "word": "sérieux (sérieuse)",
+   "ipa": "/se.ʁjø/ /se.ʁjøz/",
+   "zh": "认真的；严肃的",
+   "en": "serious",
+   "vocabTrack": 96
+  },
+  {
+   "word": "sociable",
+   "ipa": "/sɔ.sjabl/",
+   "zh": "爱交际的；合群的",
+   "en": "sociable",
+   "vocabTrack": 96
+  },
+  {
+   "word": "stressé(e)",
+   "ipa": "/stʁe.se/",
+   "zh": "紧张的；压力大的",
+   "en": "stressed",
+   "vocabTrack": 96
+  },
+  {
+   "word": "sympathique, sympa (fam.)",
+   "ipa": "/sɛ̃.pa.tik/ /sɛ̃.pa/",
+   "zh": "友好的；讨人喜欢的（sympa 是口语）",
+   "en": "nice, friendly",
+   "vocabTrack": 96
+  },
+  {
+   "word": "timide",
+   "ipa": "/ti.mid/",
+   "zh": "害羞的",
+   "en": "shy",
+   "vocabTrack": 96
+  },
+  {
+   "word": "venir",
+   "ipa": "/və.niʁ/",
+   "zh": "来（je viens, nous venons, ils viennent）",
+   "en": "to come"
+  },
+  {
+   "word": "venir de + infinitif",
+   "ipa": "/və.niʁ də/",
+   "zh": "刚刚做完某事（最近过去时）：Je viens de lire",
+   "en": "to have just done"
+  },
+  {
+   "word": "sortir",
+   "ipa": "/sɔʁ.tiʁ/",
+   "zh": "出去；出门玩（je sors, nous sortons）",
+   "en": "to go out"
+  },
+  {
+   "word": "partir",
+   "ipa": "/paʁ.tiʁ/",
+   "zh": "离开；出发（je pars, nous partons）",
+   "en": "to leave"
+  },
+  {
+   "word": "dormir",
+   "ipa": "/dɔʁ.miʁ/",
+   "zh": "睡觉（je dors, nous dormons）",
+   "en": "to sleep"
+  }
+ ]
+}

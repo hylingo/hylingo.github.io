@@ -1,0 +1,1906 @@
+{
+ "unit": 4,
+ "sets": [
+  {
+   "title": "4A Des artistes à Grenoble !",
+   "titleZh": "4A 格勒诺布尔的艺术家（街头艺术节）",
+   "page": 60,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "À Grenoble, au mois de juin, il y a le « Street Art Fest Grenoble-Alpes ».",
+     "en": "In Grenoble, in June, there is the \"Street Art Fest Grenoble-Alpes\".",
+     "zh": "在格勒诺布尔，六月有“Street Art Fest Grenoble-Alpes”街头艺术节。"
+    },
+    {
+     "fr": "C'est un festival avec des artistes nationaux et internationaux, Snek par exemple.",
+     "en": "It's a festival with national and international artists, Snek for example.",
+     "zh": "这是一个有国内外艺术家参加的艺术节，比如 Snek。"
+    },
+    {
+     "fr": "C'est un artiste, il est grenoblois.",
+     "en": "He's an artist, he's from Grenoble.",
+     "zh": "他是一位艺术家，他是格勒诺布尔人。"
+    },
+    {
+     "fr": "Dans les quartiers de la ville, au centre-ville et en banlieue, les artistes font des fresques sur les bâtiments.",
+     "en": "In the city's neighbourhoods, in the centre and in the suburbs, the artists paint murals on the buildings.",
+     "zh": "在城市的各个街区、市中心和郊区，艺术家们在建筑物上画壁画。"
+    },
+    {
+     "fr": "Ils travaillent dans les rues, sur les boulevards et les avenues.",
+     "en": "They work in the streets, on the boulevards and the avenues.",
+     "zh": "他们在街道、林荫大道和大街上工作。"
+    },
+    {
+     "fr": "Ils utilisent des techniques différentes.",
+     "en": "They use different techniques.",
+     "zh": "他们使用不同的技法。"
+    },
+    {
+     "fr": "Les habitants et les touristes regardent les artistes créer.",
+     "en": "Residents and tourists watch the artists create.",
+     "zh": "居民和游客看艺术家们创作。"
+    },
+    {
+     "fr": "Le festival propose un programme riche pour découvrir des artistes et leurs pratiques.",
+     "en": "The festival offers a rich programme to discover artists and their practices.",
+     "zh": "艺术节提供丰富的活动，让人了解艺术家和他们的创作方式。"
+    },
+    {
+     "fr": "C'est une expérience unique.",
+     "en": "It's a unique experience.",
+     "zh": "这是一次独特的体验。"
+    },
+    {
+     "fr": "L'Office de Tourisme organise des visites guidées.",
+     "en": "The Tourist Office organises guided tours.",
+     "zh": "旅游局组织导览参观。"
+    },
+    {
+     "fr": "C'est une visite d'1 heure (6 €) ou d'1 heure 30 (9 €).",
+     "en": "It's a 1-hour tour (€6) or a 1.5-hour tour (€9).",
+     "zh": "参观时长 1 小时（6 欧元）或 1 个半小时（9 欧元）。"
+    }
+   ]
+  },
+  {
+   "title": "4B Bienvenue à Toulouse !",
+   "titleZh": "4B 欢迎来图卢兹！（William 介绍街区）",
+   "page": 61,
+   "tracks": [
+    58
+   ],
+   "segments": [
+    {
+     "fr": "William, dans quel quartier de Toulouse tu habites ?",
+     "en": "William, which neighbourhood of Toulouse do you live in?",
+     "zh": "William，你住在图卢兹的哪个街区？",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "Dans le quartier du Capitole, c'est le quartier historique de la ville. Pourquoi ?",
+     "en": "In the Capitole district, it's the historic district of the city. Why?",
+     "zh": "住在 Capitole 街区，那是城里的历史街区。怎么了？",
+     "speaker": "William"
+    },
+    {
+     "fr": "En septembre, je commence mon travail à la mairie de Toulouse, place du Capitole !",
+     "en": "In September, I start my job at Toulouse city hall, on Place du Capitole!",
+     "zh": "九月我要开始在图卢兹市政府上班，就在 Capitole 广场！",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "Ah, mais c'est super !",
+     "en": "Oh, but that's great!",
+     "zh": "啊，那太棒了！",
+     "speaker": "William"
+    },
+    {
+     "fr": "Oui, mais c'est difficile de choisir un quartier à Toulouse.",
+     "en": "Yes, but it's hard to choose a neighbourhood in Toulouse.",
+     "zh": "是啊，可是在图卢兹选一个街区很难。",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "Il y a beaucoup de quartiers sympas.",
+     "en": "There are lots of nice neighbourhoods.",
+     "zh": "有很多不错的街区。",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "C'est vrai !",
+     "en": "That's true!",
+     "zh": "确实！",
+     "speaker": "William"
+    },
+    {
+     "fr": "Ton quartier est bien ?",
+     "en": "Is your neighbourhood good?",
+     "zh": "你的街区好吗？",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "Ah oui ! Il est agréable et dynamique, mais j'aime bien le quartier Saint-Cyprien aussi.",
+     "en": "Oh yes! It's pleasant and lively, but I quite like the Saint-Cyprien district too.",
+     "zh": "当然好！它很舒适、很有活力，不过我也挺喜欢 Saint-Cyprien 街区。",
+     "speaker": "William"
+    },
+    {
+     "fr": "Tu as un plan de Toulouse ?",
+     "en": "Do you have a map of Toulouse?",
+     "zh": "你有图卢兹的地图吗？",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "Oui, bien sûr. On regarde sur mon portable ?",
+     "en": "Yes, of course. Shall we look on my phone?",
+     "zh": "当然有。我们在我手机上看看？",
+     "speaker": "William"
+    },
+    {
+     "fr": "Ok !",
+     "en": "OK!",
+     "zh": "好！",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "Alors… Voilà mon quartier. Là, c'est la place du Capitole.",
+     "en": "So… Here's my neighbourhood. There, that's Place du Capitole.",
+     "zh": "那么……这就是我的街区。那儿是 Capitole 广场。",
+     "speaker": "William"
+    },
+    {
+     "fr": "Sur la place, il y a des cafés, des restaurants et ici, c'est la mairie !",
+     "en": "On the square, there are cafés, restaurants, and here is the city hall!",
+     "zh": "广场上有咖啡馆、餐厅，这里是市政府！",
+     "speaker": "William"
+    },
+    {
+     "fr": "Et moi, j'habite là, rue des Jacobins.",
+     "en": "And I live there, on Rue des Jacobins.",
+     "zh": "而我住在那儿，Jacobins 街。",
+     "speaker": "William"
+    },
+    {
+     "fr": "Ah oui, et il y a une église près de chez toi ! Une église magnifique.",
+     "en": "Oh yes, and there's a church near your place! A magnificent church.",
+     "zh": "哦对，你家附近有一座教堂！一座很漂亮的教堂。",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "Oui ! Et beaucoup de touristes !",
+     "en": "Yes! And lots of tourists!",
+     "zh": "对！还有很多游客！",
+     "speaker": "William"
+    },
+    {
+     "fr": "Et il y a des commerces ?",
+     "en": "And are there shops?",
+     "zh": "那有商店吗？",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "Oui ! Des commerces, la poste, une école mais ma rue est agréable, elle est calme !",
+     "en": "Yes! Shops, the post office, a school, but my street is pleasant, it's quiet!",
+     "zh": "有！商店、邮局、一所学校，不过我那条街很舒适，很安静！",
+     "speaker": "William"
+    },
+    {
+     "fr": "Et dans mon quartier il y a aussi le quai de la Daurade.",
+     "en": "And in my neighbourhood there's also the Quai de la Daurade.",
+     "zh": "我的街区里还有 Daurade 河岸。",
+     "speaker": "William"
+    },
+    {
+     "fr": "Les gens adorent pique-niquer sur le quai !",
+     "en": "People love picnicking on the quay!",
+     "zh": "大家特别喜欢在河岸上野餐！",
+     "speaker": "William"
+    },
+    {
+     "fr": "C'est sympa ! Et le quartier Saint-Cyprien ?",
+     "en": "That's nice! And the Saint-Cyprien district?",
+     "zh": "真不错！那 Saint-Cyprien 街区呢？",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "C'est un quartier tranquille.",
+     "en": "It's a quiet neighbourhood.",
+     "zh": "那是一个安静的街区。",
+     "speaker": "William"
+    },
+    {
+     "fr": "Un ami habite ici, près de la banque et du commissariat.",
+     "en": "A friend lives here, near the bank and the police station.",
+     "zh": "我有个朋友住在这儿，在银行和警察局附近。",
+     "speaker": "William"
+    },
+    {
+     "fr": "Il aime beaucoup le quartier ! Et moi aussi !",
+     "en": "He really likes the neighbourhood! And so do I!",
+     "zh": "他很喜欢这个街区！我也是！",
+     "speaker": "William"
+    },
+    {
+     "fr": "Et qu'est-ce qu'il y a à voir à Toulouse ?",
+     "en": "And what is there to see in Toulouse?",
+     "zh": "那图卢兹有什么可看的？",
+     "speaker": "Éva"
+    },
+    {
+     "fr": "Oh là là, beaucoup de choses : le jardin japonais.",
+     "en": "Oh my, lots of things: the Japanese garden.",
+     "zh": "哎呀，很多东西：日本花园。",
+     "speaker": "William"
+    },
+    {
+     "fr": "Il n'est pas loin du centre, il est à 20 minutes de marche.",
+     "en": "It's not far from the centre, it's a 20-minute walk.",
+     "zh": "它离市中心不远，走路 20 分钟。",
+     "speaker": "William"
+    },
+    {
+     "fr": "La place de la Trinité et sa fontaine, la Cité de l'espace…",
+     "en": "Place de la Trinité and its fountain, the Cité de l'espace…",
+     "zh": "Trinité 广场和它的喷泉，还有太空城……",
+     "speaker": "William"
+    },
+    {
+     "fr": "Oui, beaucoup de choses. Merci pour la visite, William !",
+     "en": "Yes, lots of things. Thanks for the tour, William!",
+     "zh": "是啊，好多东西。谢谢你带我参观，William！",
+     "speaker": "Éva"
+    }
+   ]
+  },
+  {
+   "title": "4C Vous habitez à Lyon ?",
+   "titleZh": "4C 您住在里昂吗？（记者街头调查）",
+   "page": 62,
+   "tracks": [
+    59
+   ],
+   "segments": [
+    {
+     "fr": "Bonjour, vous habitez à Lyon ?",
+     "en": "Hello, do you live in Lyon?",
+     "zh": "你们好，你们住在里昂吗？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Oui.",
+     "en": "Yes.",
+     "zh": "是的。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Oui.",
+     "en": "Yes.",
+     "zh": "是的。",
+     "speaker": "Raphaël"
+    },
+    {
+     "fr": "Je suis journaliste et je fais une enquête sur la ville de Lyon et ses habitants.",
+     "en": "I'm a journalist and I'm doing a survey on the city of Lyon and its residents.",
+     "zh": "我是记者，我在做一个关于里昂市和里昂居民的调查。",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Vous êtes d'accord pour répondre à mes questions ?",
+     "en": "Do you agree to answer my questions?",
+     "zh": "你们愿意回答我的问题吗？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Oui, pourquoi pas.",
+     "en": "Yes, why not.",
+     "zh": "好啊，为什么不呢。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "D'accord.",
+     "en": "All right.",
+     "zh": "好的。",
+     "speaker": "Raphaël"
+    },
+    {
+     "fr": "Merci ! Comment vous vous appelez ?",
+     "en": "Thank you! What are your names?",
+     "zh": "谢谢！你们叫什么名字？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Je m'appelle Chloé.",
+     "en": "My name is Chloé.",
+     "zh": "我叫 Chloé。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Moi, c'est Raphaël.",
+     "en": "I'm Raphaël.",
+     "zh": "我是 Raphaël。",
+     "speaker": "Raphaël"
+    },
+    {
+     "fr": "Ok. Alors Chloé, Raphaël, dans quels lieux vous aimez aller à Lyon ?",
+     "en": "OK. So Chloé, Raphaël, which places do you like going to in Lyon?",
+     "zh": "好。那么 Chloé、Raphaël，你们在里昂喜欢去哪些地方？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Moi, je vais souvent dans les jardins et les parcs de la ville.",
+     "en": "I often go to the city's gardens and parks.",
+     "zh": "我经常去城里的花园和公园。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "J'adore la nature.",
+     "en": "I love nature.",
+     "zh": "我特别喜欢大自然。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Et le dimanche, je marche toujours près du fleuve.",
+     "en": "And on Sundays, I always walk near the river.",
+     "zh": "每个星期天，我总是在河边散步。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Je traverse le pont et je suis dans le quartier Saint-Jean.",
+     "en": "I cross the bridge and I'm in the Saint-Jean district.",
+     "zh": "我过了桥，就到了 Saint-Jean 街区。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "C'est un quartier très sympa !",
+     "en": "It's a very nice neighbourhood!",
+     "zh": "那是一个非常不错的街区！",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Et je vais aussi souvent au musée des Confluences avec mes élèves.",
+     "en": "And I also often go to the Confluences museum with my pupils.",
+     "zh": "我也经常带我的学生去 Confluences 博物馆。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Je suis professeure.",
+     "en": "I'm a teacher.",
+     "zh": "我是老师。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Et je vais à la bibliothèque avec mes enfants.",
+     "en": "And I go to the library with my children.",
+     "zh": "我还和我的孩子们去图书馆。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Moi, je vais souvent à la gare.",
+     "en": "I often go to the train station.",
+     "zh": "我呢，我经常去火车站。",
+     "speaker": "Raphaël"
+    },
+    {
+     "fr": "Je voyage beaucoup pour mon travail.",
+     "en": "I travel a lot for my work.",
+     "zh": "我因为工作经常出差。",
+     "speaker": "Raphaël"
+    },
+    {
+     "fr": "Je vais aussi souvent au centre-ville.",
+     "en": "I also often go to the city centre.",
+     "zh": "我也经常去市中心。",
+     "speaker": "Raphaël"
+    },
+    {
+     "fr": "C'est loin de chez moi, mais je prends le bus et voilà !",
+     "en": "It's far from my place, but I take the bus and that's it!",
+     "zh": "那儿离我家远，不过我坐公交车就到了！",
+     "speaker": "Raphaël"
+    },
+    {
+     "fr": "Oui, beaucoup de personnes prennent le bus pour aller au centre-ville.",
+     "en": "Yes, lots of people take the bus to go to the city centre.",
+     "zh": "是的，很多人坐公交车去市中心。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "C'est pratique.",
+     "en": "It's convenient.",
+     "zh": "很方便。",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Et dans quel lieu vous n'allez jamais ?",
+     "en": "And which place do you never go to?",
+     "zh": "那你们从来不去什么地方？",
+     "speaker": "La journaliste"
+    },
+    {
+     "fr": "Moi, je ne vais jamais… euh… rue de la République !",
+     "en": "I never go… um… to Rue de la République!",
+     "zh": "我从来不去……呃……République 街！",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Il y a beaucoup de magasins et je n'aime pas le shopping !",
+     "en": "There are lots of shops and I don't like shopping!",
+     "zh": "那儿有很多商店，而我不喜欢购物！",
+     "speaker": "Chloé"
+    },
+    {
+     "fr": "Je ne vais jamais au théâtre, je n'aime pas ça.",
+     "en": "I never go to the theatre, I don't like it.",
+     "zh": "我从来不去剧院，我不喜欢。",
+     "speaker": "Raphaël"
+    },
+    {
+     "fr": "Mais l'été, je vais toujours au Festival Les Nuits de Fourvière.",
+     "en": "But in summer, I always go to the Les Nuits de Fourvière festival.",
+     "zh": "但是夏天我总会去 Les Nuits de Fourvière 艺术节。",
+     "speaker": "Raphaël"
+    },
+    {
+     "fr": "J'aime beaucoup la musique.",
+     "en": "I like music a lot.",
+     "zh": "我很喜欢音乐。",
+     "speaker": "Raphaël"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les voyelles nasales [ɛ̃] et [ɑ̃]",
+   "titleZh": "4 发音：鼻化元音 [ɛ̃] 和 [ɑ̃]",
+   "page": 64,
+   "tracks": [
+    61,
+    62,
+    63
+   ],
+   "segments": [
+    {
+     "fr": "international",
+     "en": "international",
+     "zh": "国际的"
+    },
+    {
+     "fr": "centre",
+     "en": "centre",
+     "zh": "中心"
+    },
+    {
+     "fr": "un, an",
+     "en": "a / one, year",
+     "zh": "一（个），年"
+    },
+    {
+     "fr": "prends, prends",
+     "en": "take, take",
+     "zh": "拿／乘（prendre 的变位），同一个词"
+    },
+    {
+     "fr": "vin, vent",
+     "en": "wine, wind",
+     "zh": "葡萄酒，风"
+    },
+    {
+     "fr": "banc, bain",
+     "en": "bench, bath",
+     "zh": "长椅，洗澡"
+    },
+    {
+     "fr": "loin, loin",
+     "en": "far, far",
+     "zh": "远，远（同一个词）"
+    },
+    {
+     "fr": "Un festival international en juin, c'est bien !",
+     "en": "An international festival in June, that's good!",
+     "zh": "六月有一个国际艺术节，真好！"
+    },
+    {
+     "fr": "Les habitants du centre-ville n'habitent pas dans la banlieue.",
+     "en": "The residents of the city centre don't live in the suburbs.",
+     "zh": "市中心的居民不住在郊区。"
+    },
+    {
+     "fr": "Je vais souvent dans les jardins, c'est sympa !",
+     "en": "I often go to the gardens, it's nice!",
+     "zh": "我经常去花园，很惬意！"
+    },
+    {
+     "fr": "Il prend maintenant le train.",
+     "en": "He's taking the train now.",
+     "zh": "他现在坐火车。"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : le maître et ses élèves",
+   "titleZh": "4 单元小结：老师带学生逛城市",
+   "page": 64,
+   "tracks": [
+    64
+   ],
+   "segments": [
+    {
+     "fr": "Alors, ici les enfants, c'est la place de la République.",
+     "en": "So, children, this here is Place de la République.",
+     "zh": "好，孩子们，这里是 République 广场。",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Et sur la place, là, c'est la mairie.",
+     "en": "And on the square, there, that's the town hall.",
+     "zh": "广场上，那边，是市政府。",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Maître !",
+     "en": "Sir!",
+     "zh": "老师！",
+     "speaker": "Alex"
+    },
+    {
+     "fr": "Oui, Alex.",
+     "en": "Yes, Alex.",
+     "zh": "嗯，Alex。",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Pourquoi on va à la mairie ?",
+     "en": "Why do people go to the town hall?",
+     "zh": "人们为什么去市政府？",
+     "speaker": "Alex"
+    },
+    {
+     "fr": "Pour un mariage, par exemple. Bon, on continue.",
+     "en": "For a wedding, for example. Right, let's carry on.",
+     "zh": "比如为了结婚。好了，我们继续走。",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Ici, c'est la place Notre-Dame. Il y a une église, une fontaine…",
+     "en": "Here is Place Notre-Dame. There's a church, a fountain…",
+     "zh": "这里是 Notre-Dame 广场。有一座教堂、一个喷泉……",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Maître, il y a toujours de l'eau dans la fontaine ?",
+     "en": "Sir, is there always water in the fountain?",
+     "zh": "老师，喷泉里一直有水吗？",
+     "speaker": "Alex"
+    },
+    {
+     "fr": "Non, pas toujours mais souvent.",
+     "en": "No, not always but often.",
+     "zh": "不，不是一直有，但经常有。",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Il n'y a pas d'eau dans les fontaines en hiver.",
+     "en": "There's no water in the fountains in winter.",
+     "zh": "冬天喷泉里没有水。",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Maître, il est où le musée ? Il est loin ?",
+     "en": "Sir, where is the museum? Is it far?",
+     "zh": "老师，博物馆在哪儿？远吗？",
+     "speaker": "Maxime"
+    },
+    {
+     "fr": "Non, il est près d'ici ! On marche 10 minutes et on arrive.",
+     "en": "No, it's near here! We walk 10 minutes and we're there.",
+     "zh": "不远，就在附近！走 10 分钟就到了。",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Ah ! Ici, c'est le théâtre !",
+     "en": "Ah! Here is the theatre!",
+     "zh": "啊！这里是剧院！",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Vous allez au théâtre les enfants ? Toi, Louise, par exemple ?",
+     "en": "Do you go to the theatre, children? You, Louise, for example?",
+     "zh": "孩子们，你们去剧院吗？比如你，Louise？",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Moi, je ne vais jamais au théâtre.",
+     "en": "I never go to the theatre.",
+     "zh": "我从来不去剧院。",
+     "speaker": "Louise"
+    },
+    {
+     "fr": "Bon, ben, en décembre, j'organise une sortie au théâtre.",
+     "en": "Well then, in December, I'll organise an outing to the theatre.",
+     "zh": "那好吧，十二月我组织一次去剧院的活动。",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "Il est sympa, le maître ! Il organise des sorties !",
+     "en": "The teacher is nice! He organises outings!",
+     "zh": "老师真好！他会组织外出活动！",
+     "speaker": "Maxime"
+    },
+    {
+     "fr": "Oui ! J'aime bien les visites.",
+     "en": "Yes! I like visits.",
+     "zh": "是啊！我挺喜欢参观的。",
+     "speaker": "Alex"
+    },
+    {
+     "fr": "Ah ! Nous voilà rue de la Liberté. Le musée est là !",
+     "en": "Ah! Here we are on Rue de la Liberté. The museum is there!",
+     "zh": "啊！我们到 Liberté 街了。博物馆就在那儿！",
+     "speaker": "Le maître"
+    },
+    {
+     "fr": "C'est un musée d'art contemporain !",
+     "en": "It's a contemporary art museum!",
+     "zh": "这是一座当代艺术博物馆！",
+     "speaker": "Le maître"
+    }
+   ]
+  },
+  {
+   "title": "4E Prenez le bus, le tram ou le train !",
+   "titleZh": "4E 坐公交、电车或火车吧！（卢森堡免费公共交通）",
+   "page": 66,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Au Luxembourg, les transports en commun sont gratuits !",
+     "en": "In Luxembourg, public transport is free!",
+     "zh": "在卢森堡，公共交通是免费的！"
+    },
+    {
+     "fr": "Les tramways, les bus et les trains sont maintenant gratuits au Luxembourg pour les habitants et pour les touristes.",
+     "en": "Trams, buses and trains are now free in Luxembourg for residents and for tourists.",
+     "zh": "现在在卢森堡，有轨电车、公交车和火车对居民和游客都免费。"
+    },
+    {
+     "fr": "C'est une mesure écologique : il y a beaucoup de voitures et de pollution dans le pays.",
+     "en": "It's an environmental measure: there are lots of cars and pollution in the country.",
+     "zh": "这是一项环保措施：这个国家汽车很多，污染也很多。"
+    },
+    {
+     "fr": "C'est aussi une mesure sociale : 40 % des Luxembourgeois utilisent les transports en commun.",
+     "en": "It's also a social measure: 40% of Luxembourgers use public transport.",
+     "zh": "这也是一项社会措施：40% 的卢森堡人使用公共交通。"
+    },
+    {
+     "fr": "Allez travailler, faites vos courses ou visitez la ville…",
+     "en": "Go to work, do your shopping or visit the city…",
+     "zh": "去上班、去买东西或者游览城市……"
+    },
+    {
+     "fr": "Se déplacer au Luxembourg, c'est simple avec les transports en commun :",
+     "en": "Getting around in Luxembourg is simple with public transport:",
+     "zh": "在卢森堡出行，坐公共交通很简单："
+    },
+    {
+     "fr": "montez dans le bus ou dans le tram et n'achetez pas de ticket, n'achetez pas de carte de transport !",
+     "en": "get on the bus or the tram and don't buy a ticket, don't buy a travel card!",
+     "zh": "上公交车或电车，不用买票，也不用买交通卡！"
+    },
+    {
+     "fr": "Économisez de l'argent !",
+     "en": "Save money!",
+     "zh": "省钱吧！"
+    },
+    {
+     "fr": "« C'est fantastique ! On économise 25 euros par mois ! », dit une Luxembourgeoise.",
+     "en": "\"It's fantastic! We save 25 euros a month!\" says a Luxembourg woman.",
+     "zh": "“太棒了！我们每个月省 25 欧元！”一位卢森堡女士说。"
+    },
+    {
+     "fr": "C'est une bonne nouvelle pour vous, amis touristes !",
+     "en": "It's good news for you, tourist friends!",
+     "zh": "游客朋友们，这对你们是个好消息！"
+    },
+    {
+     "fr": "Vous prenez les transports en commun pour visiter le pays ou la ville.",
+     "en": "You take public transport to visit the country or the city.",
+     "zh": "你们坐公共交通游览这个国家或城市。"
+    },
+    {
+     "fr": "Par exemple, pour aller du centre-ville au musée d'Art moderne en tram, prenez la ligne T1, descendez à l'arrêt « Philharmonie », c'est rapide !",
+     "en": "For example, to go from the city centre to the Museum of Modern Art by tram, take line T1, get off at the \"Philharmonie\" stop, it's quick!",
+     "zh": "比如，从市中心坐电车去现代艺术博物馆，乘 T1 线，在“Philharmonie”站下车，很快！"
+    },
+    {
+     "fr": "Marchez 5 minutes et vous êtes au musée !",
+     "en": "Walk 5 minutes and you're at the museum!",
+     "zh": "走 5 分钟，您就到博物馆了！"
+    }
+   ]
+  },
+  {
+   "title": "4F Comment on va aux Arènes ?",
+   "titleZh": "4F 怎么去竞技场？（在阿尔勒问路）",
+   "page": 67,
+   "tracks": [
+    65
+   ],
+   "segments": [
+    {
+     "fr": "C'est beau Arles, j'adore !",
+     "en": "Arles is beautiful, I love it!",
+     "zh": "阿尔勒真美，我太喜欢了！",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Oui, moi aussi.",
+     "en": "Yes, me too.",
+     "zh": "是啊，我也是。",
+     "speaker": "Sébastien"
+    },
+    {
+     "fr": "On continue ?",
+     "en": "Shall we carry on?",
+     "zh": "我们继续逛？",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Oui ! Maintenant on visite les Arènes !",
+     "en": "Yes! Now we visit the Arena!",
+     "zh": "好！现在我们去参观竞技场！",
+     "speaker": "Sébastien"
+    },
+    {
+     "fr": "Et comment on va aux Arènes ? À pied ou en bus ?",
+     "en": "And how do we get to the Arena? On foot or by bus?",
+     "zh": "那我们怎么去竞技场？走路还是坐公交车？",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Regarde sur ton téléphone !",
+     "en": "Look on your phone!",
+     "zh": "在你手机上看看！",
+     "speaker": "Sébastien"
+    },
+    {
+     "fr": "Alors, l'appli propose un itinéraire en bus, à pied, à vélo ou à trottinette.",
+     "en": "So, the app suggests a route by bus, on foot, by bike or by scooter.",
+     "zh": "嗯，App 给出了坐公交、步行、骑自行车或骑滑板车的路线。",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "À pied. C'est bien de marcher ! C'est loin d'ici ?",
+     "en": "On foot. Walking is good! Is it far from here?",
+     "zh": "走路吧。走路挺好的！离这儿远吗？",
+     "speaker": "Sébastien"
+    },
+    {
+     "fr": "Oui ! C'est 14 minutes de marche !",
+     "en": "Yes! It's a 14-minute walk!",
+     "zh": "远！要走 14 分钟！",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Ce n'est pas loin ! Allez, Vanessa, sois sympa !",
+     "en": "That's not far! Come on, Vanessa, be nice!",
+     "zh": "这不远啊！来吧 Vanessa，行行好！",
+     "speaker": "Sébastien"
+    },
+    {
+     "fr": "Aie un peu de courage !",
+     "en": "Have a little courage!",
+     "zh": "拿出点勇气来！",
+     "speaker": "Sébastien"
+    },
+    {
+     "fr": "Bon, d'accord.",
+     "en": "Well, all right.",
+     "zh": "好吧，行。",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Tu lances le GPS ?",
+     "en": "Will you start the GPS?",
+     "zh": "你打开导航？",
+     "speaker": "Sébastien"
+    },
+    {
+     "fr": "Ok !",
+     "en": "OK!",
+     "zh": "好！",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Tournez à droite, Boulevard Georges Clémenceau, continuez boulevard des Lices, dans 300 mètres prenez à gauche rue Porte de Laure.",
+     "en": "Turn right, Boulevard Georges Clémenceau, continue on Boulevard des Lices, in 300 metres turn left onto Rue Porte de Laure.",
+     "zh": "向右转，进入 Georges Clémenceau 大道，沿 Lices 大道继续走，300 米后向左转进入 Porte de Laure 街。",
+     "speaker": "GPS"
+    },
+    {
+     "fr": "Ah ! La batterie ! Zut ! Tu as ton portable ?",
+     "en": "Oh! The battery! Darn! Do you have your phone?",
+     "zh": "啊！没电了！糟糕！你带手机了吗？",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Non !",
+     "en": "No!",
+     "zh": "没有！",
+     "speaker": "Sébastien"
+    },
+    {
+     "fr": "Ce n'est pas un problème. Je demande au monsieur.",
+     "en": "It's not a problem. I'll ask the gentleman.",
+     "zh": "没关系。我问问那位先生。",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Excusez-moi, monsieur.",
+     "en": "Excuse me, sir.",
+     "zh": "打扰一下，先生。",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Oui ?",
+     "en": "Yes?",
+     "zh": "什么事？",
+     "speaker": "Le monsieur"
+    },
+    {
+     "fr": "On cherche les Arènes.",
+     "en": "We're looking for the Arena.",
+     "zh": "我们在找竞技场。",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "L'arrêt de bus n'est pas loin.",
+     "en": "The bus stop isn't far.",
+     "zh": "公交车站不远。",
+     "speaker": "Le monsieur"
+    },
+    {
+     "fr": "On continue en bus, non ?",
+     "en": "Let's carry on by bus, shall we?",
+     "zh": "我们接下来坐公交车吧，好吗？",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "Bon, d'accord ! Où est l'arrêt de bus, s'il vous plaît ?",
+     "en": "Well, all right! Where is the bus stop, please?",
+     "zh": "好吧，行！请问公交车站在哪儿？",
+     "speaker": "Sébastien"
+    },
+    {
+     "fr": "Prenez la première rue à droite et continuez tout droit sur 100 mètres.",
+     "en": "Take the first street on the right and go straight on for 100 metres.",
+     "zh": "走右边第一条街，然后一直往前走 100 米。",
+     "speaker": "Le monsieur"
+    },
+    {
+     "fr": "L'arrêt est juste là.",
+     "en": "The stop is right there.",
+     "zh": "车站就在那儿。",
+     "speaker": "Le monsieur"
+    },
+    {
+     "fr": "Prenez le bus direction « Lices » et descendez à l'arrêt « Lices ».",
+     "en": "Take the bus towards \"Lices\" and get off at the \"Lices\" stop.",
+     "zh": "坐开往“Lices”方向的公交车，在“Lices”站下车。",
+     "speaker": "Le monsieur"
+    },
+    {
+     "fr": "C'est quelle ligne ?",
+     "en": "Which line is it?",
+     "zh": "是哪条线？",
+     "speaker": "Vanessa"
+    },
+    {
+     "fr": "C'est la ligne 1.",
+     "en": "It's line 1.",
+     "zh": "是 1 路。",
+     "speaker": "Le monsieur"
+    },
+    {
+     "fr": "Merci, monsieur !",
+     "en": "Thank you, sir!",
+     "zh": "谢谢您，先生！",
+     "speaker": "Vanessa et Sébastien"
+    },
+    {
+     "fr": "Allons acheter des tickets !",
+     "en": "Let's go and buy tickets!",
+     "zh": "我们去买票吧！",
+     "speaker": "Sébastien"
+    }
+   ]
+  },
+  {
+   "title": "4G En métro ou à vélo ?",
+   "titleZh": "4G 坐地铁还是骑车？（混合使用交通方式）",
+   "page": 68,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Mixez les moyens de transport !",
+     "en": "Mix your means of transport!",
+     "zh": "把各种交通方式搭配起来用吧！"
+    },
+    {
+     "fr": "Les français utilisent leur voiture parce que c'est pratique.",
+     "en": "The French use their car because it's convenient.",
+     "zh": "法国人开车是因为方便。"
+    },
+    {
+     "fr": "Mais la voiture coûte 5 000 €/an au minimum et elle n'est pas écologique.",
+     "en": "But a car costs at least €5,000 a year and it isn't eco-friendly.",
+     "zh": "但是汽车每年至少要花 5000 欧元，而且不环保。"
+    },
+    {
+     "fr": "Comment se déplacer sans polluer et sans payer cher ?",
+     "en": "How can you get around without polluting and without paying a lot?",
+     "zh": "怎样出行才能不污染、又不花很多钱？"
+    },
+    {
+     "fr": "Pour faire 1 km, marchez !",
+     "en": "To go 1 km, walk!",
+     "zh": "走 1 公里，就步行吧！"
+    },
+    {
+     "fr": "Pour faire 2 km, utilisez la trottinette et pour faire entre 2 et 10 km, prenez votre vélo.",
+     "en": "To go 2 km, use a scooter, and to go between 2 and 10 km, take your bike.",
+     "zh": "走 2 公里，用滑板车；2 到 10 公里，骑您的自行车。"
+    },
+    {
+     "fr": "Pour aller plus loin, sans voiture, prenez le métro, le bus ou le tram !",
+     "en": "To go further, without a car, take the metro, the bus or the tram!",
+     "zh": "要去更远的地方又不开车，就坐地铁、公交车或电车！"
+    },
+    {
+     "fr": "Et pour faire 30 km et plus, la solution, c'est le covoiturage !",
+     "en": "And to go 30 km and more, the solution is carpooling!",
+     "zh": "30 公里以上，解决办法就是拼车！"
+    },
+    {
+     "fr": "Voyagez avec d'autres personnes !",
+     "en": "Travel with other people!",
+     "zh": "和别人一起出行吧！"
+    },
+    {
+     "fr": "Bien sûr, c'est possible de mixer les moyens de transport.",
+     "en": "Of course, it's possible to mix means of transport.",
+     "zh": "当然，也可以把各种交通方式搭配起来。"
+    },
+    {
+     "fr": "Allez à vélo jusqu'à une station de métro, et après, prenez le bus ou la voiture !",
+     "en": "Cycle to a metro station, and afterwards, take the bus or the car!",
+     "zh": "骑车到地铁站，然后再坐公交车或开车！"
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire : les nombres (3)",
+   "titleZh": "4 词汇：大数字听力（100 以上）",
+   "page": 69,
+   "tracks": [
+    67
+   ],
+   "segments": [
+    {
+     "fr": "Vous économisez 3 500 euros.",
+     "en": "You save 3,500 euros.",
+     "zh": "您节省 3500 欧元。"
+    },
+    {
+     "fr": "Il y a 488 voitures ici.",
+     "en": "There are 488 cars here.",
+     "zh": "这里有 488 辆汽车。"
+    },
+    {
+     "fr": "Nos vélos coûtent au total 11 388 euros.",
+     "en": "Our bikes cost 11,388 euros in total.",
+     "zh": "我们的自行车一共值 11388 欧元。"
+    },
+    {
+     "fr": "Il y a 302 stations de métro à Paris.",
+     "en": "There are 302 metro stations in Paris.",
+     "zh": "巴黎有 302 个地铁站。"
+    },
+    {
+     "fr": "La mairie propose 20 000 vélos.",
+     "en": "The city hall offers 20,000 bikes.",
+     "zh": "市政府提供 20000 辆自行车。"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les voyelles nasales [ɑ̃] et [ɔ̃]",
+   "titleZh": "4 发音：鼻化元音 [ɑ̃] 和 [ɔ̃]",
+   "page": 70,
+   "tracks": [
+    68,
+    69,
+    70
+   ],
+   "segments": [
+    {
+     "fr": "transport",
+     "en": "transport",
+     "zh": "交通"
+    },
+    {
+     "fr": "mondial",
+     "en": "worldwide",
+     "zh": "世界的"
+    },
+    {
+     "fr": "en, on",
+     "en": "in, one / we",
+     "zh": "在（介词），我们／人们"
+    },
+    {
+     "fr": "dans, dans",
+     "en": "in, in",
+     "zh": "在……里（同一个词）"
+    },
+    {
+     "fr": "pont, pont",
+     "en": "bridge, bridge",
+     "zh": "桥（同一个词）"
+    },
+    {
+     "fr": "sont, sans",
+     "en": "are, without",
+     "zh": "是（être 的变位），没有"
+    },
+    {
+     "fr": "ton, temps",
+     "en": "your, time",
+     "zh": "你的，时间"
+    },
+    {
+     "fr": "Les transports dans le centre-ville, c'est vraiment pratique !",
+     "en": "Transport in the city centre is really convenient!",
+     "zh": "市中心的交通真的很方便！"
+    },
+    {
+     "fr": "Nous allons à la station de métro « Concorde ».",
+     "en": "We're going to the \"Concorde\" metro station.",
+     "zh": "我们去“Concorde”地铁站。"
+    },
+    {
+     "fr": "Les étudiants à Lyon utilisent souvent les applications de covoiturage.",
+     "en": "Students in Lyon often use carpooling apps.",
+     "zh": "里昂的大学生经常使用拼车 App。"
+    },
+    {
+     "fr": "Les enfants font leur rentrée des classes en septembre.",
+     "en": "The children go back to school in September.",
+     "zh": "孩子们九月开学。"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Isabelle et Romane",
+   "titleZh": "4 单元小结：Isabelle 和 Romane（怎么去聚会）",
+   "page": 70,
+   "tracks": [
+    71
+   ],
+   "segments": [
+    {
+     "fr": "Pour ma fête, rendez-vous demain, à 19 heures chez moi !",
+     "en": "For my party, see you tomorrow at 7 p.m. at my place!",
+     "zh": "我的聚会，明天晚上 19 点在我家见！",
+     "speaker": "Isabelle"
+    },
+    {
+     "fr": "D'accord. Mais comment on va chez toi du centre-ville ?",
+     "en": "OK. But how do we get to your place from the city centre?",
+     "zh": "好的。可是从市中心怎么去你家？",
+     "speaker": "Romane"
+    },
+    {
+     "fr": "Tu prends ta voiture ?",
+     "en": "Are you taking your car?",
+     "zh": "你开车来吗？",
+     "speaker": "Isabelle"
+    },
+    {
+     "fr": "Non, avec Philippe, on préfère prendre les transports en commun.",
+     "en": "No, Philippe and I prefer to take public transport.",
+     "zh": "不，我和 Philippe 更愿意坐公共交通。",
+     "speaker": "Romane"
+    },
+    {
+     "fr": "Ok. Alors, prenez le tram pour aller à la gare, et à la gare, prenez le bus direction « Les Bains ».",
+     "en": "OK. So, take the tram to go to the station, and at the station, take the bus towards \"Les Bains\".",
+     "zh": "好。那你们坐电车去火车站，到了火车站再坐开往“Les Bains”方向的公交车。",
+     "speaker": "Isabelle"
+    },
+    {
+     "fr": "C'est quelle ligne ?",
+     "en": "Which line is it?",
+     "zh": "是哪条线？",
+     "speaker": "Romane"
+    },
+    {
+     "fr": "C'est la ligne 610.",
+     "en": "It's line 610.",
+     "zh": "是 610 路。",
+     "speaker": "Isabelle"
+    },
+    {
+     "fr": "C'est possible aussi en métro mais la station de métro est loin de chez moi.",
+     "en": "It's also possible by metro, but the metro station is far from my place.",
+     "zh": "坐地铁也可以，但是地铁站离我家很远。",
+     "speaker": "Isabelle"
+    },
+    {
+     "fr": "Philippe n'aime pas marcher, alors le bus, c'est parfait !",
+     "en": "Philippe doesn't like walking, so the bus is perfect!",
+     "zh": "Philippe 不喜欢走路，所以坐公交车正好！",
+     "speaker": "Romane"
+    },
+    {
+     "fr": "Et on descend où ?",
+     "en": "And where do we get off?",
+     "zh": "那我们在哪儿下车？",
+     "speaker": "Romane"
+    },
+    {
+     "fr": "Descendez à l'arrêt « Mairie » et continuez à pied.",
+     "en": "Get off at the \"Mairie\" stop and continue on foot.",
+     "zh": "在“Mairie”站下车，然后继续步行。",
+     "speaker": "Isabelle"
+    },
+    {
+     "fr": "Allez tout droit, et place Victor Hugo, prenez la première à droite, rue des Bergers.",
+     "en": "Go straight on, and at Place Victor Hugo, take the first right, Rue des Bergers.",
+     "zh": "一直往前走，到 Victor Hugo 广场，走右边第一条街，Bergers 街。",
+     "speaker": "Isabelle"
+    },
+    {
+     "fr": "Ah, la place Victor Hugo, c'est la place avec la fontaine ?",
+     "en": "Ah, Place Victor Hugo, is that the square with the fountain?",
+     "zh": "啊，Victor Hugo 广场，就是有喷泉的那个广场吗？",
+     "speaker": "Romane"
+    },
+    {
+     "fr": "Oui, c'est ça. J'habite rue des Bergers, au numéro 54.",
+     "en": "Yes, that's right. I live on Rue des Bergers, at number 54.",
+     "zh": "对，就是那个。我住在 Bergers 街 54 号。",
+     "speaker": "Isabelle"
+    },
+    {
+     "fr": "Et toi, tu utilises ton vélo pour aller au centre-ville ? Mais c'est loin !",
+     "en": "And you, you use your bike to go to the city centre? But it's far!",
+     "zh": "那你呢，你骑自行车去市中心？可是很远啊！",
+     "speaker": "Romane"
+    },
+    {
+     "fr": "Oui, parce que se déplacer à vélo, c'est agréable et écologique !",
+     "en": "Yes, because getting around by bike is pleasant and eco-friendly!",
+     "zh": "是啊，因为骑车出行又舒服又环保！",
+     "speaker": "Isabelle"
+    },
+    {
+     "fr": "C'est vrai ! Bon, allez, à demain !",
+     "en": "That's true! Right, see you tomorrow!",
+     "zh": "确实！好了，明天见！",
+     "speaker": "Romane"
+    },
+    {
+     "fr": "À demain !",
+     "en": "See you tomorrow!",
+     "zh": "明天见！",
+     "speaker": "Isabelle"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "word": "le quartier",
+   "ipa": "/lə kaʁ.tje/",
+   "zh": "街区；社区",
+   "en": "neighbourhood, district",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le centre-ville",
+   "ipa": "/lə sɑ̃.tʁə.vil/",
+   "zh": "市中心",
+   "en": "city centre",
+   "vocabTrack": 60
+  },
+  {
+   "word": "la banlieue",
+   "ipa": "/la bɑ̃.ljø/",
+   "zh": "郊区",
+   "en": "suburbs",
+   "vocabTrack": 60
+  },
+  {
+   "word": "la rue",
+   "ipa": "/la ʁy/",
+   "zh": "街，街道",
+   "en": "street",
+   "vocabTrack": 60
+  },
+  {
+   "word": "l'avenue (f.)",
+   "ipa": "/lav.ny/",
+   "zh": "大街，大道",
+   "en": "avenue",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le boulevard",
+   "ipa": "/lə bul.vaʁ/",
+   "zh": "林荫大道",
+   "en": "boulevard",
+   "vocabTrack": 60
+  },
+  {
+   "word": "la place",
+   "ipa": "/la plas/",
+   "zh": "广场",
+   "en": "square",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le pont",
+   "ipa": "/lə pɔ̃/",
+   "zh": "桥",
+   "en": "bridge",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le quai",
+   "ipa": "/lə kɛ/",
+   "zh": "河岸；码头；站台",
+   "en": "quay, riverbank",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le fleuve",
+   "ipa": "/lə flœv/",
+   "zh": "大河（流入大海的河）",
+   "en": "river",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le bâtiment",
+   "ipa": "/lə bɑ.ti.mɑ̃/",
+   "zh": "建筑物，楼房",
+   "en": "building",
+   "vocabTrack": 60
+  },
+  {
+   "word": "la mairie",
+   "ipa": "/la mɛ.ʁi/",
+   "zh": "市政府",
+   "en": "town hall, city hall",
+   "vocabTrack": 60
+  },
+  {
+   "word": "la banque",
+   "ipa": "/la bɑ̃k/",
+   "zh": "银行",
+   "en": "bank",
+   "vocabTrack": 60
+  },
+  {
+   "word": "la poste",
+   "ipa": "/la pɔst/",
+   "zh": "邮局",
+   "en": "post office",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le commissariat",
+   "ipa": "/lə kɔ.mi.sa.ʁja/",
+   "zh": "警察局",
+   "en": "police station",
+   "vocabTrack": 60
+  },
+  {
+   "word": "l'école (f.)",
+   "ipa": "/le.kɔl/",
+   "zh": "学校（尤指小学）",
+   "en": "school",
+   "vocabTrack": 60
+  },
+  {
+   "word": "la bibliothèque",
+   "ipa": "/la bi.bli.jɔ.tɛk/",
+   "zh": "图书馆",
+   "en": "library",
+   "vocabTrack": 60
+  },
+  {
+   "word": "l'église (f.)",
+   "ipa": "/le.ɡliz/",
+   "zh": "教堂",
+   "en": "church",
+   "vocabTrack": 60
+  },
+  {
+   "word": "la fontaine",
+   "ipa": "/la fɔ̃.tɛn/",
+   "zh": "喷泉",
+   "en": "fountain",
+   "vocabTrack": 60
+  },
+  {
+   "word": "la gare",
+   "ipa": "/la ɡaʁ/",
+   "zh": "火车站",
+   "en": "train station",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le jardin",
+   "ipa": "/lə ʒaʁ.dɛ̃/",
+   "zh": "花园",
+   "en": "garden",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le parc",
+   "ipa": "/lə paʁk/",
+   "zh": "公园",
+   "en": "park",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le musée",
+   "ipa": "/lə my.ze/",
+   "zh": "博物馆",
+   "en": "museum",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le théâtre",
+   "ipa": "/lə te.ɑtʁ/",
+   "zh": "剧院；戏剧",
+   "en": "theatre",
+   "vocabTrack": 60
+  },
+  {
+   "word": "les habitants (m.)",
+   "ipa": "/le.z‿a.bi.tɑ̃/",
+   "zh": "居民",
+   "en": "residents, inhabitants",
+   "vocabTrack": 60
+  },
+  {
+   "word": "les touristes (m./f.)",
+   "ipa": "/le tu.ʁist/",
+   "zh": "游客",
+   "en": "tourists",
+   "vocabTrack": 60
+  },
+  {
+   "word": "le lieu",
+   "ipa": "/lə ljø/",
+   "zh": "地方，场所",
+   "en": "place"
+  },
+  {
+   "word": "le plan",
+   "ipa": "/lə plɑ̃/",
+   "zh": "（城市）地图，平面图",
+   "en": "map, street plan"
+  },
+  {
+   "word": "le commerce",
+   "ipa": "/lə kɔ.mɛʁs/",
+   "zh": "商店，店铺",
+   "en": "shop, business"
+  },
+  {
+   "word": "le magasin",
+   "ipa": "/lə ma.ɡa.zɛ̃/",
+   "zh": "商店",
+   "en": "shop, store"
+  },
+  {
+   "word": "un artiste / une artiste",
+   "ipa": "/œ̃.n‿aʁ.tist/",
+   "zh": "艺术家",
+   "en": "artist"
+  },
+  {
+   "word": "la visite guidée",
+   "ipa": "/la vi.zit ɡi.de/",
+   "zh": "导览参观",
+   "en": "guided tour"
+  },
+  {
+   "word": "l'enquête (f.)",
+   "ipa": "/lɑ̃.kɛt/",
+   "zh": "调查",
+   "en": "survey"
+  },
+  {
+   "word": "c'est",
+   "ipa": "/sɛ/",
+   "zh": "这是……（后接名词，用来指认人或物）",
+   "en": "it is, this is (+ noun)"
+  },
+  {
+   "word": "ce sont",
+   "ipa": "/sə sɔ̃/",
+   "zh": "这些是……（后接复数名词）",
+   "en": "these are, they are (+ plural noun)"
+  },
+  {
+   "word": "il est / elle est",
+   "ipa": "/i.l‿ɛ/ /ɛ.l‿ɛ/",
+   "zh": "他／她／它是……（后接形容词，用来描述）",
+   "en": "he / she / it is (+ adjective)"
+  },
+  {
+   "word": "il y a",
+   "ipa": "/i.l‿ja/",
+   "zh": "有（表示存在）",
+   "en": "there is, there are"
+  },
+  {
+   "word": "ici",
+   "ipa": "/i.si/",
+   "zh": "这里",
+   "en": "here"
+  },
+  {
+   "word": "là",
+   "ipa": "/la/",
+   "zh": "那里；这里",
+   "en": "there"
+  },
+  {
+   "word": "dans",
+   "ipa": "/dɑ̃/",
+   "zh": "在……里面",
+   "en": "in"
+  },
+  {
+   "word": "sur",
+   "ipa": "/syʁ/",
+   "zh": "在……上面",
+   "en": "on"
+  },
+  {
+   "word": "chez",
+   "ipa": "/ʃe/",
+   "zh": "在……家（chez moi 在我家）",
+   "en": "at the home of"
+  },
+  {
+   "word": "près de",
+   "ipa": "/pʁɛ də/",
+   "zh": "在……附近",
+   "en": "near"
+  },
+  {
+   "word": "loin de",
+   "ipa": "/lwɛ̃ də/",
+   "zh": "离……远",
+   "en": "far from"
+  },
+  {
+   "word": "calme",
+   "ipa": "/kalm/",
+   "zh": "安静的",
+   "en": "quiet, calm"
+  },
+  {
+   "word": "agréable",
+   "ipa": "/a.ɡʁe.abl/",
+   "zh": "舒适的，令人愉快的",
+   "en": "pleasant"
+  },
+  {
+   "word": "dynamique",
+   "ipa": "/di.na.mik/",
+   "zh": "有活力的",
+   "en": "lively, dynamic"
+  },
+  {
+   "word": "historique",
+   "ipa": "/is.tɔ.ʁik/",
+   "zh": "历史的，有历史的",
+   "en": "historic"
+  },
+  {
+   "word": "sympa",
+   "ipa": "/sɛ̃.pa/",
+   "zh": "不错的；友好的（口语）",
+   "en": "nice (informal)"
+  },
+  {
+   "word": "aller",
+   "ipa": "/a.le/",
+   "zh": "去（je vais, tu vas, il va, nous allons, vous allez, ils vont）",
+   "en": "to go"
+  },
+  {
+   "word": "marcher",
+   "ipa": "/maʁ.ʃe/",
+   "zh": "走路，步行",
+   "en": "to walk"
+  },
+  {
+   "word": "traverser",
+   "ipa": "/tʁa.vɛʁ.se/",
+   "zh": "穿过，横穿",
+   "en": "to cross"
+  },
+  {
+   "word": "visiter",
+   "ipa": "/vi.zi.te/",
+   "zh": "参观，游览（地方）",
+   "en": "to visit (a place)"
+  },
+  {
+   "word": "souvent",
+   "ipa": "/su.vɑ̃/",
+   "zh": "经常（放在动词后）",
+   "en": "often"
+  },
+  {
+   "word": "toujours",
+   "ipa": "/tu.ʒuʁ/",
+   "zh": "总是（放在动词后）",
+   "en": "always"
+  },
+  {
+   "word": "ne… jamais",
+   "ipa": "/nə ʒa.mɛ/",
+   "zh": "从不（je ne vais jamais… 我从不去……）",
+   "en": "never"
+  },
+  {
+   "word": "beaucoup de",
+   "ipa": "/bo.ku də/",
+   "zh": "很多……",
+   "en": "a lot of, many"
+  },
+  {
+   "word": "pourquoi",
+   "ipa": "/puʁ.kwa/",
+   "zh": "为什么",
+   "en": "why"
+  },
+  {
+   "word": "où",
+   "ipa": "/u/",
+   "zh": "哪里（C'est où ? 在哪儿？）",
+   "en": "where"
+  },
+  {
+   "word": "comment",
+   "ipa": "/kɔ.mɑ̃/",
+   "zh": "怎么，如何",
+   "en": "how"
+  },
+  {
+   "word": "les transports en commun (m.)",
+   "ipa": "/le tʁɑ̃s.pɔʁ ɑ̃ kɔ.mœ̃/",
+   "zh": "公共交通",
+   "en": "public transport",
+   "vocabTrack": 66
+  },
+  {
+   "word": "à pied (m.)",
+   "ipa": "/a pje/",
+   "zh": "步行",
+   "en": "on foot",
+   "vocabTrack": 66
+  },
+  {
+   "word": "à vélo (m.)",
+   "ipa": "/a ve.lo/",
+   "zh": "骑自行车",
+   "en": "by bike",
+   "vocabTrack": 66
+  },
+  {
+   "word": "à trottinette (f.)",
+   "ipa": "/a tʁɔ.ti.nɛt/",
+   "zh": "骑滑板车",
+   "en": "by scooter",
+   "vocabTrack": 66
+  },
+  {
+   "word": "en bus (m.)",
+   "ipa": "/ɑ̃ bys/",
+   "zh": "坐公交车",
+   "en": "by bus",
+   "vocabTrack": 66
+  },
+  {
+   "word": "en métro (m.)",
+   "ipa": "/ɑ̃ me.tʁo/",
+   "zh": "坐地铁",
+   "en": "by metro",
+   "vocabTrack": 66
+  },
+  {
+   "word": "en train (m.)",
+   "ipa": "/ɑ̃ tʁɛ̃/",
+   "zh": "坐火车",
+   "en": "by train",
+   "vocabTrack": 66
+  },
+  {
+   "word": "en tramway (m.)",
+   "ipa": "/ɑ̃ tʁa.mwɛ/",
+   "zh": "坐有轨电车（口语常说 tram）",
+   "en": "by tram",
+   "vocabTrack": 66
+  },
+  {
+   "word": "en voiture (f.)",
+   "ipa": "/ɑ̃ vwa.tyʁ/",
+   "zh": "开车，坐汽车",
+   "en": "by car",
+   "vocabTrack": 66
+  },
+  {
+   "word": "l'arrêt (m.)",
+   "ipa": "/la.ʁɛ/",
+   "zh": "（公交、电车）车站",
+   "en": "stop",
+   "vocabTrack": 66
+  },
+  {
+   "word": "la station",
+   "ipa": "/la sta.sjɔ̃/",
+   "zh": "（地铁）站",
+   "en": "station (metro)",
+   "vocabTrack": 66
+  },
+  {
+   "word": "la ligne",
+   "ipa": "/la liɲ/",
+   "zh": "线路",
+   "en": "line",
+   "vocabTrack": 66
+  },
+  {
+   "word": "le ticket",
+   "ipa": "/lə ti.kɛ/",
+   "zh": "车票",
+   "en": "ticket",
+   "vocabTrack": 66
+  },
+  {
+   "word": "la carte de transport",
+   "ipa": "/la kaʁt də tʁɑ̃s.pɔʁ/",
+   "zh": "交通卡",
+   "en": "travel card",
+   "vocabTrack": 66
+  },
+  {
+   "word": "l'itinéraire (m.)",
+   "ipa": "/li.ti.ne.ʁɛʁ/",
+   "zh": "路线",
+   "en": "route, itinerary",
+   "vocabTrack": 66
+  },
+  {
+   "word": "le moyen de transport",
+   "ipa": "/lə mwa.jɛ̃ də tʁɑ̃s.pɔʁ/",
+   "zh": "交通方式，交通工具",
+   "en": "means of transport"
+  },
+  {
+   "word": "prendre",
+   "ipa": "/pʁɑ̃dʁ/",
+   "zh": "乘坐；拿；走（某条路）（je prends, nous prenons, ils prennent）",
+   "en": "to take"
+  },
+  {
+   "word": "monter",
+   "ipa": "/mɔ̃.te/",
+   "zh": "上（车）；上去",
+   "en": "to get on, to go up"
+  },
+  {
+   "word": "descendre",
+   "ipa": "/de.sɑ̃dʁ/",
+   "zh": "下（车）；下去",
+   "en": "to get off, to go down"
+  },
+  {
+   "word": "se déplacer",
+   "ipa": "/sə de.pla.se/",
+   "zh": "出行，走动",
+   "en": "to get around"
+  },
+  {
+   "word": "continuer",
+   "ipa": "/kɔ̃.ti.nɥe/",
+   "zh": "继续（走）",
+   "en": "to continue"
+  },
+  {
+   "word": "tourner",
+   "ipa": "/tuʁ.ne/",
+   "zh": "转弯",
+   "en": "to turn"
+  },
+  {
+   "word": "chercher",
+   "ipa": "/ʃɛʁ.ʃe/",
+   "zh": "寻找",
+   "en": "to look for"
+  },
+  {
+   "word": "utiliser",
+   "ipa": "/y.ti.li.ze/",
+   "zh": "使用",
+   "en": "to use"
+  },
+  {
+   "word": "acheter",
+   "ipa": "/aʃ.te/",
+   "zh": "买",
+   "en": "to buy"
+  },
+  {
+   "word": "économiser",
+   "ipa": "/e.kɔ.nɔ.mi.ze/",
+   "zh": "节省（钱）",
+   "en": "to save (money)"
+  },
+  {
+   "word": "à droite",
+   "ipa": "/a dʁwat/",
+   "zh": "向右，在右边",
+   "en": "on / to the right"
+  },
+  {
+   "word": "à gauche",
+   "ipa": "/a ɡoʃ/",
+   "zh": "向左，在左边",
+   "en": "on / to the left"
+  },
+  {
+   "word": "tout droit",
+   "ipa": "/tu dʁwa/",
+   "zh": "一直往前",
+   "en": "straight on"
+  },
+  {
+   "word": "premier / première",
+   "ipa": "/pʁə.mje/ /pʁə.mjɛʁ/",
+   "zh": "第一（la première rue 第一条街）",
+   "en": "first"
+  },
+  {
+   "word": "deuxième",
+   "ipa": "/dø.zjɛm/",
+   "zh": "第二",
+   "en": "second"
+  },
+  {
+   "word": "troisième",
+   "ipa": "/tʁwa.zjɛm/",
+   "zh": "第三",
+   "en": "third"
+  },
+  {
+   "word": "excusez-moi",
+   "ipa": "/ɛk.sky.ze mwa/",
+   "zh": "打扰一下；对不起（问路时用）",
+   "en": "excuse me"
+  },
+  {
+   "word": "pour",
+   "ipa": "/puʁ/",
+   "zh": "为了（+ 动词不定式，表示目的）",
+   "en": "to, in order to; for"
+  },
+  {
+   "word": "parce que",
+   "ipa": "/paʁs kə/",
+   "zh": "因为（元音前写作 parce qu'）",
+   "en": "because"
+  },
+  {
+   "word": "mais",
+   "ipa": "/mɛ/",
+   "zh": "但是",
+   "en": "but"
+  },
+  {
+   "word": "avec",
+   "ipa": "/a.vɛk/",
+   "zh": "和……一起；带有",
+   "en": "with"
+  },
+  {
+   "word": "sans",
+   "ipa": "/sɑ̃/",
+   "zh": "没有，不带",
+   "en": "without"
+  },
+  {
+   "word": "gratuit / gratuite",
+   "ipa": "/ɡʁa.tɥi/ /ɡʁa.tɥit/",
+   "zh": "免费的",
+   "en": "free (of charge)"
+  },
+  {
+   "word": "pratique",
+   "ipa": "/pʁa.tik/",
+   "zh": "方便的，实用的",
+   "en": "convenient, practical"
+  },
+  {
+   "word": "écologique",
+   "ipa": "/e.kɔ.lɔ.ʒik/",
+   "zh": "环保的",
+   "en": "eco-friendly"
+  },
+  {
+   "word": "la pollution",
+   "ipa": "/la pɔ.ly.sjɔ̃/",
+   "zh": "污染",
+   "en": "pollution"
+  },
+  {
+   "word": "l'argent (m.)",
+   "ipa": "/laʁ.ʒɑ̃/",
+   "zh": "钱",
+   "en": "money"
+  },
+  {
+   "word": "cent",
+   "ipa": "/sɑ̃/",
+   "zh": "一百（100）",
+   "en": "one hundred",
+   "vocabTrack": 66
+  },
+  {
+   "word": "deux cents",
+   "ipa": "/dø sɑ̃/",
+   "zh": "二百（200；整百时 cent 加 s）",
+   "en": "two hundred",
+   "vocabTrack": 66
+  },
+  {
+   "word": "mille",
+   "ipa": "/mil/",
+   "zh": "一千（1 000；永远不加 s）",
+   "en": "one thousand",
+   "vocabTrack": 66
+  },
+  {
+   "word": "dix mille",
+   "ipa": "/di mil/",
+   "zh": "一万（10 000）",
+   "en": "ten thousand",
+   "vocabTrack": 66
+  },
+  {
+   "word": "un million",
+   "ipa": "/œ̃ mi.ljɔ̃/",
+   "zh": "一百万（1 000 000）",
+   "en": "one million",
+   "vocabTrack": 66
+  },
+  {
+   "word": "un milliard",
+   "ipa": "/œ̃ mi.ljaʁ/",
+   "zh": "十亿（1 000 000 000）",
+   "en": "one billion",
+   "vocabTrack": 66
+  }
+ ]
+}

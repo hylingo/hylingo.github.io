@@ -1,0 +1,1952 @@
+{
+ "unit": 8,
+ "sets": [
+  {
+   "title": "8A Forum Santé",
+   "titleZh": "8A 健康论坛（背痛和失眠）",
+   "page": 116,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Bonjour à tous ! J'ai 40 ans, j'adore le sport mais j'ai souvent mal au dos.",
+     "en": "Hello everyone! I'm 40, I love sport but I often have back pain.",
+     "zh": "大家好！我 40 岁，很喜欢运动，但是经常背疼。",
+     "speaker": "Jonathan"
+    },
+    {
+     "fr": "Je suis allé chez mon médecin, j'ai lu des articles, j'ai fait des recherches pour comprendre le problème et trouver une solution, mais sans résultat.",
+     "en": "I went to my doctor, I read articles, I did research to understand the problem and find a solution, but without result.",
+     "zh": "我去看了医生，读了文章，查了资料，想弄明白问题、找到办法，但是没有结果。",
+     "speaker": "Jonathan"
+    },
+    {
+     "fr": "Je suis inquiet.",
+     "en": "I'm worried.",
+     "zh": "我很担心。",
+     "speaker": "Jonathan"
+    },
+    {
+     "fr": "Salut Jonathan, moi aussi, j'ai eu mal au dos l'année dernière.",
+     "en": "Hi Jonathan, I had back pain last year too.",
+     "zh": "嗨 Jonathan，我去年也背疼过。",
+     "speaker": "Vincent"
+    },
+    {
+     "fr": "Alors, je suis allé voir un médecin spécialiste du dos pour faire des exercices.",
+     "en": "So I went to see a back specialist to do exercises.",
+     "zh": "于是我去看了一位背部专科医生，做一些锻炼。",
+     "speaker": "Vincent"
+    },
+    {
+     "fr": "Maintenant, j'utilise l'application « Activ' Dos » et je fais mes exercices à la maison.",
+     "en": "Now I use the \"Activ' Dos\" app and I do my exercises at home.",
+     "zh": "现在我用“Activ' Dos”这个应用，在家做锻炼。",
+     "speaker": "Vincent"
+    },
+    {
+     "fr": "J'utilise aussi cette application pour muscler mon ventre, mes bras et mes jambes.",
+     "en": "I also use this app to strengthen my stomach, my arms and my legs.",
+     "zh": "我也用这个应用来锻炼腹部、手臂和腿的肌肉。",
+     "speaker": "Vincent"
+    },
+    {
+     "fr": "J'ai pu recommencer mon activité préférée, le jogging.",
+     "en": "I was able to start my favourite activity again, jogging.",
+     "zh": "我又能重新开始我最喜欢的活动——慢跑了。",
+     "speaker": "Vincent"
+    },
+    {
+     "fr": "Faire du sport, c'est agréable ! Je me sens bien !",
+     "en": "Doing sport is pleasant! I feel good!",
+     "zh": "做运动很舒服！我感觉很好！",
+     "speaker": "Vincent"
+    },
+    {
+     "fr": "Moi, j'adore le ski mais aujourd'hui, je ne peux pas skier.",
+     "en": "I love skiing, but today I can't ski.",
+     "zh": "我很喜欢滑雪，但是现在我不能滑雪。",
+     "speaker": "Jonathan"
+    },
+    {
+     "fr": "Sans cette activité, je suis malheureux…",
+     "en": "Without this activity, I'm unhappy…",
+     "zh": "没有这项活动，我很不开心……",
+     "speaker": "Jonathan"
+    },
+    {
+     "fr": "Je vais prendre rendez-vous chez un spécialiste du dos ! Merci pour ce message positif !",
+     "en": "I'm going to make an appointment with a back specialist! Thanks for this positive message!",
+     "zh": "我要去预约一位背部专科医生！谢谢这条积极的留言！",
+     "speaker": "Jonathan"
+    },
+    {
+     "fr": "Moi, j'ai des problèmes de sommeil.",
+     "en": "I have sleep problems.",
+     "zh": "我呢，有睡眠问题。",
+     "speaker": "Sophie"
+    },
+    {
+     "fr": "Je dors 4 heures par nuit, donc j'ai mal à la tête, j'ai mal aux yeux.",
+     "en": "I sleep 4 hours a night, so I have a headache and my eyes hurt.",
+     "zh": "我每晚睡 4 个小时，所以头疼、眼睛疼。",
+     "speaker": "Sophie"
+    },
+    {
+     "fr": "Je suis fatiguée et stressée.",
+     "en": "I'm tired and stressed.",
+     "zh": "我又累又紧张。",
+     "speaker": "Sophie"
+    },
+    {
+     "fr": "Moi aussi, j'ai eu des problèmes de sommeil.",
+     "en": "I had sleep problems too.",
+     "zh": "我也有过睡眠问题。",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "J'ai lu des messages sur des forums… mais je n'ai pas trouvé de bons conseils.",
+     "en": "I read messages on forums… but I didn't find any good advice.",
+     "zh": "我看了论坛上的留言……但是没找到好的建议。",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "Je suis allée chez le médecin mais je n'ai pas voulu prendre de médicaments.",
+     "en": "I went to the doctor but I didn't want to take any medicine.",
+     "zh": "我去看了医生，但是我不想吃药。",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "Alors, j'ai utilisé une application de relaxation « Petit bambou ».",
+     "en": "So I used a relaxation app, \"Petit bambou\".",
+     "zh": "于是我用了一个放松应用“Petit bambou”。",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "J'ai fait des exercices de respiration.",
+     "en": "I did breathing exercises.",
+     "zh": "我做了呼吸练习。",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "J'ai appris à respirer par le nez et par la bouche, avec une main sur le ventre et j'ai retrouvé le sommeil.",
+     "en": "I learned to breathe through my nose and mouth, with one hand on my stomach, and I got my sleep back.",
+     "zh": "我学会了用鼻子和嘴呼吸，一只手放在肚子上，然后我又能睡好了。",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "Je suis contente pour toi ! Et merci pour ces informations !",
+     "en": "I'm happy for you! And thanks for this information!",
+     "zh": "我为你高兴！谢谢这些信息！",
+     "speaker": "Sophie"
+    },
+    {
+     "fr": "Je vais tester la relaxation ! Enfin une solution !",
+     "en": "I'm going to try relaxation! A solution at last!",
+     "zh": "我要试试放松练习！终于有办法了！",
+     "speaker": "Sophie"
+    }
+   ]
+  },
+  {
+   "title": "8B Bonjour docteure !",
+   "titleZh": "8B 医生您好！（远程问诊）",
+   "page": 117,
+   "tracks": [
+    117
+   ],
+   "segments": [
+    {
+     "fr": "Bonjour docteure.",
+     "en": "Hello, doctor.",
+     "zh": "医生您好。",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Bonjour, monsieur ! Qu'est-ce qui vous arrive ?",
+     "en": "Hello, sir! What's the matter?",
+     "zh": "您好，先生！您怎么了？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Eh bien… J'ai un rhume, j'ai mal à la gorge et à la tête.",
+     "en": "Well… I have a cold, I have a sore throat and a headache.",
+     "zh": "嗯……我感冒了，喉咙疼，头也疼。",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Ça a commencé hier.",
+     "en": "It started yesterday.",
+     "zh": "是昨天开始的。",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Et vous avez passé une bonne nuit ?",
+     "en": "And did you have a good night?",
+     "zh": "那您昨晚睡得好吗？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Ben, j'ai dormi dix heures !",
+     "en": "Well, I slept ten hours!",
+     "zh": "嗯，我睡了十个小时！",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "J'ai eu de la fièvre cette nuit…",
+     "en": "I had a fever last night…",
+     "zh": "昨天夜里我发烧了……",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Et vous avez encore de la fièvre ce matin ?",
+     "en": "And do you still have a fever this morning?",
+     "zh": "今天早上您还发烧吗？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Oui, j'ai 39.",
+     "en": "Yes, my temperature is 39.",
+     "zh": "是的，我烧到 39 度。",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Est-ce que vous avez mal aux oreilles ?",
+     "en": "Do your ears hurt?",
+     "zh": "您耳朵疼吗？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Non.",
+     "en": "No.",
+     "zh": "不疼。",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Vous toussez ?",
+     "en": "Are you coughing?",
+     "zh": "您咳嗽吗？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Un peu.",
+     "en": "A little.",
+     "zh": "有一点。",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Et vous avez pris des médicaments ?",
+     "en": "And have you taken any medicine?",
+     "zh": "那您吃药了吗？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Non.",
+     "en": "No.",
+     "zh": "没有。",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Alors, vous allez prendre du paracétamol, du sirop pour la toux et un médicament pour le rhume.",
+     "en": "So, you're going to take paracetamol, cough syrup and a medicine for the cold.",
+     "zh": "那么，您要吃扑热息痛、止咳糖浆，还有一种感冒药。",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Vous buvez beaucoup d'eau ?",
+     "en": "Do you drink a lot of water?",
+     "zh": "您喝很多水吗？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Je bois un litre par jour.",
+     "en": "I drink one litre a day.",
+     "zh": "我每天喝一升。",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Buvez 1,5 litre par jour, minimum. C'est important.",
+     "en": "Drink 1.5 litres a day, minimum. It's important.",
+     "zh": "每天至少喝 1.5 升。这很重要。",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Vous avez souvent mal à la tête ? Vous êtes souvent malade ?",
+     "en": "Do you often have headaches? Are you often ill?",
+     "zh": "您经常头疼吗？您经常生病吗？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Non ! Je ne suis pas souvent malade…",
+     "en": "No! I'm not often ill…",
+     "zh": "不！我不常生病……",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "J'ai été malade une fois cette année, c'est tout.",
+     "en": "I've been ill once this year, that's all.",
+     "zh": "今年我只病过一次，就这样。",
+     "speaker": "Le patient"
+    },
+    {
+     "fr": "Bonjour, docteure !",
+     "en": "Hello, doctor!",
+     "zh": "医生您好！",
+     "speaker": "La patiente"
+    },
+    {
+     "fr": "Bonjour, madame. Qu'est-ce qui vous arrive ?",
+     "en": "Hello, madam. What's the matter?",
+     "zh": "您好，女士。您怎么了？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "J'ai fait un footing il y a deux jours et j'ai eu mal au genou.",
+     "en": "I went for a jog two days ago and my knee hurt.",
+     "zh": "两天前我去跑步了，然后膝盖疼。",
+     "speaker": "La patiente"
+    },
+    {
+     "fr": "Et vous vous sentez comment aujourd'hui ?",
+     "en": "And how do you feel today?",
+     "zh": "那您今天感觉怎么样？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "J'ai encore mal et je suis inquiète.",
+     "en": "It still hurts and I'm worried.",
+     "zh": "我还在疼，我很担心。",
+     "speaker": "La patiente"
+    },
+    {
+     "fr": "Ah ! La course à pied… Vous avez choisi un sport difficile pour les genoux !",
+     "en": "Ah! Running… You've chosen a sport that's hard on the knees!",
+     "zh": "啊！跑步……您选了一项很伤膝盖的运动！",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Oui, j'ai vu une émission la semaine dernière et j'ai appris ça… mais j'aime ce sport…",
+     "en": "Yes, I saw a programme last week and I learned that… but I like this sport…",
+     "zh": "是的，我上周看了一个节目才知道的……但是我喜欢这项运动……",
+     "speaker": "La patiente"
+    },
+    {
+     "fr": "Vous pesez combien ?",
+     "en": "How much do you weigh?",
+     "zh": "您体重多少？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Je pèse 60 kg.",
+     "en": "I weigh 60 kg.",
+     "zh": "我 60 公斤。",
+     "speaker": "La patiente"
+    },
+    {
+     "fr": "Et quelle est votre taille ?",
+     "en": "And what is your height?",
+     "zh": "那您身高多少？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Je mesure 1,68 m.",
+     "en": "I'm 1.68 m tall.",
+     "zh": "我身高 1 米 68。",
+     "speaker": "La patiente"
+    },
+    {
+     "fr": "D'accord… Et vous avez de bonnes baskets ?",
+     "en": "OK… And do you have good trainers?",
+     "zh": "好的……那您有好的运动鞋吗？",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "Oui.",
+     "en": "Yes.",
+     "zh": "有。",
+     "speaker": "La patiente"
+    },
+    {
+     "fr": "Bon, vous allez passer une radio du genou.",
+     "en": "Right, you're going to have a knee X-ray.",
+     "zh": "好，您要去拍一张膝盖的 X 光片。",
+     "speaker": "La docteure"
+    },
+    {
+     "fr": "D'accord, docteure.",
+     "en": "All right, doctor.",
+     "zh": "好的，医生。",
+     "speaker": "La patiente"
+    }
+   ]
+  },
+  {
+   "title": "8C Marcher, ça fait du bien !",
+   "titleZh": "8C 走路对身体好！（奶奶和孙子）",
+   "page": 118,
+   "tracks": [
+    118
+   ],
+   "segments": [
+    {
+     "fr": "Mamie, tu es là !",
+     "en": "Granny, you're here!",
+     "zh": "奶奶，你在啊！",
+     "speaker": "Le petit-fils"
+    },
+    {
+     "fr": "Oui, entre ! Je suis dans le salon !",
+     "en": "Yes, come in! I'm in the living room!",
+     "zh": "在，进来吧！我在客厅！",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Qu'est-ce que tu fais ?",
+     "en": "What are you doing?",
+     "zh": "你在做什么？",
+     "speaker": "Le petit-fils"
+    },
+    {
+     "fr": "Je cherche le numéro de mon médecin.",
+     "en": "I'm looking for my doctor's number.",
+     "zh": "我在找我医生的电话号码。",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Tu es malade ?",
+     "en": "Are you ill?",
+     "zh": "你生病了吗？",
+     "speaker": "Le petit-fils"
+    },
+    {
+     "fr": "Non ! Je vais chez le médecin une fois par an pour un contrôle, mais je suis en bonne santé !",
+     "en": "No! I go to the doctor once a year for a check-up, but I'm in good health!",
+     "zh": "没有！我每年去医生那儿做一次检查，但是我身体很健康！",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Je n'ai jamais de rhume, jamais de grippe !",
+     "en": "I never have a cold, never the flu!",
+     "zh": "我从来不感冒，也从来不得流感！",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Tu y vas aujourd'hui ?",
+     "en": "Are you going there today?",
+     "zh": "你今天去吗？",
+     "speaker": "Le petit-fils"
+    },
+    {
+     "fr": "Je vais téléphoner et prendre un rendez-vous.",
+     "en": "I'm going to phone and make an appointment.",
+     "zh": "我要打电话预约一下。",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Mais ton médecin ne fait pas de visite à domicile ?",
+     "en": "But doesn't your doctor do home visits?",
+     "zh": "可是你的医生不上门看病吗？",
+     "speaker": "Le petit-fils"
+    },
+    {
+     "fr": "Si, mais je peux marcher, je suis en pleine forme !",
+     "en": "Yes he does, but I can walk, I'm in great shape!",
+     "zh": "上门的，但是我能走路，我身体好得很！",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Et marcher, ça fait du bien !",
+     "en": "And walking does you good!",
+     "zh": "而且走路对身体好！",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Parfois, quand je vais à la pharmacie, j'y vais en bus !",
+     "en": "Sometimes, when I go to the pharmacy, I go there by bus!",
+     "zh": "有时候我去药店，是坐公交车去的！",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "J'y achète de la vitamine C ou du paracétamol et je rentre à pied !",
+     "en": "I buy vitamin C or paracetamol there and I walk home!",
+     "zh": "我在那儿买维生素 C 或者扑热息痛，然后走路回家！",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Mais c'est loin !",
+     "en": "But it's far!",
+     "zh": "可是很远啊！",
+     "speaker": "Le petit-fils"
+    },
+    {
+     "fr": "Mais non ! Et le pharmacien est d'accord avec moi, marcher c'est important !",
+     "en": "Not at all! And the pharmacist agrees with me, walking is important!",
+     "zh": "才不远呢！药剂师也同意我的看法，走路很重要！",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Et toi, à l'hôpital, ça se passe bien ?",
+     "en": "And you, is it going well at the hospital?",
+     "zh": "你呢，在医院一切顺利吗？",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Infirmier, ça te plaît toujours ?",
+     "en": "Do you still like being a nurse?",
+     "zh": "当护士，你还喜欢吗？",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Oui, j'y travaille cinq jours par semaine maintenant.",
+     "en": "Yes, I work there five days a week now.",
+     "zh": "喜欢，我现在每周在那儿工作五天。",
+     "speaker": "Le petit-fils"
+    },
+    {
+     "fr": "Je suis très content.",
+     "en": "I'm very happy.",
+     "zh": "我很满意。",
+     "speaker": "Le petit-fils"
+    },
+    {
+     "fr": "C'est bien… Et tu connais un bon dentiste ?",
+     "en": "That's good… And do you know a good dentist?",
+     "zh": "那很好……你认识好的牙医吗？",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Tu as mal aux dents ?",
+     "en": "Do you have toothache?",
+     "zh": "你牙疼吗？",
+     "speaker": "Le petit-fils"
+    },
+    {
+     "fr": "Non… C'est pour ma voisine.",
+     "en": "No… It's for my neighbour.",
+     "zh": "不是……是帮我邻居问的。",
+     "speaker": "Sa grand-mère"
+    },
+    {
+     "fr": "Ah ! Je vais te donner son nom et son numéro de téléphone.",
+     "en": "Ah! I'll give you his name and phone number.",
+     "zh": "啊！我把他的名字和电话号码给你。",
+     "speaker": "Le petit-fils"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Alicia et son père",
+   "titleZh": "8 单元小结：Alicia 和爸爸",
+   "page": 120,
+   "tracks": [
+    123
+   ],
+   "segments": [
+    {
+     "fr": "Bon… Merci papa pour le café, mais je ne peux pas rester, je vais chez le dentiste.",
+     "en": "Well… Thanks for the coffee, Dad, but I can't stay, I'm going to the dentist.",
+     "zh": "好了……爸爸，谢谢你的咖啡，但我不能多待，我要去看牙医。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "J'ai rendez-vous à 15 h 30.",
+     "en": "I have an appointment at 3:30 pm.",
+     "zh": "我约了下午 3 点半。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Ah… Tu as mal aux dents ?",
+     "en": "Ah… Do you have toothache?",
+     "zh": "啊……你牙疼吗？",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Non, c'est pour un contrôle. J'y vais une fois par an !",
+     "en": "No, it's for a check-up. I go once a year!",
+     "zh": "不是，是去做检查。我每年去一次！",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Et tu y vas comment ? Tu es à pied ou à vélo ?",
+     "en": "And how are you getting there? Are you on foot or by bike?",
+     "zh": "那你怎么去？走路还是骑车？",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "J'y vais en bus, j'ai mal au genou.",
+     "en": "I'm going by bus, my knee hurts.",
+     "zh": "我坐公交车去，我膝盖疼。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Mais qu'est-ce que tu as fait ?",
+     "en": "But what did you do?",
+     "zh": "你到底做了什么？",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Ben, j'ai voulu faire du ski avec Luc et…",
+     "en": "Well, I wanted to go skiing with Luc and…",
+     "zh": "嗯，我想跟 Luc 一起去滑雪，结果……",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Avec ton frère ? Mais enfin Alicia, il a un très bon niveau !",
+     "en": "With your brother? Come on, Alicia, he's at a very good level!",
+     "zh": "跟你哥哥？哎呀 Alicia，他的水平很高啊！",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Et tu as pris rendez-vous chez le médecin ?",
+     "en": "And have you made an appointment with the doctor?",
+     "zh": "那你预约医生了吗？",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Oui… J'y vais demain.",
+     "en": "Yes… I'm going tomorrow.",
+     "zh": "约了……我明天去。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "J'ai rendez-vous avec un médecin spécialiste du sport.",
+     "en": "I have an appointment with a sports doctor.",
+     "zh": "我约了一位运动专科医生。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Je suis un peu inquiète, mais c'est un bon médecin.",
+     "en": "I'm a bit worried, but he's a good doctor.",
+     "zh": "我有点担心，不过他是个好医生。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Oh là là ! Skier avec ton frère, mais quelle idée !",
+     "en": "Oh dear! Skiing with your brother, what an idea!",
+     "zh": "哎呀呀！跟你哥哥滑雪，这是什么主意啊！",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Tiens, prends du paracétamol.",
+     "en": "Here, take some paracetamol.",
+     "zh": "给，吃点扑热息痛。",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Merci. Ah, au fait, j'ai une bonne nouvelle.",
+     "en": "Thanks. Oh, by the way, I have good news.",
+     "zh": "谢谢。啊，对了，我有个好消息。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "J'ai parlé avec Justine.",
+     "en": "I talked with Justine.",
+     "zh": "我跟 Justine 聊过了。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Ta cousine ?",
+     "en": "Your cousin?",
+     "zh": "你表妹？",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Non, Justine, mon amie ! Elle a eu son examen.",
+     "en": "No, Justine, my friend! She passed her exam.",
+     "zh": "不是，是我朋友 Justine！她通过考试了。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Elle est infirmière.",
+     "en": "She's a nurse.",
+     "zh": "她是护士了。",
+     "speaker": "Alicia"
+    },
+    {
+     "fr": "Super ! Je suis content pour elle.",
+     "en": "Great! I'm happy for her.",
+     "zh": "太好了！我为她高兴。",
+     "speaker": "Son père"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : la consonne [R]",
+   "titleZh": "8 发音：辅音 [R]",
+   "page": 120,
+   "tracks": [
+    120,
+    121,
+    122
+   ],
+   "segments": [
+    {
+     "fr": "Parler de sport et de bien-être.",
+     "en": "Talking about sport and well-being.",
+     "zh": "谈论运动和身心健康。"
+    },
+    {
+     "fr": "pas, part",
+     "en": "not / (he) leaves",
+     "zh": "不 / （他）离开——第二个词有 [R]"
+    },
+    {
+     "fr": "dire, dit",
+     "en": "to say / (he) says",
+     "zh": "说（不定式）/ （他）说——第一个词有 [R]"
+    },
+    {
+     "fr": "fait, faire",
+     "en": "(he) does / to do",
+     "zh": "（他）做 / 做（不定式）——第二个词有 [R]"
+    },
+    {
+     "fr": "dort, dos",
+     "en": "(he) sleeps / back",
+     "zh": "（他）睡觉 / 背——第一个词有 [R]"
+    },
+    {
+     "fr": "sur, su",
+     "en": "on / known",
+     "zh": "在……上 / 知道（过去分词）——第一个词有 [R]"
+    },
+    {
+     "fr": "J'adore faire du sport pour être en forme !",
+     "en": "I love doing sport to keep fit!",
+     "zh": "我特别喜欢做运动来保持好状态！"
+    },
+    {
+     "fr": "Sur le forum, les personnes écrivent des informations utiles pour les autres.",
+     "en": "On the forum, people write useful information for others.",
+     "zh": "在论坛上，人们给别人写有用的信息。"
+    },
+    {
+     "fr": "Pour comprendre le problème, il est important de rechercher des solutions.",
+     "en": "To understand the problem, it's important to look for solutions.",
+     "zh": "要弄明白问题，寻找解决办法很重要。"
+    },
+    {
+     "fr": "Hier, nous avons pratiqué des exercices de relaxation avec la respiration contre le stress.",
+     "en": "Yesterday, we practised relaxation exercises with breathing against stress.",
+     "zh": "昨天，我们做了用呼吸来缓解压力的放松练习。"
+    }
+   ]
+  },
+  {
+   "title": "8E Sport et bien-être",
+   "titleZh": "8E 运动与健康（健身房规章）",
+   "page": 122,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Bienvenue ! Vous avez choisi notre salle de sport.",
+     "en": "Welcome! You have chosen our gym.",
+     "zh": "欢迎！您选择了我们的健身房。"
+    },
+    {
+     "fr": "Vous pouvez utiliser nos appareils, faire du sport avec un coach personnel ou… aller au sauna.",
+     "en": "You can use our machines, exercise with a personal coach or… go to the sauna.",
+     "zh": "您可以使用我们的器械，跟私人教练一起运动，或者……去蒸桑拿。"
+    },
+    {
+     "fr": "Nous vous demandons de bien lire le règlement intérieur. Merci !",
+     "en": "We ask you to read the house rules carefully. Thank you!",
+     "zh": "请您仔细阅读内部规章。谢谢！"
+    },
+    {
+     "fr": "Pour des raisons de sécurité",
+     "en": "For safety reasons",
+     "zh": "出于安全原因"
+    },
+    {
+     "fr": "Il faut apprendre à utiliser les appareils.",
+     "en": "You must learn how to use the machines.",
+     "zh": "必须学会使用器械。"
+    },
+    {
+     "fr": "Demandez au professeur comment ils fonctionnent.",
+     "en": "Ask the instructor how they work.",
+     "zh": "请问教练它们怎么用。"
+    },
+    {
+     "fr": "Il faut éteindre les appareils après utilisation.",
+     "en": "You must switch off the machines after use.",
+     "zh": "使用后必须关掉器械。"
+    },
+    {
+     "fr": "Il ne faut pas laisser d'objets de valeur (smartphone, bijoux, tablette, ordinateur portable…) dans le vestiaire.",
+     "en": "You must not leave valuables (smartphone, jewellery, tablet, laptop…) in the changing room.",
+     "zh": "不可以把贵重物品（手机、首饰、平板、笔记本电脑……）留在更衣室。"
+    },
+    {
+     "fr": "Pour des raisons d'hygiène",
+     "en": "For hygiene reasons",
+     "zh": "出于卫生原因"
+    },
+    {
+     "fr": "Il faut apporter sa serviette de bain pour la mettre sur les appareils de sport.",
+     "en": "You must bring your towel to put on the exercise machines.",
+     "zh": "必须自带浴巾，铺在健身器械上。"
+    },
+    {
+     "fr": "Il faut nettoyer les appareils après utilisation.",
+     "en": "You must clean the machines after use.",
+     "zh": "使用后必须清洁器械。"
+    },
+    {
+     "fr": "Il est interdit de marcher dans la salle de sport avec des chaussures portées dans la rue.",
+     "en": "It is forbidden to walk in the gym in shoes worn in the street.",
+     "zh": "禁止穿在街上穿过的鞋在健身房里走。"
+    },
+    {
+     "fr": "Il est interdit de manger dans la salle de sport.",
+     "en": "It is forbidden to eat in the gym.",
+     "zh": "禁止在健身房里吃东西。"
+    },
+    {
+     "fr": "Pour aller au sauna, il faut porter un maillot de bain.",
+     "en": "To go to the sauna, you must wear a swimsuit.",
+     "zh": "去桑拿房必须穿泳衣。"
+    },
+    {
+     "fr": "Avant d'entrer dans le sauna, il faut prendre une douche.",
+     "en": "Before entering the sauna, you must take a shower.",
+     "zh": "进桑拿房之前必须先淋浴。"
+    },
+    {
+     "fr": "Pour la tranquillité de tous",
+     "en": "For everyone's peace and quiet",
+     "zh": "为了大家的安静"
+    },
+    {
+     "fr": "Ne pas utiliser son téléphone portable.",
+     "en": "Do not use your mobile phone.",
+     "zh": "请勿使用手机。"
+    },
+    {
+     "fr": "Il ne faut pas écouter de la musique fort.",
+     "en": "You must not listen to loud music.",
+     "zh": "不可以大声听音乐。"
+    },
+    {
+     "fr": "Apportez votre certificat médical le premier cours.",
+     "en": "Bring your medical certificate to the first class.",
+     "zh": "第一次上课请带上您的健康证明。"
+    }
+   ]
+  },
+  {
+   "title": "8F Manger sain",
+   "titleZh": "8F 吃得健康（用 Yuka 扫零食）",
+   "page": 123,
+   "tracks": [
+    124
+   ],
+   "segments": [
+    {
+     "fr": "Pff ! Je suis fatigué après ce cours de natation ! Et j'ai faim !",
+     "en": "Phew! I'm tired after that swimming class! And I'm hungry!",
+     "zh": "呼！上完这节游泳课我好累！而且我饿了！",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Tu veux un biscuit ?",
+     "en": "Do you want a biscuit?",
+     "zh": "你要饼干吗？",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Tu manges des biscuits après le sport ?",
+     "en": "You eat biscuits after sport?",
+     "zh": "你运动之后吃饼干？",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Oui… Pourquoi ?",
+     "en": "Yes… Why?",
+     "zh": "是啊……怎么了？",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Ben, il y a beaucoup de calories dans les biscuits…",
+     "en": "Well, there are a lot of calories in biscuits…",
+     "zh": "嗯，饼干的热量很高……",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Attends, tu vas voir… Je vais scanner le paquet avec Yuka.",
+     "en": "Wait, you'll see… I'm going to scan the packet with Yuka.",
+     "zh": "等一下，你看着……我用 Yuka 扫一下这包。",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Yuka, l'application pour connaître la qualité des produits ?",
+     "en": "Yuka, the app for finding out the quality of products?",
+     "zh": "Yuka，就是那个查产品质量的应用？",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "C'est ça.",
+     "en": "That's right.",
+     "zh": "对。",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Intéressant cette application !",
+     "en": "Interesting, this app!",
+     "zh": "这个应用挺有意思！",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Regarde Éric ! Ces biscuits sont très gras et très sucrés.",
+     "en": "Look, Éric! These biscuits are very fatty and very sweet.",
+     "zh": "你看 Éric！这些饼干又油又甜。",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Ah oui ! Tu as raison.",
+     "en": "Oh yes! You're right.",
+     "zh": "啊，真的！你说得对。",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Et le médecin a été clair, je dois faire attention, je ne dois pas manger de produits gras et sucrés.",
+     "en": "And the doctor was clear, I have to be careful, I mustn't eat fatty and sweet products.",
+     "zh": "医生说得很清楚，我得注意，不能吃又油又甜的东西。",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Et toi, qu'est-ce que tu manges après le sport ?",
+     "en": "And you, what do you eat after sport?",
+     "zh": "你呢，你运动之后吃什么？",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Deux barres de céréales.",
+     "en": "Two cereal bars.",
+     "zh": "两根谷物棒。",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Je peux utiliser ton portable ? Je vais scanner les barres de céréales.",
+     "en": "Can I use your phone? I'm going to scan the cereal bars.",
+     "zh": "我能用一下你的手机吗？我来扫一下谷物棒。",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Ça m'intéresse ! Alors… Est-ce qu'elles sont bonnes pour la santé ?",
+     "en": "I'm interested! So… Are they good for your health?",
+     "zh": "我很感兴趣！那么……它们对健康好吗？",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Oui, c'est sûr !",
+     "en": "Yes, for sure!",
+     "zh": "好啊，肯定的！",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Eh bien, tu as tort ! Ce produit est très sucré !",
+     "en": "Well, you're wrong! This product is very sweet!",
+     "zh": "那你可错了！这个产品糖分很高！",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Ah bon ? C'est vrai ?",
+     "en": "Really? Is that true?",
+     "zh": "是吗？真的吗？",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Oui et il est gras aussi.",
+     "en": "Yes, and it's fatty too.",
+     "zh": "真的，而且还很油。",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "C'est incroyable ! On a beaucoup de surprise avec cette application !",
+     "en": "That's incredible! You get a lot of surprises with this app!",
+     "zh": "真不敢相信！用这个应用真是有很多意外！",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Bon, on doit changer notre manière de manger !",
+     "en": "Right, we have to change the way we eat!",
+     "zh": "好吧，我们得改变吃东西的方式了！",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "On doit manger sain et faire attention à notre alimentation ! Toi et moi !",
+     "en": "We have to eat healthily and watch our diet! You and me!",
+     "zh": "我们得吃得健康，注意饮食！你和我都是！",
+     "speaker": "Marc"
+    },
+    {
+     "fr": "Je suis d'accord ! J'installe cette application ce soir !",
+     "en": "I agree! I'm installing this app tonight!",
+     "zh": "我同意！我今晚就装这个应用！",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Elle marche aussi pour les produits très salés ?",
+     "en": "Does it also work for very salty products?",
+     "zh": "它对很咸的产品也管用吗？",
+     "speaker": "Éric"
+    },
+    {
+     "fr": "Parce que le sel, c'est aussi mauvais pour la santé.",
+     "en": "Because salt is bad for your health too.",
+     "zh": "因为盐对健康也不好。",
+     "speaker": "Éric"
+    }
+   ]
+  },
+  {
+   "title": "8G Bougez au quotidien !",
+   "titleZh": "8G 日常多活动！（Louise 的留言）",
+   "page": 124,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Surprise !",
+     "en": "Surprise!",
+     "zh": "惊喜！"
+    },
+    {
+     "fr": "Tu veux perdre des calories… J'ai la solution : faire de l'activité physique.",
+     "en": "You want to lose calories… I have the solution: do some physical activity.",
+     "zh": "你想消耗热量……我有办法：做体力活动。"
+    },
+    {
+     "fr": "Regarde ! Tu peux faire 1 h 30 de musculation et tu perds 450 calories.",
+     "en": "Look! You can do 1 hour 30 of weight training and you lose 450 calories.",
+     "zh": "你看！你可以做 1 个半小时力量训练，就能消耗 450 卡路里。"
+    },
+    {
+     "fr": "Ou fais 30 minutes de course à pied, c'est entre 300 et 450 calories.",
+     "en": "Or do 30 minutes of running, that's between 300 and 450 calories.",
+     "zh": "或者跑步 30 分钟，能消耗 300 到 450 卡路里。"
+    },
+    {
+     "fr": "Mais tu peux aussi jardiner ou… faire le ménage.",
+     "en": "But you can also do some gardening or… do the housework.",
+     "zh": "不过你也可以做园艺，或者……做家务。"
+    },
+    {
+     "fr": "À ce soir !",
+     "en": "See you tonight!",
+     "zh": "晚上见！"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : le docteur Lehman",
+   "titleZh": "8 单元小结：采访 Lehman 医生",
+   "page": 126,
+   "tracks": [
+    129
+   ],
+   "segments": [
+    {
+     "fr": "Bonjour à tous et bienvenue dans notre émission Bien-être et santé.",
+     "en": "Hello everyone and welcome to our programme Well-being and Health.",
+     "zh": "大家好，欢迎收听我们的节目《身心健康》。",
+     "speaker": "Le journaliste"
+    },
+    {
+     "fr": "Bonjour, docteur Lehman.",
+     "en": "Hello, Doctor Lehman.",
+     "zh": "您好，Lehman 医生。",
+     "speaker": "Le journaliste"
+    },
+    {
+     "fr": "Bonjour.",
+     "en": "Hello.",
+     "zh": "您好。",
+     "speaker": "Docteur Lehman"
+    },
+    {
+     "fr": "Une première question, docteur.",
+     "en": "A first question, doctor.",
+     "zh": "医生，第一个问题。",
+     "speaker": "Le journaliste"
+    },
+    {
+     "fr": "Est-ce que l'alimentation est importante pour être en forme et en bonne santé ?",
+     "en": "Is diet important for being fit and in good health?",
+     "zh": "饮食对保持好状态和身体健康重要吗？",
+     "speaker": "Le journaliste"
+    },
+    {
+     "fr": "Bien sûr ! Il faut faire attention à son alimentation.",
+     "en": "Of course! You have to watch your diet.",
+     "zh": "当然！必须注意自己的饮食。",
+     "speaker": "Docteur Lehman"
+    },
+    {
+     "fr": "Il ne faut pas manger beaucoup de produits gras, sucrés ou salés.",
+     "en": "You mustn't eat a lot of fatty, sweet or salty products.",
+     "zh": "不能吃很多油腻、甜或者咸的东西。",
+     "speaker": "Docteur Lehman"
+    },
+    {
+     "fr": "C'est mauvais pour la santé.",
+     "en": "It's bad for your health.",
+     "zh": "这对健康不好。",
+     "speaker": "Docteur Lehman"
+    },
+    {
+     "fr": "Quel conseil vous pouvez donner pour aider les gens à bien manger ?",
+     "en": "What advice can you give to help people eat well?",
+     "zh": "您能给什么建议来帮助大家吃得好？",
+     "speaker": "Le journaliste"
+    },
+    {
+     "fr": "Vous pouvez utiliser une application.",
+     "en": "You can use an app.",
+     "zh": "您可以用一个应用。",
+     "speaker": "Docteur Lehman"
+    },
+    {
+     "fr": "Il y a des applications pour connaître la qualité des produits.",
+     "en": "There are apps for finding out the quality of products.",
+     "zh": "有一些应用可以查产品的质量。",
+     "speaker": "Docteur Lehman"
+    },
+    {
+     "fr": "Vous les scannez et vous voyez quels produits sont bons ou mauvais pour la santé.",
+     "en": "You scan them and you see which products are good or bad for your health.",
+     "zh": "您扫一下，就能看到哪些产品对健康好、哪些不好。",
+     "speaker": "Docteur Lehman"
+    },
+    {
+     "fr": "Intéressant ! Et avec une alimentation saine, il faut aussi faire du sport, n'est-ce pas ?",
+     "en": "Interesting! And along with a healthy diet, you also have to do sport, don't you?",
+     "zh": "有意思！除了健康饮食，还得做运动，对吗？",
+     "speaker": "Le journaliste"
+    },
+    {
+     "fr": "Oui, vous avez raison, mais vous pouvez aussi faire de l'activité physique dans votre quotidien, par exemple marcher, laver votre voiture ou lire !",
+     "en": "Yes, you're right, but you can also do physical activity in your daily life, for example walking, washing your car or reading!",
+     "zh": "对，您说得对，不过您也可以在日常生活中做体力活动，比如走路、洗车或者看书！",
+     "speaker": "Docteur Lehman"
+    },
+    {
+     "fr": "Ah bon ? Lire est une activité physique ?",
+     "en": "Really? Reading is a physical activity?",
+     "zh": "是吗？看书也算体力活动？",
+     "speaker": "Le journaliste"
+    },
+    {
+     "fr": "Lisez une heure et vous perdez 150 calories.",
+     "en": "Read for an hour and you lose 150 calories.",
+     "zh": "看一个小时书，您就消耗 150 卡路里。",
+     "speaker": "Docteur Lehman"
+    },
+    {
+     "fr": "Ça m'intéresse ! Merci, docteur pour ces explications et ces conseils.",
+     "en": "I'm interested! Thank you, doctor, for these explanations and this advice.",
+     "zh": "我很感兴趣！医生，谢谢您的讲解和建议。",
+     "speaker": "Le journaliste"
+    },
+    {
+     "fr": "Notre émission se termine mais n'oubliez pas, pour être en bonne santé, mangez sain, faites du sport ou lisez !",
+     "en": "Our programme is ending, but don't forget: to be in good health, eat healthily, do sport or read!",
+     "zh": "我们的节目要结束了，但是别忘了：想要身体健康，就要吃得健康、做运动或者看书！",
+     "speaker": "Le journaliste"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les consonnes [b] et [v]",
+   "titleZh": "8 发音：辅音 [b] 和 [v]",
+   "page": 126,
+   "tracks": [
+    126,
+    127,
+    128
+   ],
+   "segments": [
+    {
+     "fr": "bon",
+     "en": "good",
+     "zh": "好的"
+    },
+    {
+     "fr": "mauvais",
+     "en": "bad",
+     "zh": "坏的"
+    },
+    {
+     "fr": "bout, vous",
+     "en": "end / you",
+     "zh": "尽头 / 您——不同"
+    },
+    {
+     "fr": "bain, bain",
+     "en": "bath / bath",
+     "zh": "洗澡 / 洗澡——相同"
+    },
+    {
+     "fr": "vient, bien",
+     "en": "(he) comes / well",
+     "zh": "（他）来 / 好——不同"
+    },
+    {
+     "fr": "boire, voir",
+     "en": "to drink / to see",
+     "zh": "喝 / 看见——不同"
+    },
+    {
+     "fr": "vont, vont",
+     "en": "(they) go / (they) go",
+     "zh": "（他们）去 / （他们）去——相同"
+    },
+    {
+     "fr": "Ne pas oublier les beaux bijoux et les belles tablettes dans le hall.",
+     "en": "Do not forget the beautiful jewellery and the beautiful tablets in the hall.",
+     "zh": "别把漂亮的首饰和漂亮的平板忘在大厅里。"
+    },
+    {
+     "fr": "Vous devez pratiquer souvent des activités sportives.",
+     "en": "You must do sports activities often.",
+     "zh": "您应该经常做体育活动。"
+    },
+    {
+     "fr": "Ne buvez pas de boissons avec beaucoup de sucre, c'est mauvais pour vous.",
+     "en": "Don't drink drinks with a lot of sugar, it's bad for you.",
+     "zh": "不要喝含糖多的饮料，这对您不好。"
+    },
+    {
+     "fr": "Écrivez, bien volontiers, votre avis sur des blogs de bien-être.",
+     "en": "Do feel free to write your opinion on well-being blogs.",
+     "zh": "欢迎在健康博客上写下您的看法。"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "word": "la santé",
+   "ipa": "/la sɑ̃.te/",
+   "zh": "健康",
+   "en": "health"
+  },
+  {
+   "word": "être en forme",
+   "ipa": "/ɛtʁ ɑ̃ fɔʁm/",
+   "zh": "状态好，身体好（en pleine forme = 精神十足）",
+   "en": "to be fit, in good shape"
+  },
+  {
+   "word": "se sentir",
+   "ipa": "/sə sɑ̃.tiʁ/",
+   "zh": "感觉（je me sens bien = 我感觉很好）",
+   "en": "to feel"
+  },
+  {
+   "word": "Qu'est-ce qui vous arrive ?",
+   "ipa": "/kɛs ki vu za.ʁiv/",
+   "zh": "您怎么了？（医生问诊用语）",
+   "en": "What's the matter (with you)?"
+  },
+  {
+   "word": "avoir mal à",
+   "ipa": "/a.vwaʁ mal a/",
+   "zh": "……疼（j'ai mal à la tête / au dos / aux dents）",
+   "en": "to have a pain in, to hurt"
+  },
+  {
+   "word": "ça fait du bien",
+   "ipa": "/sa fɛ dy bjɛ̃/",
+   "zh": "这让人舒服，对身体好",
+   "en": "it does you good"
+  },
+  {
+   "word": "la tête",
+   "ipa": "/la tɛt/",
+   "zh": "头",
+   "en": "head",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le dos",
+   "ipa": "/lə do/",
+   "zh": "背",
+   "en": "back",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le ventre",
+   "ipa": "/lə vɑ̃tʁ/",
+   "zh": "肚子，腹部",
+   "en": "stomach, belly",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le bras",
+   "ipa": "/lə bʁa/",
+   "zh": "手臂",
+   "en": "arm",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la main",
+   "ipa": "/la mɛ̃/",
+   "zh": "手",
+   "en": "hand",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la jambe",
+   "ipa": "/la ʒɑ̃b/",
+   "zh": "腿",
+   "en": "leg",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le genou",
+   "ipa": "/lə ʒə.nu/",
+   "zh": "膝盖（复数 les genoux）",
+   "en": "knee",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le pied",
+   "ipa": "/lə pje/",
+   "zh": "脚（à pied = 步行）",
+   "en": "foot",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la gorge",
+   "ipa": "/la ɡɔʁʒ/",
+   "zh": "喉咙",
+   "en": "throat",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la bouche",
+   "ipa": "/la buʃ/",
+   "zh": "嘴",
+   "en": "mouth",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la dent",
+   "ipa": "/la dɑ̃/",
+   "zh": "牙齿",
+   "en": "tooth",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le nez",
+   "ipa": "/lə ne/",
+   "zh": "鼻子",
+   "en": "nose",
+   "vocabTrack": 119
+  },
+  {
+   "word": "l'œil (m.) / les yeux",
+   "ipa": "/lœj, le zjø/",
+   "zh": "眼睛（单数 / 复数）",
+   "en": "eye / eyes",
+   "vocabTrack": 119
+  },
+  {
+   "word": "l'oreille (f.)",
+   "ipa": "/lɔ.ʁɛj/",
+   "zh": "耳朵",
+   "en": "ear",
+   "vocabTrack": 119
+  },
+  {
+   "word": "malade",
+   "ipa": "/ma.lad/",
+   "zh": "生病的；病人",
+   "en": "ill, sick",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le rhume",
+   "ipa": "/lə ʁym/",
+   "zh": "感冒",
+   "en": "cold",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la grippe",
+   "ipa": "/la ɡʁip/",
+   "zh": "流感",
+   "en": "flu",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la fièvre",
+   "ipa": "/la fjɛvʁ/",
+   "zh": "发烧（avoir de la fièvre）",
+   "en": "fever",
+   "vocabTrack": 119
+  },
+  {
+   "word": "tousser",
+   "ipa": "/tu.se/",
+   "zh": "咳嗽（动词）",
+   "en": "to cough",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la toux",
+   "ipa": "/la tu/",
+   "zh": "咳嗽（名词）",
+   "en": "cough",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le médicament",
+   "ipa": "/lə me.di.ka.mɑ̃/",
+   "zh": "药",
+   "en": "medicine, medication"
+  },
+  {
+   "word": "le paracétamol",
+   "ipa": "/lə pa.ʁa.se.ta.mɔl/",
+   "zh": "扑热息痛（退烧止痛药）",
+   "en": "paracetamol",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le sirop",
+   "ipa": "/lə si.ʁo/",
+   "zh": "糖浆（止咳糖浆）",
+   "en": "syrup",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la vitamine C",
+   "ipa": "/la vi.ta.min se/",
+   "zh": "维生素 C",
+   "en": "vitamin C",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la pharmacie",
+   "ipa": "/la faʁ.ma.si/",
+   "zh": "药店",
+   "en": "pharmacy",
+   "vocabTrack": 119
+  },
+  {
+   "word": "l'hôpital (m.)",
+   "ipa": "/lo.pi.tal/",
+   "zh": "医院",
+   "en": "hospital",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la radio",
+   "ipa": "/la ʁa.djo/",
+   "zh": "X 光片（passer une radio = 拍片）",
+   "en": "X-ray",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la visite à domicile",
+   "ipa": "/la vi.zit a dɔ.mi.sil/",
+   "zh": "上门看病，出诊",
+   "en": "home visit",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le rendez-vous",
+   "ipa": "/lə ʁɑ̃.de.vu/",
+   "zh": "预约，约会（prendre rendez-vous = 预约）",
+   "en": "appointment"
+  },
+  {
+   "word": "le médecin",
+   "ipa": "/lə med.sɛ̃/",
+   "zh": "医生",
+   "en": "doctor",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le/la docteur(e)",
+   "ipa": "/lə dɔk.tœʁ, la dɔk.tœʁ/",
+   "zh": "医生，大夫（也用作称呼）",
+   "en": "doctor",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le dentiste",
+   "ipa": "/lə dɑ̃.tist/",
+   "zh": "牙医",
+   "en": "dentist",
+   "vocabTrack": 119
+  },
+  {
+   "word": "l'infirmier (m.), l'infirmière (f.)",
+   "ipa": "/lɛ̃.fiʁ.mje, lɛ̃.fiʁ.mjɛʁ/",
+   "zh": "护士（男 / 女）",
+   "en": "nurse",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le pharmacien, la pharmacienne",
+   "ipa": "/lə faʁ.ma.sjɛ̃, la faʁ.ma.sjɛn/",
+   "zh": "药剂师（男 / 女）",
+   "en": "pharmacist",
+   "vocabTrack": 119
+  },
+  {
+   "word": "la taille",
+   "ipa": "/la taj/",
+   "zh": "身高；尺码",
+   "en": "height; size"
+  },
+  {
+   "word": "le poids",
+   "ipa": "/lə pwa/",
+   "zh": "体重，重量",
+   "en": "weight"
+  },
+  {
+   "word": "mesurer",
+   "ipa": "/mə.zy.ʁe/",
+   "zh": "身高为……；测量（je mesure 1,68 m）",
+   "en": "to measure, to be ... tall",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le mètre (= m)",
+   "ipa": "/lə mɛtʁ/",
+   "zh": "米",
+   "en": "metre",
+   "vocabTrack": 119
+  },
+  {
+   "word": "peser",
+   "ipa": "/pə.ze/",
+   "zh": "体重为……；称重（je pèse 60 kg）",
+   "en": "to weigh",
+   "vocabTrack": 119
+  },
+  {
+   "word": "le kilo (= kg)",
+   "ipa": "/lə ki.lo/",
+   "zh": "公斤",
+   "en": "kilo",
+   "vocabTrack": 119
+  },
+  {
+   "word": "content(e)",
+   "ipa": "/kɔ̃.tɑ̃, kɔ̃.tɑ̃t/",
+   "zh": "高兴的，满意的",
+   "en": "happy, pleased",
+   "vocabTrack": 119
+  },
+  {
+   "word": "heureux, heureuse",
+   "ipa": "/ø.ʁø, ø.ʁøz/",
+   "zh": "幸福的，快乐的",
+   "en": "happy",
+   "vocabTrack": 119
+  },
+  {
+   "word": "malheureux, malheureuse",
+   "ipa": "/ma.lø.ʁø, ma.lø.ʁøz/",
+   "zh": "不幸的，不快乐的",
+   "en": "unhappy",
+   "vocabTrack": 119
+  },
+  {
+   "word": "triste",
+   "ipa": "/tʁist/",
+   "zh": "难过的，悲伤的",
+   "en": "sad",
+   "vocabTrack": 119
+  },
+  {
+   "word": "inquiet, inquiète",
+   "ipa": "/ɛ̃.kjɛ, ɛ̃.kjɛt/",
+   "zh": "担心的",
+   "en": "worried",
+   "vocabTrack": 119
+  },
+  {
+   "word": "fatigué(e)",
+   "ipa": "/fa.ti.ɡe/",
+   "zh": "累的",
+   "en": "tired",
+   "vocabTrack": 119
+  },
+  {
+   "word": "stressé(e)",
+   "ipa": "/stʁɛ.se/",
+   "zh": "紧张的，压力大的",
+   "en": "stressed",
+   "vocabTrack": 119
+  },
+  {
+   "word": "boire",
+   "ipa": "/bwaʁ/",
+   "zh": "喝（je bois, nous buvons, ils boivent）",
+   "en": "to drink"
+  },
+  {
+   "word": "dormir",
+   "ipa": "/dɔʁ.miʁ/",
+   "zh": "睡觉（je dors；过去分词 dormi）",
+   "en": "to sleep"
+  },
+  {
+   "word": "le sommeil",
+   "ipa": "/lə sɔ.mɛj/",
+   "zh": "睡眠",
+   "en": "sleep"
+  },
+  {
+   "word": "marcher",
+   "ipa": "/maʁ.ʃe/",
+   "zh": "走路；（机器、应用）运转",
+   "en": "to walk; to work (function)"
+  },
+  {
+   "word": "y",
+   "ipa": "/i/",
+   "zh": "那里（代词，代替地点，放在动词前：j'y vais）",
+   "en": "there (pronoun replacing a place)"
+  },
+  {
+   "word": "une fois",
+   "ipa": "/yn fwa/",
+   "zh": "一次（une fois par an = 每年一次）",
+   "en": "once, one time"
+  },
+  {
+   "word": "souvent",
+   "ipa": "/su.vɑ̃/",
+   "zh": "经常",
+   "en": "often"
+  },
+  {
+   "word": "ne ... jamais",
+   "ipa": "/nə ʒa.mɛ/",
+   "zh": "从不",
+   "en": "never"
+  },
+  {
+   "word": "hier",
+   "ipa": "/jɛʁ/",
+   "zh": "昨天",
+   "en": "yesterday"
+  },
+  {
+   "word": "le problème",
+   "ipa": "/lə pʁɔ.blɛm/",
+   "zh": "问题",
+   "en": "problem"
+  },
+  {
+   "word": "le conseil",
+   "ipa": "/lə kɔ̃.sɛj/",
+   "zh": "建议",
+   "en": "(piece of) advice"
+  },
+  {
+   "word": "un exercice",
+   "ipa": "/œ̃ nɛɡ.zɛʁ.sis/",
+   "zh": "练习；锻炼",
+   "en": "exercise"
+  },
+  {
+   "word": "la salle de sport",
+   "ipa": "/la sal də spɔʁ/",
+   "zh": "健身房",
+   "en": "gym"
+  },
+  {
+   "word": "le bien-être",
+   "ipa": "/lə bjɛ̃.nɛtʁ/",
+   "zh": "身心健康，舒适",
+   "en": "well-being"
+  },
+  {
+   "word": "l'activité (f.) physique",
+   "ipa": "/lak.ti.vi.te fi.zik/",
+   "zh": "体力活动，体育活动",
+   "en": "physical activity",
+   "vocabTrack": 125
+  },
+  {
+   "word": "l'appareil (m.) de sport",
+   "ipa": "/la.pa.ʁɛj də spɔʁ/",
+   "zh": "健身器械",
+   "en": "exercise machine",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le certificat médical",
+   "ipa": "/lə sɛʁ.ti.fi.ka me.di.kal/",
+   "zh": "健康证明（医生开的）",
+   "en": "medical certificate",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le coach",
+   "ipa": "/lə kotʃ/",
+   "zh": "教练",
+   "en": "coach, trainer",
+   "vocabTrack": 125
+  },
+  {
+   "word": "la douche",
+   "ipa": "/la duʃ/",
+   "zh": "淋浴（prendre une douche）",
+   "en": "shower",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le maillot de bain",
+   "ipa": "/lə ma.jo də bɛ̃/",
+   "zh": "泳衣",
+   "en": "swimsuit",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le sauna",
+   "ipa": "/lə so.na/",
+   "zh": "桑拿",
+   "en": "sauna",
+   "vocabTrack": 125
+  },
+  {
+   "word": "la serviette de bain",
+   "ipa": "/la sɛʁ.vjɛt də bɛ̃/",
+   "zh": "浴巾",
+   "en": "bath towel",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le vestiaire",
+   "ipa": "/lə vɛs.tjɛʁ/",
+   "zh": "更衣室",
+   "en": "changing room",
+   "vocabTrack": 125
+  },
+  {
+   "word": "il faut",
+   "ipa": "/il fo/",
+   "zh": "必须，应该（+ 动词不定式；il ne faut pas = 不可以）",
+   "en": "you must, it is necessary to"
+  },
+  {
+   "word": "devoir",
+   "ipa": "/də.vwaʁ/",
+   "zh": "必须，应该（je dois, nous devons, ils doivent）",
+   "en": "to have to, must"
+  },
+  {
+   "word": "il est interdit de",
+   "ipa": "/i.lɛ tɛ̃.tɛʁ.di də/",
+   "zh": "禁止……（+ 动词不定式）",
+   "en": "it is forbidden to"
+  },
+  {
+   "word": "nettoyer",
+   "ipa": "/nɛ.twa.je/",
+   "zh": "清洁，打扫",
+   "en": "to clean"
+  },
+  {
+   "word": "perdre",
+   "ipa": "/pɛʁdʁ/",
+   "zh": "失去；消耗（perdre des calories）",
+   "en": "to lose"
+  },
+  {
+   "word": "faire le ménage",
+   "ipa": "/fɛʁ lə me.naʒ/",
+   "zh": "做家务，打扫",
+   "en": "to do the housework"
+  },
+  {
+   "word": "la marche (rapide)",
+   "ipa": "/la maʁʃ ʁa.pid/",
+   "zh": "（快）走",
+   "en": "(brisk) walking",
+   "vocabTrack": 125
+  },
+  {
+   "word": "la course à pied",
+   "ipa": "/la kuʁs a pje/",
+   "zh": "跑步",
+   "en": "running",
+   "vocabTrack": 125
+  },
+  {
+   "word": "la natation",
+   "ipa": "/la na.ta.sjɔ̃/",
+   "zh": "游泳",
+   "en": "swimming",
+   "vocabTrack": 125
+  },
+  {
+   "word": "la gymnastique",
+   "ipa": "/la ʒim.nas.tik/",
+   "zh": "体操",
+   "en": "gymnastics",
+   "vocabTrack": 125
+  },
+  {
+   "word": "la musculation",
+   "ipa": "/la mys.ky.la.sjɔ̃/",
+   "zh": "力量训练，健身",
+   "en": "weight training",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le yoga",
+   "ipa": "/lə jo.ɡa/",
+   "zh": "瑜伽",
+   "en": "yoga",
+   "vocabTrack": 125
+  },
+  {
+   "word": "la corde à sauter",
+   "ipa": "/la kɔʁd a so.te/",
+   "zh": "跳绳",
+   "en": "skipping rope",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le judo",
+   "ipa": "/lə ʒy.do/",
+   "zh": "柔道",
+   "en": "judo",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le tennis",
+   "ipa": "/lə te.nis/",
+   "zh": "网球",
+   "en": "tennis",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le rugby",
+   "ipa": "/lə ʁyɡ.bi/",
+   "zh": "橄榄球",
+   "en": "rugby",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le volley (le volley-ball)",
+   "ipa": "/lə vɔ.lɛ, lə vɔ.lɛ.bol/",
+   "zh": "排球",
+   "en": "volleyball",
+   "vocabTrack": 125
+  },
+  {
+   "word": "l'alimentation (f.) saine",
+   "ipa": "/la.li.mɑ̃.ta.sjɔ̃ sɛn/",
+   "zh": "健康饮食",
+   "en": "healthy diet",
+   "vocabTrack": 125
+  },
+  {
+   "word": "sain / saine",
+   "ipa": "/sɛ̃, sɛn/",
+   "zh": "健康的（manger sain = 吃得健康）",
+   "en": "healthy"
+  },
+  {
+   "word": "la calorie",
+   "ipa": "/la ka.lɔ.ʁi/",
+   "zh": "卡路里，热量",
+   "en": "calorie",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le produit",
+   "ipa": "/lə pʁɔ.dɥi/",
+   "zh": "产品，食品",
+   "en": "product",
+   "vocabTrack": 125
+  },
+  {
+   "word": "gras / grasse",
+   "ipa": "/ɡʁa, ɡʁas/",
+   "zh": "油腻的，高脂肪的",
+   "en": "fatty",
+   "vocabTrack": 125
+  },
+  {
+   "word": "salé / salée",
+   "ipa": "/sa.le/",
+   "zh": "咸的",
+   "en": "salty",
+   "vocabTrack": 125
+  },
+  {
+   "word": "sucré / sucrée",
+   "ipa": "/sy.kʁe/",
+   "zh": "甜的，含糖的",
+   "en": "sweet, sugary",
+   "vocabTrack": 125
+  },
+  {
+   "word": "le sel",
+   "ipa": "/lə sɛl/",
+   "zh": "盐",
+   "en": "salt"
+  },
+  {
+   "word": "avoir faim",
+   "ipa": "/a.vwaʁ fɛ̃/",
+   "zh": "饿（j'ai faim = 我饿了）",
+   "en": "to be hungry"
+  },
+  {
+   "word": "faire attention",
+   "ipa": "/fɛʁ a.tɑ̃.sjɔ̃/",
+   "zh": "注意，小心（faire attention à…）",
+   "en": "to be careful, to pay attention"
+  },
+  {
+   "word": "bon / bonne",
+   "ipa": "/bɔ̃, bɔn/",
+   "zh": "好的（bon pour la santé = 对健康好）",
+   "en": "good"
+  },
+  {
+   "word": "mauvais / mauvaise",
+   "ipa": "/mo.vɛ, mo.vɛz/",
+   "zh": "坏的，不好的",
+   "en": "bad"
+  },
+  {
+   "word": "avoir raison",
+   "ipa": "/a.vwaʁ ʁɛ.zɔ̃/",
+   "zh": "说得对，有道理（tu as raison）",
+   "en": "to be right"
+  },
+  {
+   "word": "avoir tort",
+   "ipa": "/a.vwaʁ tɔʁ/",
+   "zh": "错了，没道理（tu as tort）",
+   "en": "to be wrong"
+  },
+  {
+   "word": "être d'accord",
+   "ipa": "/ɛtʁ da.kɔʁ/",
+   "zh": "同意（je suis d'accord avec toi）",
+   "en": "to agree"
+  },
+  {
+   "word": "c'est vrai / c'est faux",
+   "ipa": "/sɛ vʁɛ, sɛ fo/",
+   "zh": "这是真的 / 这是错的",
+   "en": "that's true / that's false"
+  }
+ ]
+}

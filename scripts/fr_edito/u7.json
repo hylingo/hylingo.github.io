@@ -1,0 +1,2058 @@
+{
+ "unit": 7,
+ "sets": [
+  {
+   "title": "7A Un nouveau logement",
+   "titleZh": "7A 新家（Marco 买了房子）",
+   "page": 102,
+   "tracks": [
+    102
+   ],
+   "segments": [
+    {
+     "fr": "Allô, David, c'est Marco !",
+     "en": "Hello, David, it's Marco!",
+     "zh": "喂，David，我是 Marco！",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Ah, salut Marco, ça va ?",
+     "en": "Oh, hi Marco, how are you?",
+     "zh": "啊，嗨 Marco，你好吗？",
+     "speaker": "David"
+    },
+    {
+     "fr": "Je suis fatigué, mais j'ai une grande nouvelle.",
+     "en": "I'm tired, but I have big news.",
+     "zh": "我很累，不过我有个大消息。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Nous avons acheté une maison à 30 kilomètres de Paris.",
+     "en": "We've bought a house 30 kilometres from Paris.",
+     "zh": "我们在离巴黎 30 公里的地方买了一栋房子。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Pour une nouvelle, c'est une nouvelle !",
+     "en": "Now that really is news!",
+     "zh": "这可真是个大消息！",
+     "speaker": "David"
+    },
+    {
+     "fr": "Et vous avez déménagé ?",
+     "en": "And have you moved in?",
+     "zh": "你们已经搬家了吗？",
+     "speaker": "David"
+    },
+    {
+     "fr": "Oui, on a déménagé il y a dix jours.",
+     "en": "Yes, we moved ten days ago.",
+     "zh": "是的，我们十天前搬的家。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Génial ! Vous avez cherché longtemps ?",
+     "en": "Great! Did you look for a long time?",
+     "zh": "太棒了！你们找了很久吗？",
+     "speaker": "David"
+    },
+    {
+     "fr": "Oui, un an. Et on a trouvé la maison de nos rêves.",
+     "en": "Yes, a year. And we found the house of our dreams.",
+     "zh": "是的，找了一年。我们找到了梦想中的房子。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Les enfants sont contents ?",
+     "en": "Are the children happy?",
+     "zh": "孩子们高兴吗？",
+     "speaker": "David"
+    },
+    {
+     "fr": "Elsa et Maxime sont très contents.",
+     "en": "Elsa and Maxime are very happy.",
+     "zh": "Elsa 和 Maxime 非常高兴。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Ils ont décoré leur chambre la semaine dernière.",
+     "en": "They decorated their bedroom last week.",
+     "zh": "他们上周布置了自己的房间。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Et quelle est la surface ?",
+     "en": "And how big is it?",
+     "zh": "面积是多少？",
+     "speaker": "David"
+    },
+    {
+     "fr": "La maison fait 150 mètres carrés.",
+     "en": "The house is 150 square metres.",
+     "zh": "房子有 150 平方米。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Il y a un jardin ?",
+     "en": "Is there a garden?",
+     "zh": "有花园吗？",
+     "speaker": "David"
+    },
+    {
+     "fr": "Oui, il y a un petit jardin et une jolie terrasse.",
+     "en": "Yes, there's a small garden and a pretty terrace.",
+     "zh": "有，有一个小花园和一个漂亮的露台。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Il y a combien de pièces ?",
+     "en": "How many rooms are there?",
+     "zh": "有几个房间？",
+     "speaker": "David"
+    },
+    {
+     "fr": "Au rez-de-chaussée, il y a le salon, la salle à manger et la cuisine.",
+     "en": "On the ground floor, there's the living room, the dining room and the kitchen.",
+     "zh": "一楼有客厅、餐厅和厨房。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Et à l'étage, il y a trois chambres : notre chambre et les chambres des enfants.",
+     "en": "And upstairs, there are three bedrooms: our bedroom and the children's bedrooms.",
+     "zh": "楼上有三间卧室：我们的卧室和孩子们的卧室。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Il y a aussi la salle de bains et les toilettes.",
+     "en": "There's also the bathroom and the toilet.",
+     "zh": "还有浴室和卫生间。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Et pour la cuisine, vous avez acheté beaucoup d'électroménager ?",
+     "en": "And for the kitchen, did you buy a lot of appliances?",
+     "zh": "厨房呢，你们买了很多家电吗？",
+     "speaker": "David"
+    },
+    {
+     "fr": "Non, on a gardé notre frigo et notre lave-linge.",
+     "en": "No, we kept our fridge and our washing machine.",
+     "zh": "没有，我们留着原来的冰箱和洗衣机。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "On va acheter une cuisinière et un four à micro-ondes, c'est tout.",
+     "en": "We're going to buy a cooker and a microwave oven, that's all.",
+     "zh": "我们打算买一个灶台和一台微波炉，就这些。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Et on n'a pas trouvé les meubles pour le salon et les chambres.",
+     "en": "And we haven't found the furniture for the living room and the bedrooms.",
+     "zh": "我们还没找到客厅和卧室的家具。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Il y a des vide-greniers, regarde sur Internet !",
+     "en": "There are car boot sales, look on the Internet!",
+     "zh": "有旧货集市啊，上网看看！",
+     "speaker": "David"
+    },
+    {
+     "fr": "Bonne idée ! Tu veux venir voir la maison ?",
+     "en": "Good idea! Do you want to come and see the house?",
+     "zh": "好主意！你想来看看房子吗？",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Ah oui ! Avec plaisir !",
+     "en": "Oh yes! With pleasure!",
+     "zh": "好啊！非常乐意！",
+     "speaker": "David"
+    },
+    {
+     "fr": "Tu peux venir quand ?",
+     "en": "When can you come?",
+     "zh": "你什么时候能来？",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Samedi ?",
+     "en": "Saturday?",
+     "zh": "星期六？",
+     "speaker": "David"
+    },
+    {
+     "fr": "C'est parfait !",
+     "en": "That's perfect!",
+     "zh": "太好了！",
+     "speaker": "Marco"
+    }
+   ]
+  },
+  {
+   "title": "7B Au vide-grenier",
+   "titleZh": "7B 在旧货集市（Marco 和 David 的聊天）",
+   "page": 103,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Salut David ! On est au vide-grenier avec Ophélie.",
+     "en": "Hi David! We're at the car boot sale with Ophélie.",
+     "zh": "嗨 David！我和 Ophélie 在旧货集市。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "On a acheté une cuisinière et un four à micro-ondes !",
+     "en": "We bought a cooker and a microwave oven!",
+     "zh": "我们买了一个灶台和一台微波炉！",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Vous avez trouvé des meubles ?",
+     "en": "Did you find any furniture?",
+     "zh": "你们找到家具了吗？",
+     "speaker": "David"
+    },
+    {
+     "fr": "Oui, un bureau et deux fauteuils. Et pas cher.",
+     "en": "Yes, a desk and two armchairs. And not expensive.",
+     "zh": "找到了，一张书桌和两把扶手椅。而且不贵。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Mais on n'a pas trouvé de lit.",
+     "en": "But we didn't find a bed.",
+     "zh": "但是我们没找到床。",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "Vous cherchez un lit ? Il y a peut-être un autre vide-grenier ?",
+     "en": "You're looking for a bed? Maybe there's another car boot sale?",
+     "zh": "你们在找床？也许还有别的旧货集市？",
+     "speaker": "David"
+    },
+    {
+     "fr": "Oui ! Dimanche, près de chez nous !",
+     "en": "Yes! On Sunday, near our place!",
+     "zh": "有！星期天，就在我们家附近！",
+     "speaker": "Marco"
+    },
+    {
+     "fr": "On cherche aussi une armoire et des objets de décoration !",
+     "en": "We're also looking for a wardrobe and some decorative objects!",
+     "zh": "我们还在找一个衣柜和一些装饰品！",
+     "speaker": "Marco"
+    }
+   ]
+  },
+  {
+   "title": "7C On bouge les meubles !",
+   "titleZh": "7C 挪家具！（用网站布置客厅）",
+   "page": 104,
+   "tracks": [
+    103
+   ],
+   "segments": [
+    {
+     "fr": "Qu'est-ce que tu regardes ?",
+     "en": "What are you looking at?",
+     "zh": "你在看什么？",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "J'ai trouvé un site internet génial !",
+     "en": "I've found a great website!",
+     "zh": "我找到了一个很棒的网站！",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Ça alors ! C'est notre salon ?",
+     "en": "Well I never! Is that our living room?",
+     "zh": "天哪！这是我们的客厅？",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Et on peut mettre les meubles ?",
+     "en": "And can we put the furniture in?",
+     "zh": "还可以把家具放进去？",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Oui, regarde. Je clique sur « Meubles ».",
+     "en": "Yes, look. I click on \"Furniture\".",
+     "zh": "对，你看。我点击“家具”。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Je mets le canapé là.",
+     "en": "I put the sofa there.",
+     "zh": "我把沙发放在那儿。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Je place la télé en face du canapé.",
+     "en": "I place the TV opposite the sofa.",
+     "zh": "我把电视放在沙发对面。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Je place la table basse devant le canapé, la table derrière le canapé avec les chaises et le tapis sous la table.",
+     "en": "I place the coffee table in front of the sofa, the table behind the sofa with the chairs, and the rug under the table.",
+     "zh": "我把茶几放在沙发前面，桌子和椅子放在沙发后面，地毯放在桌子下面。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "On peut mettre une lampe à droite du canapé et une plante à gauche du canapé.",
+     "en": "We can put a lamp to the right of the sofa and a plant to the left of the sofa.",
+     "zh": "我们可以在沙发右边放一盏灯，在沙发左边放一盆植物。",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Pourquoi pas. Et le tableau ?",
+     "en": "Why not. And the painting?",
+     "zh": "可以啊。那幅画呢？",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Il est bien là, entre les deux fenêtres, non ?",
+     "en": "It looks good there, between the two windows, doesn't it?",
+     "zh": "放在那儿挺好，两扇窗户之间，不是吗？",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Et pour l'aquarium ?",
+     "en": "And what about the aquarium?",
+     "zh": "那鱼缸呢？",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "On va acheter un petit meuble et mettre l'aquarium sur ce meuble, à côté de la fenêtre de gauche.",
+     "en": "We'll buy a small cabinet and put the aquarium on it, next to the left-hand window.",
+     "zh": "我们去买一个小柜子，把鱼缸放在柜子上，在左边那扇窗户旁边。",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Bonne idée !",
+     "en": "Good idea!",
+     "zh": "好主意！",
+     "speaker": "L'homme"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les voyelles [e] et [ɛ]",
+   "titleZh": "7 发音：元音 [e] 和 [ɛ]",
+   "page": 106,
+   "tracks": [
+    105,
+    106,
+    107
+   ],
+   "segments": [
+    {
+     "fr": "télé",
+     "en": "TV",
+     "zh": "电视（[e]）"
+    },
+    {
+     "fr": "pièce",
+     "en": "room",
+     "zh": "房间（[ɛ]）"
+    },
+    {
+     "fr": "chez, cher",
+     "en": "at the home of, expensive",
+     "zh": "在…家，贵的（[e] ≠ [ɛ]）"
+    },
+    {
+     "fr": "belle, belle",
+     "en": "beautiful, beautiful",
+     "zh": "美丽的，美丽的（相同）"
+    },
+    {
+     "fr": "mes, mai",
+     "en": "my (plural), May",
+     "zh": "我的（复数），五月（[e] ≠ [ɛ]）"
+    },
+    {
+     "fr": "ces, c'est",
+     "en": "these, it is",
+     "zh": "这些，这是（[e] ≠ [ɛ]）"
+    },
+    {
+     "fr": "près, près",
+     "en": "near, near",
+     "zh": "近，近（相同）"
+    },
+    {
+     "fr": "Nous avons trouvé et acheté un canapé bon marché !",
+     "en": "We found and bought a cheap sofa!",
+     "zh": "我们找到并买了一张便宜的沙发！"
+    },
+    {
+     "fr": "La semaine dernière, j'ai fait treize kilomètres à bicyclette.",
+     "en": "Last week, I cycled thirteen kilometres.",
+     "zh": "上周我骑自行车骑了十三公里。"
+    },
+    {
+     "fr": "Mes amis ont déménagé près de chez moi, c'est génial !",
+     "en": "My friends have moved near my place, it's great!",
+     "zh": "我的朋友们搬到了我家附近，太棒了！"
+    },
+    {
+     "fr": "Vous avez décoré votre belle maison, c'est parfait !",
+     "en": "You've decorated your beautiful house, it's perfect!",
+     "zh": "你们把漂亮的房子布置好了，太完美了！"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Camille et Charlotte",
+   "titleZh": "7 单元小结：Camille 和 Charlotte（视频看新家）",
+   "page": 106,
+   "tracks": [
+    108
+   ],
+   "segments": [
+    {
+     "fr": "Salut Charlotte !",
+     "en": "Hi Charlotte!",
+     "zh": "嗨，Charlotte！",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "Salut Camille ! Mais tu téléphones en visio maintenant ?",
+     "en": "Hi Camille! So you make video calls now?",
+     "zh": "嗨 Camille！你现在打视频电话了？",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Ben oui, c'est sympa de se parler mais c'est bien de se voir aussi !",
+     "en": "Well yes, it's nice to talk but it's good to see each other too!",
+     "zh": "是啊，聊天很好，但能见到面也不错！",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "C'est vrai.",
+     "en": "That's true.",
+     "zh": "确实。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Mais… Tu as déménagé ?",
+     "en": "But… have you moved?",
+     "zh": "咦……你搬家了？",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "Oui, la semaine dernière.",
+     "en": "Yes, last week.",
+     "zh": "是的，上周搬的。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Super ! Comment il est cet appartement ?",
+     "en": "Great! What's this flat like?",
+     "zh": "太好了！这套公寓怎么样？",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "Il y a combien de pièces ?",
+     "en": "How many rooms are there?",
+     "zh": "有几个房间？",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "Il y a un salon, une chambre, une cuisine, une salle de bains et des toilettes.",
+     "en": "There's a living room, a bedroom, a kitchen, a bathroom and a toilet.",
+     "zh": "有一个客厅、一间卧室、一个厨房、一间浴室和卫生间。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Et il est grand ? Quelle est la surface ?",
+     "en": "And is it big? What's the floor area?",
+     "zh": "大吗？面积是多少？",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "60 m².",
+     "en": "60 square metres.",
+     "zh": "60 平方米。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "C'est bien ! Je peux visiter ?",
+     "en": "That's good! Can I have a tour?",
+     "zh": "不错！我能参观一下吗？",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "Oui bien sûr ! Et avec les nouvelles technologies, c'est pratique !",
+     "en": "Yes, of course! And with new technology, it's handy!",
+     "zh": "当然可以！有了新技术，很方便！",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Alors… Ici, c'est l'entrée, à gauche, il y a ma chambre et à droite, il y a la cuisine et le salon.",
+     "en": "So… Here's the entrance, on the left there's my bedroom and on the right there's the kitchen and the living room.",
+     "zh": "那么……这里是门厅，左边是我的卧室，右边是厨房和客厅。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "C'est sympa !",
+     "en": "It's nice!",
+     "zh": "真不错！",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "Oui, j'adore cet appartement.",
+     "en": "Yes, I love this flat.",
+     "zh": "是啊，我特别喜欢这套公寓。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Alors, là, je vais sur le balcon !",
+     "en": "So, now I'm going onto the balcony!",
+     "zh": "现在我到阳台上去！",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Tu vois, devant l'immeuble, il y a un petit parc et derrière, un petit supermarché.",
+     "en": "You see, in front of the building there's a small park and behind it, a small supermarket.",
+     "zh": "你看，楼前面有一个小公园，后面有一家小超市。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Le métro est juste à côté.",
+     "en": "The metro is right next door.",
+     "zh": "地铁就在旁边。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Pas mal ! Et il n'y a pas d'immeuble en face.",
+     "en": "Not bad! And there's no building opposite.",
+     "zh": "不错！而且对面没有楼。",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "C'est vrai, ça aussi c'est super…",
+     "en": "That's true, that's great too…",
+     "zh": "对，这一点也很棒……",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Et pour finir la visite, le salon !",
+     "en": "And to finish the tour, the living room!",
+     "zh": "最后参观客厅！",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Regarde, j'ai acheté ces meubles au vide-grenier du quartier.",
+     "en": "Look, I bought this furniture at the neighbourhood car boot sale.",
+     "zh": "你看，这些家具是我在街区的旧货集市上买的。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "J'ai changé aussi la couleur des murs et j'ai décoré le salon avec ce tableau.",
+     "en": "I also changed the colour of the walls and decorated the living room with this painting.",
+     "zh": "我还换了墙的颜色，用这幅画装饰了客厅。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "C'est ton chat sous la table basse ?",
+     "en": "Is that your cat under the coffee table?",
+     "zh": "茶几下面是你的猫吗？",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "Oui, il adore cet endroit.",
+     "en": "Yes, he loves that spot.",
+     "zh": "是的，它特别喜欢那个地方。",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Et tu viens quand à Nantes ?",
+     "en": "And when are you coming to Nantes?",
+     "zh": "你什么时候来南特？",
+     "speaker": "Charlotte"
+    },
+    {
+     "fr": "Le mois prochain, pour mon travail.",
+     "en": "Next month, for work.",
+     "zh": "下个月，因为工作。",
+     "speaker": "Camille"
+    },
+    {
+     "fr": "Parfait ! On se voit le mois prochain alors !",
+     "en": "Perfect! See you next month then!",
+     "zh": "太好了！那我们下个月见！",
+     "speaker": "Charlotte"
+    }
+   ]
+  },
+  {
+   "title": "7E Vivre ensemble !",
+   "titleZh": "7E 共同生活！（公寓楼内部规定）",
+   "page": 108,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Merci de fermer la porte d'entrée.",
+     "en": "Please close the front door.",
+     "zh": "请关好大门。"
+    },
+    {
+     "fr": "Il est interdit de faire des barbecues (dans les jardins et sur les balcons).",
+     "en": "Barbecues are forbidden (in the gardens and on the balconies).",
+     "zh": "禁止烧烤（花园和阳台上）。"
+    },
+    {
+     "fr": "Attention au bruit (chez vous, mais aussi dans le hall ou les escaliers) !",
+     "en": "Mind the noise (at home, but also in the hall or on the stairs)!",
+     "zh": "注意噪音（在自己家里，在大厅或楼梯间也一样）！"
+    },
+    {
+     "fr": "Respectez vos voisins !",
+     "en": "Respect your neighbours!",
+     "zh": "请尊重您的邻居！"
+    },
+    {
+     "fr": "Interdiction de fumer ou de vapoter dans l'ascenseur et dans les parties communes de l'immeuble.",
+     "en": "No smoking or vaping in the lift and in the common areas of the building.",
+     "zh": "电梯内和楼内公共区域禁止吸烟或吸电子烟。"
+    },
+    {
+     "fr": "Tenir les chiens en laisse.",
+     "en": "Keep dogs on a lead.",
+     "zh": "狗必须牵绳。"
+    },
+    {
+     "fr": "Défense de marcher sur la pelouse de la résidence.",
+     "en": "Do not walk on the lawn of the residence.",
+     "zh": "禁止踩踏小区草坪。"
+    },
+    {
+     "fr": "Ne pas laisser votre vélo dans les couloirs.",
+     "en": "Do not leave your bike in the corridors.",
+     "zh": "请勿把自行车停放在走廊里。"
+    },
+    {
+     "fr": "Prière de trier vos déchets.",
+     "en": "Please sort your waste.",
+     "zh": "请将垃圾分类。"
+    }
+   ]
+  },
+  {
+   "title": "7F Chers voisins : le mot d'Antoine",
+   "titleZh": "7F 亲爱的邻居们（Antoine 贴的通知）",
+   "page": 109,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Escape game dans l'immeuble !",
+     "en": "Escape game in the building!",
+     "zh": "楼里办密室逃脱游戏！"
+    },
+    {
+     "fr": "Chers voisins,",
+     "en": "Dear neighbours,",
+     "zh": "亲爱的邻居们："
+    },
+    {
+     "fr": "Nous organisons un premier escape game !",
+     "en": "We are organising a first escape game!",
+     "zh": "我们要办第一场密室逃脱游戏！"
+    },
+    {
+     "fr": "Votre mission ?",
+     "en": "Your mission?",
+     "zh": "你们的任务是？"
+    },
+    {
+     "fr": "Vous avez 1 heure pour trouver la réponse à une énigme et sortir de l'immeuble !",
+     "en": "You have 1 hour to find the answer to a riddle and get out of the building!",
+     "zh": "你们有 1 小时找出谜题的答案并走出大楼！"
+    },
+    {
+     "fr": "Qui veut participer ?",
+     "en": "Who wants to take part?",
+     "zh": "谁想参加？"
+    },
+    {
+     "fr": "Désolé, c'est 7 personnes maximum.",
+     "en": "Sorry, it's 7 people maximum.",
+     "zh": "抱歉，最多 7 人。"
+    },
+    {
+     "fr": "Pardon d'avance pour le bruit !",
+     "en": "Apologies in advance for the noise!",
+     "zh": "噪音之处，先说声抱歉！"
+    },
+    {
+     "fr": "Antoine, votre voisin du 2e étage",
+     "en": "Antoine, your neighbour from the 2nd floor",
+     "zh": "Antoine，你们住在 2 楼（2e étage）的邻居"
+    }
+   ]
+  },
+  {
+   "title": "7F Chers voisins",
+   "titleZh": "7F 亲爱的邻居们（在楼里办密室逃脱）",
+   "page": 109,
+   "tracks": [
+    109
+   ],
+   "segments": [
+    {
+     "fr": "Ah ! Bonjour Nelly, ça va ?",
+     "en": "Ah! Hello Nelly, how are you?",
+     "zh": "啊！你好 Nelly，你好吗？",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Bonjour Antoine ! Oui ça va et toi ?",
+     "en": "Hello Antoine! Yes, fine, and you?",
+     "zh": "你好 Antoine！挺好的，你呢？",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "Très bien !",
+     "en": "Very well!",
+     "zh": "很好！",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Tu sais, avec Mathieu du 4e étage et Sébastien de l'appartement du rez-de-chaussée, on veut organiser un escape game !",
+     "en": "You know, with Mathieu from the 4th floor and Sébastien from the ground-floor flat, we want to organise an escape game!",
+     "zh": "你知道吗，我和 4 楼（4e étage）的 Mathieu、一楼公寓的 Sébastien 想办一场密室逃脱游戏！",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Super ! Mais où ?",
+     "en": "Great! But where?",
+     "zh": "太好了！可是在哪儿？",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "Dans l'immeuble ! Tu veux participer ?",
+     "en": "In the building! Do you want to take part?",
+     "zh": "就在楼里！你想参加吗？",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Je préfère organiser le jeu avec vous.",
+     "en": "I'd rather organise the game with you.",
+     "zh": "我更想和你们一起组织游戏。",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "Parfait !",
+     "en": "Perfect!",
+     "zh": "太好了！",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Mais comment vous allez organiser un escape game dans notre immeuble ?",
+     "en": "But how are you going to organise an escape game in our building?",
+     "zh": "可是你们要怎么在我们楼里办密室逃脱呢？",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "Eh bien, on va mettre les objets et les questions dans les parties communes : le couloir, les escaliers.",
+     "en": "Well, we're going to put the objects and the questions in the common areas: the corridor, the stairs.",
+     "zh": "嗯，我们会把道具和问题放在公共区域：走廊、楼梯。",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Ou dans le local à vélos !",
+     "en": "Or in the bike room!",
+     "zh": "或者放在自行车房里！",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "Non, dans le local à vélos, ce n'est pas possible, c'est interdit.",
+     "en": "No, in the bike room it's not possible, it's forbidden.",
+     "zh": "不行，自行车房不可以，那是禁止的。",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Et dans le local à poubelles, c'est possible ?",
+     "en": "And in the bin room, is that possible?",
+     "zh": "那垃圾房可以吗？",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "Oh non ! Ce n'est pas agréable…",
+     "en": "Oh no! That's not pleasant…",
+     "zh": "哦不！那儿不舒服……",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Sous les escaliers ?",
+     "en": "Under the stairs?",
+     "zh": "楼梯下面呢？",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Oui, bonne idée !",
+     "en": "Yes, good idea!",
+     "zh": "好，好主意！",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "Et on peut dire à notre nouveau voisin de participer au jeu.",
+     "en": "And we can tell our new neighbour to join the game.",
+     "zh": "我们还可以叫新邻居来参加游戏。",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "C'est quand ?",
+     "en": "When is it?",
+     "zh": "什么时候？",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "Le 25 septembre.",
+     "en": "On 25 September.",
+     "zh": "9 月 25 日。",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "Je vais mettre un mot dans l'ascenseur.",
+     "en": "I'm going to put a note in the lift.",
+     "zh": "我会在电梯里贴一张通知。",
+     "speaker": "Antoine"
+    },
+    {
+     "fr": "C'est une très bonne idée. On va s'amuser !",
+     "en": "That's a very good idea. We're going to have fun!",
+     "zh": "这主意非常好。我们会玩得很开心！",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "J'adore ce jeu !",
+     "en": "I love this game!",
+     "zh": "我特别喜欢这个游戏！",
+     "speaker": "Nelly"
+    },
+    {
+     "fr": "Moi aussi.",
+     "en": "Me too.",
+     "zh": "我也是。",
+     "speaker": "Antoine"
+    }
+   ]
+  },
+  {
+   "title": "7G Problèmes à la maison ! : le site Pwiic",
+   "titleZh": "7G 家里出问题了！（Pwiic 网站上的留言）",
+   "page": 110,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Il y a une fuite d'eau dans ma cuisine.",
+     "en": "There's a water leak in my kitchen.",
+     "zh": "我的厨房漏水了。"
+    },
+    {
+     "fr": "Je recherche un plombier pour la réparer.",
+     "en": "I'm looking for a plumber to repair it.",
+     "zh": "我在找一位水管工来修理。"
+    },
+    {
+     "fr": "Je propose mes services de plomberie.",
+     "en": "I offer my plumbing services.",
+     "zh": "我提供水管维修服务。"
+    },
+    {
+     "fr": "Je ne suis pas professionnel mais j'ai de l'expérience !",
+     "en": "I'm not a professional but I have experience!",
+     "zh": "我不是专业人士，但我有经验！"
+    }
+   ]
+  },
+  {
+   "title": "7G Problèmes à la maison !",
+   "titleZh": "7G 家里出问题了！（Émilie 忘带钥匙）",
+   "page": 110,
+   "tracks": [
+    110
+   ],
+   "segments": [
+    {
+     "fr": "Allô, maman ? J'ai oublié mes clés !",
+     "en": "Hello, Mum? I've forgotten my keys!",
+     "zh": "喂，妈妈？我忘带钥匙了！",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Je ne peux pas rentrer chez moi !",
+     "en": "I can't get into my home!",
+     "zh": "我进不了家门了！",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Tu les oublies souvent tes clés !",
+     "en": "You often forget them, your keys!",
+     "zh": "你老是忘带钥匙！",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Ce n'est pas possible, Émilie !",
+     "en": "This can't go on, Émilie!",
+     "zh": "真不像话，Émilie！",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Tu connais un serrurier pas cher ?",
+     "en": "Do you know a cheap locksmith?",
+     "zh": "你认识便宜的锁匠吗？",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Attends, je peux essayer de trouver quelqu'un sur le site Pwiic.",
+     "en": "Wait, I can try to find someone on the Pwiic site.",
+     "zh": "等等，我可以试着在 Pwiic 网站上找个人。",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Tu connais ?",
+     "en": "Do you know it?",
+     "zh": "你知道这个网站吗？",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Non, je ne connais pas…",
+     "en": "No, I don't know it…",
+     "zh": "不，我不知道……",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "C'est un site pour trouver un professionnel près de chez toi ou une personne de ton quartier.",
+     "en": "It's a site for finding a professional near you or a person from your neighbourhood.",
+     "zh": "这是一个网站，可以找你家附近的专业人士或者你街区里的人。",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Il y a des plombiers, des peintres, des électriciens…",
+     "en": "There are plumbers, painters, electricians…",
+     "zh": "有水管工、油漆工、电工……",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Ah ! Voilà, Paul Bertrand, serrurier.",
+     "en": "Ah! Here we are, Paul Bertrand, locksmith.",
+     "zh": "啊！找到了，Paul Bertrand，锁匠。",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Je le contacte ?",
+     "en": "Shall I contact him?",
+     "zh": "我联系他吗？",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Non, merci. Je suis grande.",
+     "en": "No, thanks. I'm a big girl.",
+     "zh": "不用了，谢谢。我是大人了。",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Je vais écrire le message moi-même.",
+     "en": "I'll write the message myself.",
+     "zh": "我自己来写留言。",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Mais tu vas attendre devant la porte ?",
+     "en": "But are you going to wait outside the door?",
+     "zh": "可是你要在门口等吗？",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Non, je vais aller chez ma voisine.",
+     "en": "No, I'll go to my neighbour's.",
+     "zh": "不，我去邻居家。",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Je la connais bien.",
+     "en": "I know her well.",
+     "zh": "我和她很熟。",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Je l'aide souvent avec ses enfants.",
+     "en": "I often help her with her children.",
+     "zh": "我经常帮她照看孩子。",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Et… il y a aussi des informaticiens sur le site Pwiic ?",
+     "en": "And… are there also IT technicians on the Pwiic site?",
+     "zh": "还有……Pwiic 网站上也有电脑维修员吗？",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Oui, pourquoi ?",
+     "en": "Yes, why?",
+     "zh": "有啊，怎么了？",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Tu as un problème avec ton ordinateur ?",
+     "en": "Do you have a problem with your computer?",
+     "zh": "你的电脑有问题吗？",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Oui, il ne fonctionne pas très bien.",
+     "en": "Yes, it's not working very well.",
+     "zh": "是的，它运行得不太好。",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Il est lent et le son ne marche pas.",
+     "en": "It's slow and the sound doesn't work.",
+     "zh": "它很慢，而且没有声音。",
+     "speaker": "Émilie"
+    },
+    {
+     "fr": "Alors, cherche un informaticien.",
+     "en": "Then look for an IT technician.",
+     "zh": "那就找个电脑维修员吧。",
+     "speaker": "Sa mère"
+    },
+    {
+     "fr": "Ton ordinateur pour tes études, c'est très important.",
+     "en": "Your computer is very important for your studies.",
+     "zh": "电脑对你的学业很重要。",
+     "speaker": "Sa mère"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : le « e » final non prononcé et l'enchaînement consonantique",
+   "titleZh": "7 发音：词尾不发音的 e 和辅音连读",
+   "page": 112,
+   "tracks": [
+    112,
+    113,
+    114
+   ],
+   "segments": [
+    {
+     "fr": "vivre ensemble",
+     "en": "living together",
+     "zh": "共同生活"
+    },
+    {
+     "fr": "une pièce immense",
+     "en": "a huge room",
+     "zh": "一个巨大的房间"
+    },
+    {
+     "fr": "un immeuble agréable",
+     "en": "a pleasant building",
+     "zh": "一栋舒适的楼"
+    },
+    {
+     "fr": "une voisine accueillante",
+     "en": "a welcoming neighbour (f.)",
+     "zh": "一位热情的女邻居"
+    },
+    {
+     "fr": "la pelouse interdite",
+     "en": "the forbidden lawn",
+     "zh": "禁止进入的草坪"
+    },
+    {
+     "fr": "la porte à droite",
+     "en": "the door on the right",
+     "zh": "右边的门"
+    },
+    {
+     "fr": "un immeuble traditionnel",
+     "en": "a traditional building",
+     "zh": "一栋传统的楼"
+    },
+    {
+     "fr": "un immeuble ancien",
+     "en": "an old building",
+     "zh": "一栋老楼"
+    },
+    {
+     "fr": "votre nom",
+     "en": "your name",
+     "zh": "您的姓名"
+    },
+    {
+     "fr": "votre ami",
+     "en": "your friend",
+     "zh": "您的朋友"
+    },
+    {
+     "fr": "un exemple compliqué",
+     "en": "a complicated example",
+     "zh": "一个复杂的例子"
+    },
+    {
+     "fr": "un exemple intéressant",
+     "en": "an interesting example",
+     "zh": "一个有趣的例子"
+    },
+    {
+     "fr": "Il habite à Lyon dans l'immeuble ancien à côté de la nouvelle école.",
+     "en": "He lives in Lyon in the old building next to the new school.",
+     "zh": "他住在里昂，在新学校旁边的那栋老楼里。"
+    },
+    {
+     "fr": "Je cherche une chambre à louer, dans une auberge agréable.",
+     "en": "I'm looking for a room to rent, in a pleasant hostel.",
+     "zh": "我想在一家舒适的旅舍租一个房间。"
+    },
+    {
+     "fr": "Bien vivre ensemble, c'est notre objectif, dans notre immeuble !",
+     "en": "Living well together is our goal in our building!",
+     "zh": "在我们楼里，好好相处是我们的目标！"
+    },
+    {
+     "fr": "Il va mettre un mot, pour informer les voisins, du premier escape game.",
+     "en": "He's going to put up a note to inform the neighbours about the first escape game.",
+     "zh": "他要贴一张通知，告诉邻居们第一场密室逃脱游戏的事。"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Clément Dupré et Michel Barbier",
+   "titleZh": "7 单元小结：Clément Dupré 和新邻居 Michel Barbier",
+   "page": 112,
+   "tracks": [
+    115
+   ],
+   "segments": [
+    {
+     "fr": "Excusez-moi, monsieur, c'est interdit de fumer dans les parties communes de l'immeuble.",
+     "en": "Excuse me, sir, smoking is forbidden in the common areas of the building.",
+     "zh": "对不起，先生，楼内公共区域禁止吸烟。",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "Je ne fume pas, je vapote.",
+     "en": "I'm not smoking, I'm vaping.",
+     "zh": "我没抽烟，我在吸电子烟。",
+     "speaker": "Michel Barbier"
+    },
+    {
+     "fr": "Fumer ou vapoter, c'est la même chose.",
+     "en": "Smoking or vaping, it's the same thing.",
+     "zh": "抽烟和吸电子烟是一回事。",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "Respectez le règlement, s'il vous plaît.",
+     "en": "Respect the rules, please.",
+     "zh": "请遵守规定。",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "D'accord. Désolé.",
+     "en": "All right. Sorry.",
+     "zh": "好的。抱歉。",
+     "speaker": "Michel Barbier"
+    },
+    {
+     "fr": "Merci pour votre compréhension.",
+     "en": "Thank you for your understanding.",
+     "zh": "谢谢您的理解。",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "Vous êtes notre nouveau voisin ?",
+     "en": "Are you our new neighbour?",
+     "zh": "您是我们的新邻居吗？",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "Oui. Michel Barbier.",
+     "en": "Yes. Michel Barbier.",
+     "zh": "是的。我叫 Michel Barbier。",
+     "speaker": "Michel Barbier"
+    },
+    {
+     "fr": "Enchanté. Moi, c'est Clément Dupré.",
+     "en": "Pleased to meet you. I'm Clément Dupré.",
+     "zh": "幸会。我是 Clément Dupré。",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "Au fait, je voudrais vous demander quelque chose.",
+     "en": "By the way, I'd like to ask you something.",
+     "zh": "对了，我想问您一件事。",
+     "speaker": "Michel Barbier"
+    },
+    {
+     "fr": "Oui, quoi ?",
+     "en": "Yes, what?",
+     "zh": "好，什么事？",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "J'ai une fuite d'eau.",
+     "en": "I have a water leak.",
+     "zh": "我家漏水了。",
+     "speaker": "Michel Barbier"
+    },
+    {
+     "fr": "Vous avez le numéro de téléphone d'un bon plombier dans le quartier ?",
+     "en": "Do you have the phone number of a good plumber in the neighbourhood?",
+     "zh": "您有街区里靠谱水管工的电话吗？",
+     "speaker": "Michel Barbier"
+    },
+    {
+     "fr": "Oui, pour les réparations, vous pouvez appeler monsieur Bernard !",
+     "en": "Yes, for repairs, you can call Mr Bernard!",
+     "zh": "有，修理的事您可以打电话给 Bernard 先生！",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "Il les fait très bien.",
+     "en": "He does them very well.",
+     "zh": "他修得很好。",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "Merci.",
+     "en": "Thank you.",
+     "zh": "谢谢。",
+     "speaker": "Michel Barbier"
+    },
+    {
+     "fr": "Et j'ai aussi un problème avec une porte, elle ne ferme pas bien, vous connaissez un serrurier pour la réparer ?",
+     "en": "And I also have a problem with a door, it doesn't close properly; do you know a locksmith to repair it?",
+     "zh": "我还有一扇门有问题，关不严，您认识能修的锁匠吗？",
+     "speaker": "Michel Barbier"
+    },
+    {
+     "fr": "Bien sûr ! Monsieur Leroy.",
+     "en": "Of course! Mr Leroy.",
+     "zh": "当然！Leroy 先生。",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "Une minute…",
+     "en": "One minute…",
+     "zh": "等一下……",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "J'ai leur numéro de téléphone dans mon portable…",
+     "en": "I have their phone numbers in my mobile…",
+     "zh": "我手机里有他们的电话号码……",
+     "speaker": "Clément Dupré"
+    },
+    {
+     "fr": "Merci, c'est gentil.",
+     "en": "Thank you, that's kind.",
+     "zh": "谢谢，您真好。",
+     "speaker": "Michel Barbier"
+    }
+   ]
+  },
+  {
+   "title": "Vie pratique : trouver un logement",
+   "titleZh": "7 生活实用：找住房（在银行开户要什么材料）",
+   "page": 114,
+   "tracks": [
+    116
+   ],
+   "segments": [
+    {
+     "fr": "Banque du Nord, bonjour !",
+     "en": "Banque du Nord, hello!",
+     "zh": "Banque du Nord 银行，您好！",
+     "speaker": "L'employée"
+    },
+    {
+     "fr": "Bonjour, madame.",
+     "en": "Hello, madam.",
+     "zh": "您好，女士。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Je voudrais avoir des informations pour un ami japonais.",
+     "en": "I'd like some information for a Japanese friend.",
+     "zh": "我想替一位日本朋友咨询一些信息。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Il veut ouvrir un compte dans votre banque.",
+     "en": "He wants to open an account at your bank.",
+     "zh": "他想在你们银行开一个账户。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Il habite en France ?",
+     "en": "Does he live in France?",
+     "zh": "他住在法国吗？",
+     "speaker": "L'employée"
+    },
+    {
+     "fr": "Oui.",
+     "en": "Yes.",
+     "zh": "是的。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Il doit avoir un justificatif de domicile.",
+     "en": "He must have proof of address.",
+     "zh": "他必须有住址证明。",
+     "speaker": "L'employée"
+    },
+    {
+     "fr": "Une facture d'électricité ou de téléphone, par exemple.",
+     "en": "An electricity or phone bill, for example.",
+     "zh": "比如电费单或电话费单。",
+     "speaker": "L'employée"
+    },
+    {
+     "fr": "C'est tout ?",
+     "en": "Is that all?",
+     "zh": "就这些吗？",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Et une pièce d'identité.",
+     "en": "And an identity document.",
+     "zh": "还要一份身份证件。",
+     "speaker": "L'employée"
+    },
+    {
+     "fr": "Merci beaucoup !",
+     "en": "Thank you very much!",
+     "zh": "非常感谢！",
+     "speaker": "L'homme"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "word": "le logement",
+   "ipa": "/lə lɔʒ.mɑ̃/",
+   "zh": "住房；住处",
+   "en": "housing; accommodation"
+  },
+  {
+   "word": "la maison",
+   "ipa": "/la mɛ.zɔ̃/",
+   "zh": "房子；家",
+   "en": "house; home",
+   "vocabTrack": 104
+  },
+  {
+   "word": "déménager",
+   "ipa": "/de.me.na.ʒe/",
+   "zh": "搬家",
+   "en": "to move house",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la pièce",
+   "ipa": "/la pjɛs/",
+   "zh": "房间（Il y a combien de pièces ?）",
+   "en": "room",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la surface",
+   "ipa": "/la syʁ.fas/",
+   "zh": "面积（Quelle est la surface ?）",
+   "en": "floor area",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le mètre carré",
+   "ipa": "/lə mɛtʁ ka.ʁe/",
+   "zh": "平方米（m²）",
+   "en": "square metre"
+  },
+  {
+   "word": "le rez-de-chaussée",
+   "ipa": "/lə ʁe.də.ʃo.se/",
+   "zh": "底层（中国的一楼）",
+   "en": "ground floor",
+   "vocabTrack": 104
+  },
+  {
+   "word": "l'étage (m.)",
+   "ipa": "/le.taʒ/",
+   "zh": "楼层；楼上（à l'étage）",
+   "en": "floor, storey; upstairs",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la fenêtre",
+   "ipa": "/la fə.nɛtʁ/",
+   "zh": "窗户",
+   "en": "window",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le jardin",
+   "ipa": "/lə ʒaʁ.dɛ̃/",
+   "zh": "花园",
+   "en": "garden",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la terrasse",
+   "ipa": "/la tɛ.ʁas/",
+   "zh": "露台",
+   "en": "terrace",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la chambre",
+   "ipa": "/la ʃɑ̃bʁ/",
+   "zh": "卧室",
+   "en": "bedroom",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la cuisine",
+   "ipa": "/la kɥi.zin/",
+   "zh": "厨房",
+   "en": "kitchen",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la salle à manger",
+   "ipa": "/la sal a mɑ̃.ʒe/",
+   "zh": "餐厅（家里的）",
+   "en": "dining room",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la salle de bains",
+   "ipa": "/la sal də bɛ̃/",
+   "zh": "浴室",
+   "en": "bathroom",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le salon",
+   "ipa": "/lə sa.lɔ̃/",
+   "zh": "客厅",
+   "en": "living room",
+   "vocabTrack": 104
+  },
+  {
+   "word": "les toilettes (f.)",
+   "ipa": "/le twa.lɛt/",
+   "zh": "卫生间",
+   "en": "toilet",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le meuble",
+   "ipa": "/lə mœbl/",
+   "zh": "家具（一件）",
+   "en": "piece of furniture"
+  },
+  {
+   "word": "l'armoire (f.)",
+   "ipa": "/laʁ.mwaʁ/",
+   "zh": "衣柜",
+   "en": "wardrobe",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le bureau",
+   "ipa": "/lə by.ʁo/",
+   "zh": "书桌；办公室",
+   "en": "desk; office",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le canapé",
+   "ipa": "/lə ka.na.pe/",
+   "zh": "沙发",
+   "en": "sofa",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la chaise",
+   "ipa": "/la ʃɛz/",
+   "zh": "椅子",
+   "en": "chair",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le fauteuil",
+   "ipa": "/lə fo.tœj/",
+   "zh": "扶手椅",
+   "en": "armchair",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le lit",
+   "ipa": "/lə li/",
+   "zh": "床",
+   "en": "bed",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la table (basse)",
+   "ipa": "/la tabl (bas)/",
+   "zh": "桌子（la table basse = 茶几）",
+   "en": "table (coffee table)",
+   "vocabTrack": 104
+  },
+  {
+   "word": "l'électroménager (m.)",
+   "ipa": "/le.lɛk.tʁo.me.na.ʒe/",
+   "zh": "家用电器（总称）",
+   "en": "household appliances"
+  },
+  {
+   "word": "la cuisinière",
+   "ipa": "/la kɥi.zi.njɛʁ/",
+   "zh": "灶台；炉灶",
+   "en": "cooker, stove",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le four (à micro-ondes)",
+   "ipa": "/lə fuʁ (a mi.kʁo.ɔ̃d)/",
+   "zh": "烤箱（le four à micro-ondes = 微波炉）",
+   "en": "oven (microwave oven)",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le lave-linge",
+   "ipa": "/lə lav.lɛ̃ʒ/",
+   "zh": "洗衣机",
+   "en": "washing machine",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le réfrigérateur / le frigo (fam.)",
+   "ipa": "/lə ʁe.fʁi.ʒe.ʁa.tœʁ/ /lə fʁi.ɡo/",
+   "zh": "冰箱（frigo 是口语说法）",
+   "en": "refrigerator / fridge",
+   "vocabTrack": 104
+  },
+  {
+   "word": "l'aquarium (m.)",
+   "ipa": "/la.kwa.ʁjɔm/",
+   "zh": "鱼缸",
+   "en": "aquarium",
+   "vocabTrack": 104
+  },
+  {
+   "word": "décorer",
+   "ipa": "/de.kɔ.ʁe/",
+   "zh": "装饰；布置",
+   "en": "to decorate",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la lampe",
+   "ipa": "/la lɑ̃p/",
+   "zh": "灯",
+   "en": "lamp",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la plante",
+   "ipa": "/la plɑ̃t/",
+   "zh": "植物",
+   "en": "plant",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le tableau",
+   "ipa": "/lə ta.blo/",
+   "zh": "画；表格",
+   "en": "painting; table (chart)",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le tapis",
+   "ipa": "/lə ta.pi/",
+   "zh": "地毯",
+   "en": "rug, carpet",
+   "vocabTrack": 104
+  },
+  {
+   "word": "la télévision",
+   "ipa": "/la te.le.vi.zjɔ̃/",
+   "zh": "电视（口语：la télé）",
+   "en": "television",
+   "vocabTrack": 104
+  },
+  {
+   "word": "le vide-grenier",
+   "ipa": "/lə vid.ɡʁə.nje/",
+   "zh": "旧货集市（居民摆摊卖旧物）",
+   "en": "car boot sale, garage sale"
+  },
+  {
+   "word": "acheter",
+   "ipa": "/aʃ.te/",
+   "zh": "买（j'ai acheté = 我买了）",
+   "en": "to buy"
+  },
+  {
+   "word": "trouver",
+   "ipa": "/tʁu.ve/",
+   "zh": "找到（j'ai trouvé, tu as trouvé…）",
+   "en": "to find"
+  },
+  {
+   "word": "chercher",
+   "ipa": "/ʃɛʁ.ʃe/",
+   "zh": "寻找",
+   "en": "to look for"
+  },
+  {
+   "word": "hier",
+   "ipa": "/jɛʁ/",
+   "zh": "昨天",
+   "en": "yesterday"
+  },
+  {
+   "word": "la semaine dernière",
+   "ipa": "/la sə.mɛn dɛʁ.njɛʁ/",
+   "zh": "上周",
+   "en": "last week"
+  },
+  {
+   "word": "il y a",
+   "ipa": "/il.ja/",
+   "zh": "有（Il y a un jardin）；…以前（il y a dix jours = 十天前）",
+   "en": "there is / there are; ago"
+  },
+  {
+   "word": "combien de",
+   "ipa": "/kɔ̃.bjɛ̃ də/",
+   "zh": "多少（Il y a combien de pièces ?）",
+   "en": "how many, how much"
+  },
+  {
+   "word": "nouveau / nouvelle",
+   "ipa": "/nu.vo/ /nu.vɛl/",
+   "zh": "新的",
+   "en": "new"
+  },
+  {
+   "word": "bon marché",
+   "ipa": "/bɔ̃ maʁ.ʃe/",
+   "zh": "便宜的（不变形）",
+   "en": "cheap, inexpensive"
+  },
+  {
+   "word": "cher / chère",
+   "ipa": "/ʃɛʁ/",
+   "zh": "贵的；亲爱的（Chers voisins）",
+   "en": "expensive; dear"
+  },
+  {
+   "word": "mettre",
+   "ipa": "/mɛtʁ/",
+   "zh": "放；摆（je mets, on met）",
+   "en": "to put"
+  },
+  {
+   "word": "placer",
+   "ipa": "/pla.se/",
+   "zh": "放置；摆放",
+   "en": "to place"
+  },
+  {
+   "word": "sur",
+   "ipa": "/syʁ/",
+   "zh": "在…上面",
+   "en": "on"
+  },
+  {
+   "word": "sous",
+   "ipa": "/su/",
+   "zh": "在…下面",
+   "en": "under"
+  },
+  {
+   "word": "devant",
+   "ipa": "/də.vɑ̃/",
+   "zh": "在…前面",
+   "en": "in front of"
+  },
+  {
+   "word": "derrière",
+   "ipa": "/dɛ.ʁjɛʁ/",
+   "zh": "在…后面",
+   "en": "behind"
+  },
+  {
+   "word": "entre",
+   "ipa": "/ɑ̃tʁ/",
+   "zh": "在…（两者）之间",
+   "en": "between"
+  },
+  {
+   "word": "à côté (de)",
+   "ipa": "/a ko.te (də)/",
+   "zh": "在…旁边",
+   "en": "next to"
+  },
+  {
+   "word": "en face (de)",
+   "ipa": "/ɑ̃ fas (də)/",
+   "zh": "在…对面",
+   "en": "opposite"
+  },
+  {
+   "word": "à gauche (de)",
+   "ipa": "/a ɡoʃ (də)/",
+   "zh": "在…左边",
+   "en": "to the left (of)"
+  },
+  {
+   "word": "à droite (de)",
+   "ipa": "/a dʁwat (də)/",
+   "zh": "在…右边",
+   "en": "to the right (of)"
+  },
+  {
+   "word": "du / des",
+   "ipa": "/dy/ /de/",
+   "zh": "de + le = du，de + les = des（à droite du canapé）",
+   "en": "of the (de + le / de + les)"
+  },
+  {
+   "word": "l'immeuble (m.)",
+   "ipa": "/li.mœbl/",
+   "zh": "楼房；公寓楼",
+   "en": "building, block of flats"
+  },
+  {
+   "word": "l'appartement (m.)",
+   "ipa": "/la.paʁ.tə.mɑ̃/",
+   "zh": "公寓；套房",
+   "en": "flat, apartment",
+   "vocabTrack": 111
+  },
+  {
+   "word": "l'ascenseur (m.)",
+   "ipa": "/la.sɑ̃.sœʁ/",
+   "zh": "电梯",
+   "en": "lift, elevator",
+   "vocabTrack": 111
+  },
+  {
+   "word": "le balcon",
+   "ipa": "/lə bal.kɔ̃/",
+   "zh": "阳台",
+   "en": "balcony",
+   "vocabTrack": 111
+  },
+  {
+   "word": "le couloir",
+   "ipa": "/lə ku.lwaʁ/",
+   "zh": "走廊",
+   "en": "corridor",
+   "vocabTrack": 111
+  },
+  {
+   "word": "l'escalier (m.)",
+   "ipa": "/lɛs.ka.lje/",
+   "zh": "楼梯",
+   "en": "stairs, staircase",
+   "vocabTrack": 111
+  },
+  {
+   "word": "le hall",
+   "ipa": "/lə ol/",
+   "zh": "大厅；门厅（h 不发音，不省音）",
+   "en": "hall, lobby",
+   "vocabTrack": 111
+  },
+  {
+   "word": "le local à poubelles",
+   "ipa": "/lə lɔ.kal a pu.bɛl/",
+   "zh": "垃圾房",
+   "en": "bin room",
+   "vocabTrack": 111
+  },
+  {
+   "word": "le local à vélos",
+   "ipa": "/lə lɔ.kal a ve.lo/",
+   "zh": "自行车房",
+   "en": "bike room",
+   "vocabTrack": 111
+  },
+  {
+   "word": "la pelouse",
+   "ipa": "/la pə.luz/",
+   "zh": "草坪",
+   "en": "lawn",
+   "vocabTrack": 111
+  },
+  {
+   "word": "la porte (d'entrée)",
+   "ipa": "/la pɔʁt (dɑ̃.tʁe)/",
+   "zh": "门（la porte d'entrée = 大门）",
+   "en": "door (front door)",
+   "vocabTrack": 111
+  },
+  {
+   "word": "la résidence",
+   "ipa": "/la ʁe.zi.dɑ̃s/",
+   "zh": "住宅小区",
+   "en": "residence, housing complex",
+   "vocabTrack": 111
+  },
+  {
+   "word": "le voisin / la voisine",
+   "ipa": "/lə vwa.zɛ̃/ /la vwa.zin/",
+   "zh": "邻居",
+   "en": "neighbour",
+   "vocabTrack": 111
+  },
+  {
+   "word": "les parties communes (f.)",
+   "ipa": "/le paʁ.ti kɔ.myn/",
+   "zh": "公共区域（大厅、走廊、电梯、楼梯）",
+   "en": "common areas"
+  },
+  {
+   "word": "le règlement (intérieur)",
+   "ipa": "/lə ʁɛ.ɡlə.mɑ̃ (ɛ̃.te.ʁjœʁ)/",
+   "zh": "（内部）规定；规章",
+   "en": "(house) rules, regulations"
+  },
+  {
+   "word": "le bruit",
+   "ipa": "/lə bʁɥi/",
+   "zh": "噪音；声响",
+   "en": "noise"
+  },
+  {
+   "word": "les déchets (m.)",
+   "ipa": "/le de.ʃɛ/",
+   "zh": "垃圾；废弃物",
+   "en": "waste, rubbish"
+  },
+  {
+   "word": "interdit / interdite",
+   "ipa": "/ɛ̃.tɛʁ.di/ /ɛ̃.tɛʁ.dit/",
+   "zh": "被禁止的（Il est interdit de + 动词原形）",
+   "en": "forbidden"
+  },
+  {
+   "word": "interdiction de",
+   "ipa": "/ɛ̃.tɛʁ.dik.sjɔ̃ də/",
+   "zh": "禁止…（+ 动词原形）",
+   "en": "no …-ing (prohibition)"
+  },
+  {
+   "word": "défense de",
+   "ipa": "/de.fɑ̃s də/",
+   "zh": "禁止…（告示用语，+ 动词原形）",
+   "en": "no …-ing, do not …"
+  },
+  {
+   "word": "ne pas",
+   "ipa": "/nə pa/",
+   "zh": "请勿…（+ 动词原形：Ne pas laisser…）",
+   "en": "do not … (+ infinitive)"
+  },
+  {
+   "word": "merci de",
+   "ipa": "/mɛʁ.si də/",
+   "zh": "请…（礼貌要求，+ 动词原形）",
+   "en": "please … (polite request)"
+  },
+  {
+   "word": "prière de",
+   "ipa": "/pʁi.jɛʁ də/",
+   "zh": "请…（告示用语，+ 动词原形）",
+   "en": "please … (formal notice)"
+  },
+  {
+   "word": "respecter",
+   "ipa": "/ʁɛs.pɛk.te/",
+   "zh": "尊重；遵守",
+   "en": "to respect"
+  },
+  {
+   "word": "fermer",
+   "ipa": "/fɛʁ.me/",
+   "zh": "关；关闭",
+   "en": "to close"
+  },
+  {
+   "word": "fumer",
+   "ipa": "/fy.me/",
+   "zh": "吸烟",
+   "en": "to smoke"
+  },
+  {
+   "word": "vapoter",
+   "ipa": "/va.pɔ.te/",
+   "zh": "吸电子烟",
+   "en": "to vape"
+  },
+  {
+   "word": "trier",
+   "ipa": "/tʁi.je/",
+   "zh": "分类（trier les déchets）",
+   "en": "to sort"
+  },
+  {
+   "word": "organiser",
+   "ipa": "/ɔʁ.ɡa.ni.ze/",
+   "zh": "组织；举办",
+   "en": "to organise"
+  },
+  {
+   "word": "participer",
+   "ipa": "/paʁ.ti.si.pe/",
+   "zh": "参加（participer à…）",
+   "en": "to take part"
+  },
+  {
+   "word": "désolé / désolée",
+   "ipa": "/de.zɔ.le/",
+   "zh": "抱歉；对不起",
+   "en": "sorry"
+  },
+  {
+   "word": "pardon",
+   "ipa": "/paʁ.dɔ̃/",
+   "zh": "对不起；请原谅（Pardon d'avance pour le bruit）",
+   "en": "sorry, pardon"
+  },
+  {
+   "word": "le problème",
+   "ipa": "/lə pʁɔ.blɛm/",
+   "zh": "问题；麻烦",
+   "en": "problem"
+  },
+  {
+   "word": "la fuite d'eau",
+   "ipa": "/la fɥit do/",
+   "zh": "漏水",
+   "en": "water leak",
+   "vocabTrack": 111
+  },
+  {
+   "word": "fonctionner",
+   "ipa": "/fɔ̃k.sjɔ.ne/",
+   "zh": "运转；工作（机器）",
+   "en": "to work, to function",
+   "vocabTrack": 111
+  },
+  {
+   "word": "marcher",
+   "ipa": "/maʁ.ʃe/",
+   "zh": "（机器）运转；走路（Le son ne marche pas）",
+   "en": "to work; to walk",
+   "vocabTrack": 111
+  },
+  {
+   "word": "réparer",
+   "ipa": "/ʁe.pa.ʁe/",
+   "zh": "修理",
+   "en": "to repair",
+   "vocabTrack": 111
+  },
+  {
+   "word": "l'électricien (m.)",
+   "ipa": "/le.lɛk.tʁi.sjɛ̃/",
+   "zh": "电工",
+   "en": "electrician",
+   "vocabTrack": 111
+  },
+  {
+   "word": "l'informaticien (m.)",
+   "ipa": "/lɛ̃.fɔʁ.ma.ti.sjɛ̃/",
+   "zh": "电脑技术员",
+   "en": "IT technician",
+   "vocabTrack": 111
+  },
+  {
+   "word": "le peintre",
+   "ipa": "/lə pɛ̃tʁ/",
+   "zh": "油漆工；画家",
+   "en": "painter",
+   "vocabTrack": 111
+  },
+  {
+   "word": "le plombier",
+   "ipa": "/lə plɔ̃.bje/",
+   "zh": "水管工",
+   "en": "plumber",
+   "vocabTrack": 111
+  },
+  {
+   "word": "le serrurier",
+   "ipa": "/lə se.ʁy.ʁje/",
+   "zh": "锁匠",
+   "en": "locksmith",
+   "vocabTrack": 111
+  },
+  {
+   "word": "connaître",
+   "ipa": "/kɔ.nɛtʁ/",
+   "zh": "认识；知道（je connais, nous connaissons）",
+   "en": "to know (a person, a place)"
+  },
+  {
+   "word": "le, la, l', les (pronoms COD)",
+   "ipa": "/lə la l le/",
+   "zh": "直接宾语代词：他/她/它（们），放在动词前（Je la connais）",
+   "en": "him, her, it, them (direct object pronouns)"
+  },
+  {
+   "word": "oublier",
+   "ipa": "/u.bli.je/",
+   "zh": "忘记",
+   "en": "to forget"
+  },
+  {
+   "word": "la clé",
+   "ipa": "/la kle/",
+   "zh": "钥匙",
+   "en": "key"
+  },
+  {
+   "word": "l'ordinateur (m.)",
+   "ipa": "/lɔʁ.di.na.tœʁ/",
+   "zh": "电脑",
+   "en": "computer"
+  },
+  {
+   "word": "ouvrir un compte",
+   "ipa": "/u.vʁiʁ œ̃ kɔ̃t/",
+   "zh": "开户",
+   "en": "to open an account"
+  },
+  {
+   "word": "le justificatif de domicile",
+   "ipa": "/lə ʒys.ti.fi.ka.tif də dɔ.mi.sil/",
+   "zh": "住址证明",
+   "en": "proof of address"
+  },
+  {
+   "word": "une pièce d'identité",
+   "ipa": "/yn pjɛs di.dɑ̃.ti.te/",
+   "zh": "身份证件",
+   "en": "identity document"
+  }
+ ]
+}

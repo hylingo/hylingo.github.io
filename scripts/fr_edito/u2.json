@@ -1,0 +1,1673 @@
+{
+ "unit": 2,
+ "sets": [
+  {
+   "title": "2A Tu habites où ?",
+   "titleZh": "2A 你住在哪儿？（Milo 和 Lina 聊天）",
+   "page": 32,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Salut Lina ! Ça va ?",
+     "en": "Hi Lina! How are you?",
+     "zh": "嗨 Lina！你好吗？",
+     "speaker": "Milo"
+    },
+    {
+     "fr": "Salut Milo ! Oui, très bien et toi ?",
+     "en": "Hi Milo! Yes, very well, and you?",
+     "zh": "嗨 Milo！嗯，我很好，你呢？",
+     "speaker": "Lina"
+    },
+    {
+     "fr": "Tu habites où ?",
+     "en": "Where do you live?",
+     "zh": "你住在哪儿？",
+     "speaker": "Lina"
+    },
+    {
+     "fr": "Ça va bien !",
+     "en": "I'm fine!",
+     "zh": "我挺好的！",
+     "speaker": "Milo"
+    },
+    {
+     "fr": "Je suis à Lyon maintenant, à l'université Lumière.",
+     "en": "I'm in Lyon now, at Lumière University.",
+     "zh": "我现在在里昂，在 Lumière 大学。",
+     "speaker": "Milo"
+    },
+    {
+     "fr": "C'est super !",
+     "en": "That's great!",
+     "zh": "太棒了！",
+     "speaker": "Lina"
+    },
+    {
+     "fr": "Et tu habites dans un quartier sympa ?",
+     "en": "And do you live in a nice neighbourhood?",
+     "zh": "那你住的街区不错吗？",
+     "speaker": "Lina"
+    },
+    {
+     "fr": "Oui, dans le quartier Saint-Jean. C'est très sympa !",
+     "en": "Yes, in the Saint-Jean neighbourhood. It's very nice!",
+     "zh": "对，在 Saint-Jean 街区。那儿很不错！",
+     "speaker": "Milo"
+    },
+    {
+     "fr": "C'est beau ! Moi, j'habite à Nice !",
+     "en": "It's beautiful! I live in Nice!",
+     "zh": "真漂亮！我呢，我住在尼斯！",
+     "speaker": "Lina"
+    },
+    {
+     "fr": "Oh ! C'est bien !",
+     "en": "Oh! That's good!",
+     "zh": "哦！真好！",
+     "speaker": "Milo"
+    },
+    {
+     "fr": "À Nice, il y a la mer, la plage.",
+     "en": "In Nice, there's the sea, the beach.",
+     "zh": "尼斯有大海，有沙滩。",
+     "speaker": "Milo"
+    },
+    {
+     "fr": "Et tu habites où à Nice ?",
+     "en": "And where do you live in Nice?",
+     "zh": "那你住在尼斯的哪儿？",
+     "speaker": "Milo"
+    },
+    {
+     "fr": "J'habite un appartement avec des amies, Mira et Julie.",
+     "en": "I live in a flat with some friends, Mira and Julie.",
+     "zh": "我和朋友 Mira、Julie 合住一套公寓。",
+     "speaker": "Lina"
+    },
+    {
+     "fr": "On habite dans une rue calme.",
+     "en": "We live in a quiet street.",
+     "zh": "我们住在一条安静的街上。",
+     "speaker": "Lina"
+    },
+    {
+     "fr": "C'est la rue Mantega.",
+     "en": "It's Mantega Street.",
+     "zh": "就是 Mantega 街。",
+     "speaker": "Lina"
+    },
+    {
+     "fr": "Elles sont super les photos !",
+     "en": "The photos are great!",
+     "zh": "这些照片真棒！",
+     "speaker": "Milo"
+    },
+    {
+     "fr": "Ah ! Vous avez une guitare ?",
+     "en": "Oh! You have a guitar?",
+     "zh": "啊！你们有一把吉他？",
+     "speaker": "Milo"
+    },
+    {
+     "fr": "Deux guitares ! Et un piano.",
+     "en": "Two guitars! And a piano.",
+     "zh": "两把吉他！还有一架钢琴。",
+     "speaker": "Lina"
+    },
+    {
+     "fr": "Ce sont les instruments de musique de Julie et de Mira.",
+     "en": "They're Julie's and Mira's musical instruments.",
+     "zh": "这些是 Julie 和 Mira 的乐器。",
+     "speaker": "Lina"
+    }
+   ]
+  },
+  {
+   "title": "2B Tu aimes le cinéma ?",
+   "titleZh": "2B 你喜欢电影吗？（电影节售票处）",
+   "page": 34,
+   "tracks": [
+    31
+   ],
+   "segments": [
+    {
+     "fr": "Salut Romain !",
+     "en": "Hi Romain!",
+     "zh": "嗨，Romain！",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "Salut Anaïs ! ça va ?",
+     "en": "Hi Anaïs! How are you?",
+     "zh": "嗨，Anaïs！你好吗？",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Oui et toi ?",
+     "en": "Fine, and you?",
+     "zh": "挺好，你呢？",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "Très bien… Anaïs, Manon. Manon, Anaïs.",
+     "en": "Very well… Anaïs, Manon. Manon, Anaïs.",
+     "zh": "很好……Anaïs，这是 Manon。Manon，这是 Anaïs。",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Enchantée !",
+     "en": "Nice to meet you!",
+     "zh": "很高兴认识你！",
+     "speaker": "Manon"
+    },
+    {
+     "fr": "Oh ! C'est le Festival du film de montagne !",
+     "en": "Oh! It's the Mountain Film Festival!",
+     "zh": "哦！是山地电影节！",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "J'adore le cinéma et la montagne !",
+     "en": "I love cinema and the mountains!",
+     "zh": "我特别喜欢电影和山！",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "Moi aussi mais Manon, elle n'aime pas la neige et elle déteste skier.",
+     "en": "Me too, but Manon doesn't like snow and she hates skiing.",
+     "zh": "我也是，不过 Manon 不喜欢雪，而且讨厌滑雪。",
+     "speaker": "Romain"
+    },
+    {
+     "fr": "Tu n'aimes pas le sport ?",
+     "en": "You don't like sport?",
+     "zh": "你不喜欢运动吗？",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "J'aime le sport !",
+     "en": "I like sport!",
+     "zh": "我喜欢运动啊！",
+     "speaker": "Manon"
+    },
+    {
+     "fr": "La marche, la natation, la danse, mais je déteste le ski.",
+     "en": "Walking, swimming, dancing, but I hate skiing.",
+     "zh": "徒步、游泳、跳舞都喜欢，但我讨厌滑雪。",
+     "speaker": "Manon"
+    },
+    {
+     "fr": "Mais tu aimes le cinéma.",
+     "en": "But you like cinema.",
+     "zh": "不过你喜欢电影。",
+     "speaker": "Anaïs"
+    },
+    {
+     "fr": "Oui, j'aime le cinéma et les films de montagne.",
+     "en": "Yes, I like cinema and mountain films.",
+     "zh": "对，我喜欢电影，也喜欢山地题材的电影。",
+     "speaker": "Manon"
+    },
+    {
+     "fr": "Madame ?",
+     "en": "Madam?",
+     "zh": "女士，您要什么？",
+     "speaker": "La guichetière"
+    },
+    {
+     "fr": "Trois places pour le Festival du film de montagne, s'il vous plaît.",
+     "en": "Three tickets for the Mountain Film Festival, please.",
+     "zh": "请给我三张山地电影节的票。",
+     "speaker": "Anaïs"
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire : les loisirs",
+   "titleZh": "2 词汇：喜欢和讨厌的运动",
+   "page": 35,
+   "tracks": [
+    34
+   ],
+   "segments": [
+    {
+     "fr": "On aime marcher.",
+     "en": "We like walking.",
+     "zh": "我们喜欢徒步。"
+    },
+    {
+     "fr": "J'adore nager.",
+     "en": "I love swimming.",
+     "zh": "我特别喜欢游泳。"
+    },
+    {
+     "fr": "On aime danser.",
+     "en": "We like dancing.",
+     "zh": "我们喜欢跳舞。"
+    },
+    {
+     "fr": "Je déteste skier.",
+     "en": "I hate skiing.",
+     "zh": "我讨厌滑雪。"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Arthur et Manu",
+   "titleZh": "2 单元小结：Arthur 和 Manu",
+   "page": 36,
+   "tracks": [
+    38
+   ],
+   "segments": [
+    {
+     "fr": "Allô, Manu ? C'est Arthur !",
+     "en": "Hello, Manu? It's Arthur!",
+     "zh": "喂，Manu？我是 Arthur！",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Salut Arthur ! Ça va ?",
+     "en": "Hi Arthur! How are you?",
+     "zh": "嗨 Arthur！你好吗？",
+     "speaker": "Manu"
+    },
+    {
+     "fr": "Très bien ! J'habite en Belgique maintenant.",
+     "en": "Very well! I live in Belgium now.",
+     "zh": "很好！我现在住在比利时。",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "J'étudie à l'université Saint-Louis, à Bruxelles.",
+     "en": "I'm studying at Saint-Louis University, in Brussels.",
+     "zh": "我在布鲁塞尔的 Saint-Louis 大学读书。",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Ah… Et ça va, tu aimes Bruxelles ?",
+     "en": "Oh… And is it going well, do you like Brussels?",
+     "zh": "啊……还好吗，你喜欢布鲁塞尔吗？",
+     "speaker": "Manu"
+    },
+    {
+     "fr": "J'adore la ville.",
+     "en": "I love the city.",
+     "zh": "我特别喜欢这座城市。",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Et j'habite dans un quartier sympa.",
+     "en": "And I live in a nice neighbourhood.",
+     "zh": "而且我住在一个不错的街区。",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Dans un appartement ?",
+     "en": "In a flat?",
+     "zh": "住公寓吗？",
+     "speaker": "Manu"
+    },
+    {
+     "fr": "Oui, j'habite dans un appartement avec un ami.",
+     "en": "Yes, I live in a flat with a friend.",
+     "zh": "对，我和一个朋友合住一套公寓。",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Il s'appelle Lucas.",
+     "en": "His name is Lucas.",
+     "zh": "他叫 Lucas。",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Nous aimons le cinéma et la musique, il a une guitare et moi, j'ai un piano.",
+     "en": "We like cinema and music; he has a guitar and I have a piano.",
+     "zh": "我们喜欢电影和音乐，他有一把吉他，我有一架钢琴。",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Et vous, vous habitez en Suisse avec Laure, à Montreux, c'est ça ?",
+     "en": "And you two live in Switzerland with Laure, in Montreux, is that right?",
+     "zh": "你们呢，你和 Laure 住在瑞士的蒙特勒，对吧？",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Oui, on adore la montagne.",
+     "en": "Yes, we love the mountains.",
+     "zh": "对，我们特别喜欢山。",
+     "speaker": "Manu"
+    },
+    {
+     "fr": "Et Laure aime les sports de montagne aussi ?",
+     "en": "And does Laure like mountain sports too?",
+     "zh": "Laure 也喜欢山地运动吗？",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Elle déteste la marche mais elle aime skier.",
+     "en": "She hates walking but she likes skiing.",
+     "zh": "她讨厌徒步，但喜欢滑雪。",
+     "speaker": "Manu"
+    },
+    {
+     "fr": "Et tu marches avec qui ?",
+     "en": "So who do you go walking with?",
+     "zh": "那你和谁一起徒步？",
+     "speaker": "Arthur"
+    },
+    {
+     "fr": "Je marche avec des amis.",
+     "en": "I walk with friends.",
+     "zh": "我和朋友们一起走。",
+     "speaker": "Manu"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les verbes en -er",
+   "titleZh": "2 发音：-er 动词的读音",
+   "page": 36,
+   "tracks": [
+    35,
+    36,
+    37
+   ],
+   "segments": [
+    {
+     "fr": "je travaille – tu travailles – il travaille – ils travaillent",
+     "en": "I work – you work – he works – they work",
+     "zh": "我工作 – 你工作 – 他工作 – 他们工作（四个读音相同）"
+    },
+    {
+     "fr": "j'aime – tu aimes – il aime – ils aiment",
+     "en": "I like – you like – he likes – they like",
+     "zh": "我喜欢 – 你喜欢 – 他喜欢 – 他们喜欢"
+    },
+    {
+     "fr": "je parle – tu parles – il parle – ils parlent",
+     "en": "I speak – you speak – he speaks – they speak",
+     "zh": "我说 – 你说 – 他说 – 他们说"
+    },
+    {
+     "fr": "il écoute – ils écoutent",
+     "en": "he listens – they listen",
+     "zh": "他听 – 他们听（复数有连读 [z]）"
+    },
+    {
+     "fr": "il parle – ils parlent",
+     "en": "he speaks – they speak",
+     "zh": "他说 – 他们说（读音相同）"
+    },
+    {
+     "fr": "il travaille – ils travaillent",
+     "en": "he works – they work",
+     "zh": "他工作 – 他们工作（读音相同）"
+    },
+    {
+     "fr": "ils adorent – il adore",
+     "en": "they love – he loves",
+     "zh": "他们热爱 – 他热爱（复数有连读 [z]）"
+    },
+    {
+     "fr": "ils détestent – il déteste",
+     "en": "they hate – he hates",
+     "zh": "他们讨厌 – 他讨厌（读音相同）"
+    },
+    {
+     "fr": "J'habite à Nice avec des amies et je travaille dans un restaurant.",
+     "en": "I live in Nice with friends and I work in a restaurant.",
+     "zh": "我和朋友们（女）住在尼斯，我在一家餐厅工作。"
+    },
+    {
+     "fr": "Tu aimes le cinéma et tu regardes beaucoup de films.",
+     "en": "You like cinema and you watch a lot of films.",
+     "zh": "你喜欢电影，你看很多电影。"
+    },
+    {
+     "fr": "Il habite à la montagne et il marche le week-end.",
+     "en": "He lives in the mountains and he goes walking at the weekend.",
+     "zh": "他住在山里，周末去徒步。"
+    },
+    {
+     "fr": "Elle joue du piano et elle adore écouter de la musique.",
+     "en": "She plays the piano and she loves listening to music.",
+     "zh": "她弹钢琴，特别喜欢听音乐。"
+    },
+    {
+     "fr": "Ils adorent le tennis mais ils détestent le football.",
+     "en": "They love tennis but they hate football.",
+     "zh": "他们热爱网球，但讨厌足球。"
+    }
+   ]
+  },
+  {
+   "title": "2D On invite qui ?",
+   "titleZh": "2D 我们请谁？（婚礼宾客名单）",
+   "page": 38,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Théo, je prépare la liste des invités pour notre mariage.",
+     "en": "Théo, I'm preparing the guest list for our wedding.",
+     "zh": "Théo，我在准备我们婚礼的宾客名单。",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Moi, j'invite mes parents, ma grand-mère, mon frère (chez lui, ils sont quatre : lui, sa femme et ses enfants).",
+     "en": "I'm inviting my parents, my grandmother, my brother (there are four of them: him, his wife and his children).",
+     "zh": "我呢，我请我父母、我奶奶、我哥哥（他家四口人：他、他妻子和他的孩子们）。",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Et toi ?",
+     "en": "And you?",
+     "zh": "你呢？",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Moi, j'invite mes parents, ma tante Olivia, mon oncle Paul, mes grands-parents, mon cousin Raphaël et ma cousine Clara, son fils et sa fille.",
+     "en": "I'm inviting my parents, my aunt Olivia, my uncle Paul, my grandparents, my cousin Raphaël and my cousin Clara, her son and her daughter.",
+     "zh": "我请我父母、Olivia 姑妈、Paul 叔叔、我爷爷奶奶、表哥 Raphaël 和表姐 Clara，还有她的儿子和女儿。",
+     "speaker": "Théo"
+    },
+    {
+     "fr": "Ta cousine Clara est libre ?",
+     "en": "Is your cousin Clara free?",
+     "zh": "你表姐 Clara 有空吗？",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Oui !",
+     "en": "Yes!",
+     "zh": "有空！",
+     "speaker": "Théo"
+    },
+    {
+     "fr": "Super !",
+     "en": "Great!",
+     "zh": "太好了！",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Ah oui ! Je n'ai pas de frères et sœurs, je suis fils unique, alors mes cousins, c'est important pour moi !",
+     "en": "Oh yes! I have no brothers or sisters, I'm an only child, so my cousins are important to me!",
+     "zh": "是啊！我没有兄弟姐妹，我是独生子，所以表兄弟姐妹对我很重要！",
+     "speaker": "Théo"
+    },
+    {
+     "fr": "Oui ! Et mon neveu et ma nièce adorent les enfants de Clara !",
+     "en": "Yes! And my nephew and niece adore Clara's children!",
+     "zh": "对！而且我侄子和侄女特别喜欢 Clara 的孩子们！",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Et pour les amis ? On invite qui ?",
+     "en": "And what about friends? Who are we inviting?",
+     "zh": "那朋友呢？我们请谁？",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Sofia, son mari et leurs enfants.",
+     "en": "Sofia, her husband and their children.",
+     "zh": "Sofia、她丈夫和他们的孩子。",
+     "speaker": "Théo"
+    },
+    {
+     "fr": "Et Nessim, le frère de Sofia ! C'est aussi mon ami.",
+     "en": "And Nessim, Sofia's brother! He's my friend too.",
+     "zh": "还有 Nessim，Sofia 的兄弟！他也是我的朋友。",
+     "speaker": "Théo"
+    },
+    {
+     "fr": "Il est marié ?",
+     "en": "Is he married?",
+     "zh": "他结婚了吗？",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Non, il est célibataire.",
+     "en": "No, he's single.",
+     "zh": "没有，他单身。",
+     "speaker": "Théo"
+    },
+    {
+     "fr": "Ok ! Il y a aussi nos amis Robin et Aya.",
+     "en": "OK! There are also our friends Robin and Aya.",
+     "zh": "好！还有我们的朋友 Robin 和 Aya。",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Et monsieur Bertoli, l'ami de mon père ?",
+     "en": "And Mr Bertoli, my father's friend?",
+     "zh": "那 Bertoli 先生呢，我爸爸的朋友？",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Il est grand-père maintenant ! Son petit-fils a 2 mois !",
+     "en": "He's a grandfather now! His grandson is 2 months old!",
+     "zh": "他现在当爷爷了！他孙子 2 个月大！",
+     "speaker": "Nina"
+    },
+    {
+     "fr": "Non… On invite NOS amis !",
+     "en": "No… We're inviting OUR friends!",
+     "zh": "不……我们请的是“我们的”朋友！",
+     "speaker": "Théo"
+    }
+   ]
+  },
+  {
+   "title": "2E Dans la belle-famille",
+   "titleZh": "2E 在男友家（见男友父母）",
+   "page": 40,
+   "tracks": [
+    39
+   ],
+   "segments": [
+    {
+     "fr": "Barbara, voici mes parents, Jacques et Myriam.",
+     "en": "Barbara, these are my parents, Jacques and Myriam.",
+     "zh": "Barbara，这是我父母，Jacques 和 Myriam。",
+     "speaker": "Thomas"
+    },
+    {
+     "fr": "Ah, c'est un plaisir de rencontrer la petite amie de notre fils !",
+     "en": "Ah, it's a pleasure to meet our son's girlfriend!",
+     "zh": "啊，很高兴见到我们儿子的女朋友！",
+     "speaker": "Les parents"
+    },
+    {
+     "fr": "Bienvenue Barbara !",
+     "en": "Welcome, Barbara!",
+     "zh": "欢迎你，Barbara！",
+     "speaker": "Les parents"
+    },
+    {
+     "fr": "Merci.",
+     "en": "Thank you.",
+     "zh": "谢谢。",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "Tu es étudiante, Barbara ?",
+     "en": "Are you a student, Barbara?",
+     "zh": "Barbara，你是学生吗？",
+     "speaker": "Myriam"
+    },
+    {
+     "fr": "Oui.",
+     "en": "Yes.",
+     "zh": "是的。",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "Tu étudies avec Thomas ?",
+     "en": "Do you study with Thomas?",
+     "zh": "你和 Thomas 一起上学吗？",
+     "speaker": "Jacques"
+    },
+    {
+     "fr": "Non, je suis étudiante à l'université Paris 3.",
+     "en": "No, I'm a student at Paris 3 University.",
+     "zh": "不，我是巴黎第三大学的学生。",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "J'étudie la physique.",
+     "en": "I study physics.",
+     "zh": "我学物理。",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "Ah ! Une scientifique ! Et tes parents travaillent ?",
+     "en": "Ah! A scientist! And do your parents work?",
+     "zh": "啊！是位科学家！那你父母工作吗？",
+     "speaker": "Jacques"
+    },
+    {
+     "fr": "Oui. Mon père est informaticien et ma mère est professeure à l'université.",
+     "en": "Yes. My father is a computer scientist and my mother is a university lecturer.",
+     "zh": "工作。我爸爸是 IT 工程师，我妈妈是大学老师。",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "Et vous ?",
+     "en": "And you?",
+     "zh": "你们呢？",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "Moi, je suis infirmière, je travaille à l'hôpital et le père de Thomas est fleuriste.",
+     "en": "I'm a nurse, I work at the hospital, and Thomas's father is a florist.",
+     "zh": "我是护士，在医院工作，Thomas 的爸爸是花店老板。",
+     "speaker": "Myriam"
+    },
+    {
+     "fr": "Et tu as des frères et sœurs, Barbara ?",
+     "en": "And do you have brothers and sisters, Barbara?",
+     "zh": "Barbara，你有兄弟姐妹吗？",
+     "speaker": "Jacques"
+    },
+    {
+     "fr": "Oui. J'ai un frère et une sœur.",
+     "en": "Yes. I have a brother and a sister.",
+     "zh": "有。我有一个哥哥和一个姐姐。",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "Ils étudient ou ils travaillent ?",
+     "en": "Are they studying or working?",
+     "zh": "他们在上学还是在工作？",
+     "speaker": "Jacques"
+    },
+    {
+     "fr": "Ils travaillent.",
+     "en": "They work.",
+     "zh": "他们工作了。",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "Mon frère est coiffeur et ma sœur est actrice.",
+     "en": "My brother is a hairdresser and my sister is an actress.",
+     "zh": "我哥哥是理发师，我姐姐是演员。",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "Ah… Et ils sont mariés ?",
+     "en": "Ah… And are they married?",
+     "zh": "啊……他们结婚了吗？",
+     "speaker": "Myriam"
+    },
+    {
+     "fr": "Mon frère est marié et il a deux enfants.",
+     "en": "My brother is married and has two children.",
+     "zh": "我哥哥结婚了，有两个孩子。",
+     "speaker": "Barbara"
+    },
+    {
+     "fr": "Ma sœur est célibataire.",
+     "en": "My sister is single.",
+     "zh": "我姐姐单身。",
+     "speaker": "Barbara"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Naïma et Magdalena",
+   "titleZh": "2 单元小结：Naïma 和 Magdalena",
+   "page": 42,
+   "tracks": [
+    44
+   ],
+   "segments": [
+    {
+     "fr": "Allô, Magdalena, ça va ? C'est Naïma.",
+     "en": "Hello, Magdalena, how are you? It's Naïma.",
+     "zh": "喂，Magdalena，你好吗？我是 Naïma。",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Ah salut ! Oui, ça va !",
+     "en": "Oh hi! Yes, I'm fine!",
+     "zh": "啊，嗨！嗯，挺好的！",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Je suis au mariage de mon cousin Alex !",
+     "en": "I'm at my cousin Alex's wedding!",
+     "zh": "我在参加我表哥 Alex 的婚礼！",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Ah ! C'est bien !",
+     "en": "Oh! That's nice!",
+     "zh": "啊！真好！",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Oui, je suis avec mes parents, mes grands-parents, mon oncle et ma tante, mon frère…",
+     "en": "Yes, I'm with my parents, my grandparents, my uncle and aunt, my brother…",
+     "zh": "是啊，我和我父母、爷爷奶奶、叔叔婶婶、我哥哥在一起……",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Et tes sœurs ?",
+     "en": "And your sisters?",
+     "zh": "你的姐妹们呢？",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Émilie est là avec ses enfants et son mari.",
+     "en": "Émilie is here with her children and her husband.",
+     "zh": "Émilie 来了，带着她的孩子们和她丈夫。",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Ma sœur Sophie n'est pas là, elle étudie aux États-Unis.",
+     "en": "My sister Sophie isn't here, she's studying in the United States.",
+     "zh": "我姐妹 Sophie 不在，她在美国读书。",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Et Émilie, elle travaille ?",
+     "en": "And Émilie, does she work?",
+     "zh": "那 Émilie 工作吗？",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Oui, elle est infirmière maintenant !",
+     "en": "Yes, she's a nurse now!",
+     "zh": "工作，她现在是护士！",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Et ton frère, ça va ?",
+     "en": "And your brother, how is he?",
+     "zh": "你哥哥呢，他好吗？",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Oui, ça va très bien ! Il est marié !",
+     "en": "Yes, he's very well! He's married!",
+     "zh": "嗯，他很好！他结婚了！",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Sa femme s'appelle Noémie.",
+     "en": "His wife's name is Noémie.",
+     "zh": "他妻子叫 Noémie。",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Ah ! C'est super ! Et ils travaillent ?",
+     "en": "Oh! That's great! And do they work?",
+     "zh": "啊！太好了！他们都工作吗？",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Oui, mon frère est professeur et Noémie est fleuriste.",
+     "en": "Yes, my brother is a teacher and Noémie is a florist.",
+     "zh": "对，我哥哥是老师，Noémie 开花店。",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Et vos parents, comment ça va ?",
+     "en": "And your parents, how are they?",
+     "zh": "你们的父母呢，他们好吗？",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Très bien aussi.",
+     "en": "Very well too.",
+     "zh": "也很好。",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Ok, Et toi ?",
+     "en": "OK, and you?",
+     "zh": "好，那你呢？",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Moi, ça va, j'ai un petit ami.",
+     "en": "I'm fine, I have a boyfriend.",
+     "zh": "我挺好的，我有男朋友了。",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Il s'appelle Mike et il est informaticien.",
+     "en": "His name is Mike and he's a computer scientist.",
+     "zh": "他叫 Mike，是 IT 工程师。",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Ah… Il habite où ? À Nantes aussi ?",
+     "en": "Oh… Where does he live? In Nantes too?",
+     "zh": "啊……他住哪儿？也在南特吗？",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Oui, il habite à Nantes mais sa famille habite à Montpellier, ses parents, et ses frères et sa sœur aussi.",
+     "en": "Yes, he lives in Nantes but his family lives in Montpellier: his parents, and his brothers and sister too.",
+     "zh": "对，他住在南特，但他家人住在蒙彼利埃，他父母、他的兄弟和姐妹都在那儿。",
+     "speaker": "Naïma"
+    },
+    {
+     "fr": "Il a combien de frères ?",
+     "en": "How many brothers does he have?",
+     "zh": "他有几个兄弟？",
+     "speaker": "Magdalena"
+    },
+    {
+     "fr": "Il a deux frères. Ils sont six dans la famille.",
+     "en": "He has two brothers. There are six of them in the family.",
+     "zh": "他有两个兄弟。他们家一共六口人。",
+     "speaker": "Naïma"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les liaisons avec les déterminants",
+   "titleZh": "2 发音：限定词后的连读",
+   "page": 42,
+   "tracks": [
+    41,
+    42,
+    43
+   ],
+   "segments": [
+    {
+     "fr": "les étudiants",
+     "en": "the students",
+     "zh": "学生们（连读 [z]）"
+    },
+    {
+     "fr": "les professeurs",
+     "en": "the teachers",
+     "zh": "老师们（不连读）"
+    },
+    {
+     "fr": "des coiffeurs",
+     "en": "hairdressers",
+     "zh": "一些理发师（不连读）"
+    },
+    {
+     "fr": "des acteurs",
+     "en": "actors",
+     "zh": "一些演员（连读 [z]）"
+    },
+    {
+     "fr": "mes cousins",
+     "en": "my cousins",
+     "zh": "我的表兄弟们（不连读）"
+    },
+    {
+     "fr": "mes amis",
+     "en": "my friends",
+     "zh": "我的朋友们（连读 [z]）"
+    },
+    {
+     "fr": "un étudiant",
+     "en": "a student",
+     "zh": "一个学生（连读 [n]）"
+    },
+    {
+     "fr": "des infirmiers",
+     "en": "nurses",
+     "zh": "一些护士（连读 [z]）"
+    },
+    {
+     "fr": "les acteurs",
+     "en": "the actors",
+     "zh": "演员们（连读 [z]）"
+    },
+    {
+     "fr": "mon ami",
+     "en": "my friend",
+     "zh": "我的朋友（连读 [n]）"
+    },
+    {
+     "fr": "leurs enfants",
+     "en": "their children",
+     "zh": "他们的孩子们（连读 [z]）"
+    },
+    {
+     "fr": "mes oncles",
+     "en": "my uncles",
+     "zh": "我的叔叔们（连读 [z]）"
+    },
+    {
+     "fr": "ton adresse",
+     "en": "your address",
+     "zh": "你的地址（连读 [n]）"
+    },
+    {
+     "fr": "vos enfants",
+     "en": "your children",
+     "zh": "你们的孩子们（连读 [z]）"
+    },
+    {
+     "fr": "ses amies",
+     "en": "his / her friends",
+     "zh": "他/她的朋友们（女，连读 [z]）"
+    },
+    {
+     "fr": "nos activités",
+     "en": "our activities",
+     "zh": "我们的活动（连读 [z]）"
+    },
+    {
+     "fr": "Les étudiants parlent avec leurs amis.",
+     "en": "The students are talking with their friends.",
+     "zh": "学生们在和他们的朋友聊天。"
+    },
+    {
+     "fr": "Mon ami et ses enfants aiment faire du ski.",
+     "en": "My friend and his children like skiing.",
+     "zh": "我朋友和他的孩子们喜欢滑雪。"
+    },
+    {
+     "fr": "Mon oncle adore faire des activités sportives.",
+     "en": "My uncle loves doing sports activities.",
+     "zh": "我叔叔特别喜欢做体育活动。"
+    },
+    {
+     "fr": "Dans ma famille, il y a deux hommes, un acteur et un infirmier.",
+     "en": "In my family, there are two men, an actor and a nurse.",
+     "zh": "我家有两个男人，一个是演员，一个是护士。"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "word": "l'appartement (m.)",
+   "ipa": "/la.paʁ.tə.mɑ̃/",
+   "zh": "公寓",
+   "en": "flat, apartment",
+   "vocabTrack": 32
+  },
+  {
+   "word": "la mer",
+   "ipa": "/la mɛʁ/",
+   "zh": "大海",
+   "en": "sea",
+   "vocabTrack": 32
+  },
+  {
+   "word": "la plage",
+   "ipa": "/la plaʒ/",
+   "zh": "沙滩；海滩",
+   "en": "beach",
+   "vocabTrack": 32
+  },
+  {
+   "word": "le quartier",
+   "ipa": "/lə kaʁ.tje/",
+   "zh": "街区；社区",
+   "en": "neighbourhood",
+   "vocabTrack": 32
+  },
+  {
+   "word": "la rue",
+   "ipa": "/la ʁy/",
+   "zh": "街；街道",
+   "en": "street",
+   "vocabTrack": 32
+  },
+  {
+   "word": "l'université (f.)",
+   "ipa": "/ly.ni.vɛʁ.si.te/",
+   "zh": "大学",
+   "en": "university",
+   "vocabTrack": 32
+  },
+  {
+   "word": "la montagne",
+   "ipa": "/la mɔ̃.taɲ/",
+   "zh": "山；山区",
+   "en": "mountain(s)"
+  },
+  {
+   "word": "la neige",
+   "ipa": "/la nɛʒ/",
+   "zh": "雪",
+   "en": "snow"
+  },
+  {
+   "word": "le restaurant",
+   "ipa": "/lə ʁɛs.tɔ.ʁɑ̃/",
+   "zh": "餐厅",
+   "en": "restaurant"
+  },
+  {
+   "word": "l'hôpital (m.)",
+   "ipa": "/lo.pi.tal/",
+   "zh": "医院",
+   "en": "hospital"
+  },
+  {
+   "word": "où",
+   "ipa": "/u/",
+   "zh": "哪里（Tu habites où ?）",
+   "en": "where"
+  },
+  {
+   "word": "dans",
+   "ipa": "/dɑ̃/",
+   "zh": "在……里面：dans un quartier, dans une rue",
+   "en": "in"
+  },
+  {
+   "word": "avec",
+   "ipa": "/a.vɛk/",
+   "zh": "和……一起",
+   "en": "with"
+  },
+  {
+   "word": "chez",
+   "ipa": "/ʃe/",
+   "zh": "在……家：chez moi, chez lui",
+   "en": "at (someone's) home"
+  },
+  {
+   "word": "il y a",
+   "ipa": "/i.lj‿a/",
+   "zh": "有；存在（À Nice, il y a la mer）",
+   "en": "there is, there are"
+  },
+  {
+   "word": "c'est / ce sont",
+   "ipa": "/sɛ/ /sə sɔ̃/",
+   "zh": "这是 / 这些是",
+   "en": "it is / they are"
+  },
+  {
+   "word": "maintenant",
+   "ipa": "/mɛ̃t.nɑ̃/",
+   "zh": "现在",
+   "en": "now"
+  },
+  {
+   "word": "on",
+   "ipa": "/ɔ̃/",
+   "zh": "我们（口语，= nous，动词用第三人称单数）",
+   "en": "we (informal); one"
+  },
+  {
+   "word": "un, une, des",
+   "ipa": "/œ̃ yn de/",
+   "zh": "不定冠词：阳性单数、阴性单数、复数（一个、一些）",
+   "en": "a, an, some (indefinite articles)"
+  },
+  {
+   "word": "sympa",
+   "ipa": "/sɛ̃.pa/",
+   "zh": "不错的；友好的（口语）",
+   "en": "nice, friendly"
+  },
+  {
+   "word": "calme",
+   "ipa": "/kalm/",
+   "zh": "安静的",
+   "en": "quiet, calm"
+  },
+  {
+   "word": "beau / belle",
+   "ipa": "/bo/ /bɛl/",
+   "zh": "漂亮的；美的",
+   "en": "beautiful"
+  },
+  {
+   "word": "super",
+   "ipa": "/sy.pɛʁ/",
+   "zh": "很棒的；太好了",
+   "en": "great, super"
+  },
+  {
+   "word": "très",
+   "ipa": "/tʁɛ/",
+   "zh": "很；非常",
+   "en": "very"
+  },
+  {
+   "word": "ça va",
+   "ipa": "/sa va/",
+   "zh": "还好；你好吗？（Ça va ?）",
+   "en": "I'm fine; how are you?"
+  },
+  {
+   "word": "la photo",
+   "ipa": "/la fo.to/",
+   "zh": "照片",
+   "en": "photo"
+  },
+  {
+   "word": "un ami / une amie",
+   "ipa": "/œ̃.n‿a.mi/ /y.n‿a.mi/",
+   "zh": "朋友（男 / 女）",
+   "en": "a friend"
+  },
+  {
+   "word": "l'instrument de musique (m.)",
+   "ipa": "/lɛ̃s.tʁy.mɑ̃ də my.zik/",
+   "zh": "乐器",
+   "en": "musical instrument",
+   "vocabTrack": 32
+  },
+  {
+   "word": "la guitare",
+   "ipa": "/la ɡi.taʁ/",
+   "zh": "吉他",
+   "en": "guitar",
+   "vocabTrack": 32
+  },
+  {
+   "word": "le piano",
+   "ipa": "/lə pja.no/",
+   "zh": "钢琴",
+   "en": "piano",
+   "vocabTrack": 32
+  },
+  {
+   "word": "le film",
+   "ipa": "/lə film/",
+   "zh": "电影（一部片子）",
+   "en": "film",
+   "vocabTrack": 32
+  },
+  {
+   "word": "la place (de cinéma)",
+   "ipa": "/la plas də si.ne.ma/",
+   "zh": "（电影）票；座位",
+   "en": "(cinema) ticket; seat",
+   "vocabTrack": 32
+  },
+  {
+   "word": "la danse",
+   "ipa": "/la dɑ̃s/",
+   "zh": "舞蹈",
+   "en": "dance, dancing",
+   "vocabTrack": 32
+  },
+  {
+   "word": "danser",
+   "ipa": "/dɑ̃.se/",
+   "zh": "跳舞",
+   "en": "to dance",
+   "vocabTrack": 32
+  },
+  {
+   "word": "la marche",
+   "ipa": "/la maʁʃ/",
+   "zh": "徒步；步行",
+   "en": "walking",
+   "vocabTrack": 32
+  },
+  {
+   "word": "marcher",
+   "ipa": "/maʁ.ʃe/",
+   "zh": "走路；徒步",
+   "en": "to walk",
+   "vocabTrack": 32
+  },
+  {
+   "word": "la natation",
+   "ipa": "/la na.ta.sjɔ̃/",
+   "zh": "游泳（运动）",
+   "en": "swimming",
+   "vocabTrack": 32
+  },
+  {
+   "word": "nager",
+   "ipa": "/na.ʒe/",
+   "zh": "游泳",
+   "en": "to swim",
+   "vocabTrack": 32
+  },
+  {
+   "word": "le ski",
+   "ipa": "/lə ski/",
+   "zh": "滑雪（运动）",
+   "en": "skiing",
+   "vocabTrack": 32
+  },
+  {
+   "word": "skier",
+   "ipa": "/skje/",
+   "zh": "滑雪",
+   "en": "to ski",
+   "vocabTrack": 32
+  },
+  {
+   "word": "adorer",
+   "ipa": "/a.dɔ.ʁe/",
+   "zh": "非常喜欢；热爱",
+   "en": "to love, to adore"
+  },
+  {
+   "word": "détester",
+   "ipa": "/de.tɛs.te/",
+   "zh": "讨厌",
+   "en": "to hate"
+  },
+  {
+   "word": "ne … pas",
+   "ipa": "/nə pa/",
+   "zh": "不（否定，元音前用 n'）：elle n'aime pas",
+   "en": "not"
+  },
+  {
+   "word": "mais",
+   "ipa": "/mɛ/",
+   "zh": "但是",
+   "en": "but"
+  },
+  {
+   "word": "travailler",
+   "ipa": "/tʁa.va.je/",
+   "zh": "工作",
+   "en": "to work"
+  },
+  {
+   "word": "étudier",
+   "ipa": "/e.ty.dje/",
+   "zh": "学习；上学",
+   "en": "to study"
+  },
+  {
+   "word": "écouter",
+   "ipa": "/e.ku.te/",
+   "zh": "听",
+   "en": "to listen (to)"
+  },
+  {
+   "word": "regarder",
+   "ipa": "/ʁə.ɡaʁ.de/",
+   "zh": "看；观看",
+   "en": "to watch, to look at"
+  },
+  {
+   "word": "jouer",
+   "ipa": "/ʒwe/",
+   "zh": "演奏；玩（jouer du piano 弹钢琴）",
+   "en": "to play"
+  },
+  {
+   "word": "faire",
+   "ipa": "/fɛʁ/",
+   "zh": "做（faire du ski 滑雪）",
+   "en": "to do, to make"
+  },
+  {
+   "word": "beaucoup (de)",
+   "ipa": "/bo.ku də/",
+   "zh": "很多（beaucoup de films）",
+   "en": "a lot (of)"
+  },
+  {
+   "word": "le week-end",
+   "ipa": "/lə wi.kɛnd/",
+   "zh": "周末",
+   "en": "weekend"
+  },
+  {
+   "word": "enchanté / enchantée",
+   "ipa": "/ɑ̃.ʃɑ̃.te/",
+   "zh": "幸会；很高兴认识你",
+   "en": "pleased to meet you"
+  },
+  {
+   "word": "la famille",
+   "ipa": "/la fa.mij/",
+   "zh": "家庭；家人",
+   "en": "family"
+  },
+  {
+   "word": "les grands-parents",
+   "ipa": "/le ɡʁɑ̃.pa.ʁɑ̃/",
+   "zh": "祖父母；外祖父母",
+   "en": "grandparents",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la grand-mère",
+   "ipa": "/la ɡʁɑ̃.mɛʁ/",
+   "zh": "奶奶；外婆",
+   "en": "grandmother",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le grand-père",
+   "ipa": "/lə ɡʁɑ̃.pɛʁ/",
+   "zh": "爷爷；外公",
+   "en": "grandfather",
+   "vocabTrack": 40
+  },
+  {
+   "word": "les parents",
+   "ipa": "/le pa.ʁɑ̃/",
+   "zh": "父母",
+   "en": "parents",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la mère (maman)",
+   "ipa": "/la mɛʁ/ /ma.mɑ̃/",
+   "zh": "母亲（妈妈）",
+   "en": "mother (mum)",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le père (papa)",
+   "ipa": "/lə pɛʁ/ /pa.pa/",
+   "zh": "父亲（爸爸）",
+   "en": "father (dad)",
+   "vocabTrack": 40
+  },
+  {
+   "word": "les enfants",
+   "ipa": "/le.z‿ɑ̃.fɑ̃/",
+   "zh": "孩子们；子女",
+   "en": "children",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le fils",
+   "ipa": "/lə fis/",
+   "zh": "儿子（s 要发音）",
+   "en": "son",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la fille (unique)",
+   "ipa": "/la fij y.nik/",
+   "zh": "女儿（独生女）；fils unique 独生子",
+   "en": "daughter (only child)",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le frère",
+   "ipa": "/lə fʁɛʁ/",
+   "zh": "兄弟；哥哥；弟弟",
+   "en": "brother",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la sœur",
+   "ipa": "/la sœʁ/",
+   "zh": "姐妹；姐姐；妹妹",
+   "en": "sister",
+   "vocabTrack": 40
+  },
+  {
+   "word": "les petits-enfants",
+   "ipa": "/le pə.ti.z‿ɑ̃.fɑ̃/",
+   "zh": "孙辈（孙子孙女、外孙外孙女）",
+   "en": "grandchildren",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le petit-fils",
+   "ipa": "/lə pə.ti.fis/",
+   "zh": "孙子；外孙",
+   "en": "grandson",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la petite-fille",
+   "ipa": "/la pə.tit.fij/",
+   "zh": "孙女；外孙女",
+   "en": "granddaughter",
+   "vocabTrack": 40
+  },
+  {
+   "word": "l'oncle (m.)",
+   "ipa": "/lɔ̃kl/",
+   "zh": "叔叔；伯伯；舅舅",
+   "en": "uncle",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la tante",
+   "ipa": "/la tɑ̃t/",
+   "zh": "姑妈；姨妈；婶婶",
+   "en": "aunt",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le/la cousin(e)",
+   "ipa": "/ku.zɛ̃/ /ku.zin/",
+   "zh": "堂/表兄弟；堂/表姐妹",
+   "en": "cousin",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le neveu",
+   "ipa": "/lə nə.vø/",
+   "zh": "侄子；外甥",
+   "en": "nephew",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la nièce",
+   "ipa": "/la njɛs/",
+   "zh": "侄女；外甥女",
+   "en": "niece",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la belle-famille",
+   "ipa": "/la bɛl.fa.mij/",
+   "zh": "配偶（或伴侣）的家人；婆家 / 岳家",
+   "en": "in-laws"
+  },
+  {
+   "word": "célibataire",
+   "ipa": "/se.li.ba.tɛʁ/",
+   "zh": "单身的",
+   "en": "single",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le mariage",
+   "ipa": "/lə ma.ʁjaʒ/",
+   "zh": "婚礼；婚姻",
+   "en": "wedding; marriage",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le mari",
+   "ipa": "/lə ma.ʁi/",
+   "zh": "丈夫",
+   "en": "husband",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la femme",
+   "ipa": "/la fam/",
+   "zh": "妻子（也指女人）",
+   "en": "wife",
+   "vocabTrack": 40
+  },
+  {
+   "word": "marié(e)",
+   "ipa": "/ma.ʁje/",
+   "zh": "已婚的",
+   "en": "married",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le/la petit(e) ami(e)",
+   "ipa": "/pə.ti.t‿a.mi/",
+   "zh": "男朋友 / 女朋友",
+   "en": "boyfriend / girlfriend",
+   "vocabTrack": 40
+  },
+  {
+   "word": "mon, ma, mes",
+   "ipa": "/mɔ̃ ma me/",
+   "zh": "我的（阳性单数、阴性单数、复数）",
+   "en": "my"
+  },
+  {
+   "word": "ton, ta, tes",
+   "ipa": "/tɔ̃ ta te/",
+   "zh": "你的",
+   "en": "your (informal)"
+  },
+  {
+   "word": "son, sa, ses",
+   "ipa": "/sɔ̃ sa se/",
+   "zh": "他的；她的（随后面名词变化）",
+   "en": "his; her"
+  },
+  {
+   "word": "notre, nos",
+   "ipa": "/nɔtʁ no/",
+   "zh": "我们的（单数、复数）",
+   "en": "our"
+  },
+  {
+   "word": "votre, vos",
+   "ipa": "/vɔtʁ vo/",
+   "zh": "您的；你们的（单数、复数）",
+   "en": "your (formal / plural)"
+  },
+  {
+   "word": "leur, leurs",
+   "ipa": "/lœʁ/",
+   "zh": "他们的（单数、复数）",
+   "en": "their"
+  },
+  {
+   "word": "de",
+   "ipa": "/də/",
+   "zh": "……的（表示所属）：le frère de Sofia",
+   "en": "of; 's"
+  },
+  {
+   "word": "pas de",
+   "ipa": "/pa də/",
+   "zh": "没有（否定句代替 un/une/des）：Je n'ai pas de frères",
+   "en": "no, not any"
+  },
+  {
+   "word": "qui",
+   "ipa": "/ki/",
+   "zh": "谁（On invite qui ?）",
+   "en": "who"
+  },
+  {
+   "word": "combien (de)",
+   "ipa": "/kɔ̃.bjɛ̃ də/",
+   "zh": "多少（Il a combien de frères ?）",
+   "en": "how many, how much"
+  },
+  {
+   "word": "ou",
+   "ipa": "/u/",
+   "zh": "或者",
+   "en": "or"
+  },
+  {
+   "word": "voici",
+   "ipa": "/vwa.si/",
+   "zh": "这是（介绍人或物）",
+   "en": "here is, this is"
+  },
+  {
+   "word": "inviter",
+   "ipa": "/ɛ̃.vi.te/",
+   "zh": "邀请",
+   "en": "to invite"
+  },
+  {
+   "word": "un invité",
+   "ipa": "/œ̃.n‿ɛ̃.vi.te/",
+   "zh": "客人；宾客",
+   "en": "a guest"
+  },
+  {
+   "word": "préparer",
+   "ipa": "/pʁe.pa.ʁe/",
+   "zh": "准备",
+   "en": "to prepare"
+  },
+  {
+   "word": "rencontrer",
+   "ipa": "/ʁɑ̃.kɔ̃.tʁe/",
+   "zh": "遇见；认识",
+   "en": "to meet"
+  },
+  {
+   "word": "libre",
+   "ipa": "/libʁ/",
+   "zh": "有空的；自由的",
+   "en": "free, available"
+  },
+  {
+   "word": "important / importante",
+   "ipa": "/ɛ̃.pɔʁ.tɑ̃/ /ɛ̃.pɔʁ.tɑ̃t/",
+   "zh": "重要的",
+   "en": "important"
+  },
+  {
+   "word": "bienvenue",
+   "ipa": "/bjɛ̃.və.ny/",
+   "zh": "欢迎",
+   "en": "welcome"
+  },
+  {
+   "word": "la profession",
+   "ipa": "/la pʁɔ.fɛ.sjɔ̃/",
+   "zh": "职业",
+   "en": "profession, job"
+  },
+  {
+   "word": "l'actrice",
+   "ipa": "/lak.tʁis/",
+   "zh": "女演员（阳性：l'acteur）",
+   "en": "actress",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le coiffeur",
+   "ipa": "/lə kwa.fœʁ/",
+   "zh": "理发师（男）",
+   "en": "hairdresser (m.)",
+   "vocabTrack": 40
+  },
+  {
+   "word": "la coiffeuse",
+   "ipa": "/la kwa.føz/",
+   "zh": "理发师（女）",
+   "en": "hairdresser (f.)",
+   "vocabTrack": 40
+  },
+  {
+   "word": "l'étudiant(e)",
+   "ipa": "/le.ty.djɑ̃/ /le.ty.djɑ̃t/",
+   "zh": "大学生（男 / 女）",
+   "en": "student",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le/la fleuriste",
+   "ipa": "/flœ.ʁist/",
+   "zh": "花店老板；花艺师",
+   "en": "florist",
+   "vocabTrack": 40
+  },
+  {
+   "word": "l'infirmier",
+   "ipa": "/lɛ̃.fiʁ.mje/",
+   "zh": "护士（男）",
+   "en": "nurse (m.)",
+   "vocabTrack": 40
+  },
+  {
+   "word": "l'infirmière",
+   "ipa": "/lɛ̃.fiʁ.mjɛʁ/",
+   "zh": "护士（女）",
+   "en": "nurse (f.)",
+   "vocabTrack": 40
+  },
+  {
+   "word": "l'informaticien(ne)",
+   "ipa": "/lɛ̃.fɔʁ.ma.ti.sjɛ̃/ /lɛ̃.fɔʁ.ma.ti.sjɛn/",
+   "zh": "IT 工程师；计算机技术人员",
+   "en": "computer scientist, IT specialist",
+   "vocabTrack": 40
+  },
+  {
+   "word": "le/la professeur(e)",
+   "ipa": "/pʁɔ.fɛ.sœʁ/",
+   "zh": "老师；教授",
+   "en": "teacher; professor",
+   "vocabTrack": 40
+  }
+ ]
+}

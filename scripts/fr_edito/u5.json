@@ -1,0 +1,1932 @@
+{
+ "unit": 5,
+ "sets": [
+  {
+   "title": "5A La mode est à nous !",
+   "titleZh": "5A 时尚属于我们！（Olivia 的博客：Vinted）",
+   "page": 74,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Aujourd'hui, je parle de… Vinted.",
+     "en": "Today I'm talking about… Vinted.",
+     "zh": "今天我来聊聊…… Vinted。"
+    },
+    {
+     "fr": "Qu'est-ce que c'est ?",
+     "en": "What is it?",
+     "zh": "这是什么？"
+    },
+    {
+     "fr": "C'est une application pour acheter ou vendre des vêtements et des accessoires d'occasion.",
+     "en": "It's an app for buying or selling second-hand clothes and accessories.",
+     "zh": "这是一个买卖二手衣服和配饰的应用。"
+    },
+    {
+     "fr": "Génial, non ?",
+     "en": "Great, isn't it?",
+     "zh": "很棒，对吧？"
+    },
+    {
+     "fr": "Moi, j'achète beaucoup de vêtements sur Vinted : des jeans, des jupes, des robes, des tee-shirts !",
+     "en": "I buy lots of clothes on Vinted: jeans, skirts, dresses, T-shirts!",
+     "zh": "我在 Vinted 上买很多衣服：牛仔裤、半身裙、连衣裙、T 恤！"
+    },
+    {
+     "fr": "C'est facile et ce n'est pas cher !",
+     "en": "It's easy and it's not expensive!",
+     "zh": "很方便，而且不贵！"
+    },
+    {
+     "fr": "Par exemple, le prix de ma robe noire et de ma jupe bleue : 5 €.",
+     "en": "For example, the price of my black dress and my blue skirt: €5.",
+     "zh": "比如，我的黑色连衣裙和蓝色半身裙的价格：5 欧元。"
+    },
+    {
+     "fr": "Elles sont simples, mais elles sont élégantes !",
+     "en": "They're simple, but they're elegant!",
+     "zh": "它们很简单，但很优雅！"
+    },
+    {
+     "fr": "Le prix de mon pantalon blanc, 7 € et ma veste en cuir… 50 € !",
+     "en": "The price of my white trousers, €7, and my leather jacket… €50!",
+     "zh": "我的白色长裤 7 欧元，我的皮夹克…… 50 欧元！"
+    },
+    {
+     "fr": "C'est bon marché !",
+     "en": "That's cheap!",
+     "zh": "真便宜！"
+    },
+    {
+     "fr": "Mon frère achète aussi ses vêtements sur Vinted : des chemises, des shorts, des pulls, des costumes et des cravates.",
+     "en": "My brother also buys his clothes on Vinted: shirts, shorts, jumpers, suits and ties.",
+     "zh": "我哥哥也在 Vinted 上买衣服：衬衫、短裤、毛衣、西装和领带。"
+    },
+    {
+     "fr": "Il adore la mode et les styles différents.",
+     "en": "He loves fashion and different styles.",
+     "zh": "他非常喜欢时尚和各种不同的风格。"
+    },
+    {
+     "fr": "Un jour, il porte un jean bleu ou un jean noir avec un tee-shirt en coton et des baskets.",
+     "en": "One day he wears blue jeans or black jeans with a cotton T-shirt and trainers.",
+     "zh": "有一天，他穿蓝色或黑色牛仔裤，配棉 T 恤和运动鞋。"
+    },
+    {
+     "fr": "Un jour, il met un costume élégant.",
+     "en": "Another day he puts on an elegant suit.",
+     "zh": "另一天，他穿上一套优雅的西装。"
+    },
+    {
+     "fr": "Avec mon frère, nous aimons acheter sur Vinted, mais nous vendons aussi beaucoup.",
+     "en": "My brother and I like buying on Vinted, but we also sell a lot.",
+     "zh": "我和哥哥喜欢在 Vinted 上买东西，不过我们也卖很多。"
+    },
+    {
+     "fr": "Nous mettons nos vêtements 5 ou 6 mois et après on change !",
+     "en": "We wear our clothes for 5 or 6 months and then we change!",
+     "zh": "我们的衣服穿 5、6 个月，然后就换！"
+    },
+    {
+     "fr": "Donc, avec l'application, on achète et on ne vend pas cher…",
+     "en": "So, with the app, we buy and we sell cheaply…",
+     "zh": "所以，用这个应用，我们买得便宜，卖得也不贵……"
+    },
+    {
+     "fr": "Au fait ! Sur Vinted, il y a aussi des accessoires : des chaussures, des ceintures, des lunettes de soleil, des sacs à main et des bijoux !",
+     "en": "By the way! On Vinted there are also accessories: shoes, belts, sunglasses, handbags and jewellery!",
+     "zh": "对了！Vinted 上也有配饰：鞋子、腰带、太阳镜、手提包和首饰！"
+    }
+   ]
+  },
+  {
+   "title": "5B Un styliste personnel",
+   "titleZh": "5B 私人造型师（Flore 的衣服盒子）",
+   "page": 75,
+   "tracks": [
+    73
+   ],
+   "segments": [
+    {
+     "fr": "Oh, mais qu'est-ce que c'est, Flore ?",
+     "en": "Oh, but what's that, Flore?",
+     "zh": "哦，这是什么呀，Flore？",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "C'est ma box de vêtements !",
+     "en": "It's my clothes box!",
+     "zh": "这是我的衣服盒子！",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Pardon ?",
+     "en": "Sorry?",
+     "zh": "什么？",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Ma box de « La Malle française » !",
+     "en": "My box from \"La Malle française\"!",
+     "zh": "我在 « La Malle française » 订的盒子！",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Mais, qu'est-ce que c'est ?",
+     "en": "But what is it?",
+     "zh": "可那是什么呢？",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "C'est un service de shopping en ligne avec un styliste !",
+     "en": "It's an online shopping service with a stylist!",
+     "zh": "是一种配有造型师的网上购物服务！",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Et comment ça marche ?",
+     "en": "And how does it work?",
+     "zh": "那它是怎么运作的？",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Sur le site, tu choisis ta taille, tes styles préférés, et tu parles 10 minutes au téléphone avec un styliste.",
+     "en": "On the website, you choose your size, your favourite styles, and you talk to a stylist on the phone for 10 minutes.",
+     "zh": "在网站上，你选好尺码和喜欢的风格，再和造型师通 10 分钟电话。",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Mais qui choisit les articles ?",
+     "en": "But who chooses the items?",
+     "zh": "那是谁来挑选商品呢？",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Ben… Le ou la styliste !",
+     "en": "Well… the stylist!",
+     "zh": "嗯…… 造型师呀（男的或女的）！",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Tu aimes, tu achètes, tu n'aimes pas, tu n'achètes pas !",
+     "en": "If you like it, you buy it; if you don't like it, you don't buy it!",
+     "zh": "喜欢就买，不喜欢就不买！",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Intéressant !",
+     "en": "Interesting!",
+     "zh": "有意思！",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Regarde dans ma box, il y a une robe longue, une veste courte en jean, des bottes et un chapeau.",
+     "en": "Look in my box: there's a long dress, a short denim jacket, boots and a hat.",
+     "zh": "你看我的盒子里，有一条长连衣裙、一件牛仔短外套、一双靴子和一顶帽子。",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Et il y a aussi un jean avec un gilet court en laine et un manteau long.",
+     "en": "And there's also a pair of jeans with a short wool cardigan and a long coat.",
+     "zh": "还有一条牛仔裤，配一件羊毛短开衫和一件长大衣。",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Le manteau gris ?",
+     "en": "The grey coat?",
+     "zh": "那件灰色大衣？",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Oui, j'adore le manteau, mais je n'aime pas le pull, il ne me plaît pas.",
+     "en": "Yes, I love the coat, but I don't like the jumper, it doesn't appeal to me.",
+     "zh": "对，我很喜欢这件大衣，但我不喜欢这件毛衣，它不合我意。",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Tu fais quelle taille ?",
+     "en": "What size are you?",
+     "zh": "你穿多大码？",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Je fais du 38, pourquoi ?",
+     "en": "I'm a 38, why?",
+     "zh": "我穿 38 码，怎么了？",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Parce qu'il me plaît le pull et je fais aussi du 38.",
+     "en": "Because I like the jumper and I'm a 38 too.",
+     "zh": "因为我喜欢这件毛衣，而且我也穿 38 码。",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Et tu aimes les chaussures grises ?",
+     "en": "And do you like the grey shoes?",
+     "zh": "那你喜欢这双灰色的鞋吗？",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Je déteste la couleur. Quelle horreur !",
+     "en": "I hate the colour. How awful!",
+     "zh": "我讨厌这个颜色。太难看了！",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Ah oui ? Moi je trouve ça joli, et le gris, c'est à la mode !",
+     "en": "Really? I think they're pretty, and grey is in fashion!",
+     "zh": "是吗？我觉得挺好看的，而且灰色很流行！",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Tu chausses du combien ?",
+     "en": "What shoe size are you?",
+     "zh": "你穿多大码的鞋？",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Je chausse du 39.",
+     "en": "I take a 39.",
+     "zh": "我穿 39 码。",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Ah, moi je fais du 38.",
+     "en": "Ah, I'm a 38.",
+     "zh": "啊，我穿 38 码。",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Mais mets le pull pour voir !",
+     "en": "But put the jumper on so we can see!",
+     "zh": "不过你把毛衣穿上看看！",
+     "speaker": "Flore"
+    },
+    {
+     "fr": "Voilà.",
+     "en": "There.",
+     "zh": "好了。",
+     "speaker": "Zoé"
+    },
+    {
+     "fr": "Il te va bien !",
+     "en": "It suits you!",
+     "zh": "你穿很合适！",
+     "speaker": "Flore"
+    }
+   ]
+  },
+  {
+   "title": "5C Une saison, un vêtement",
+   "titleZh": "5C 一季一件衣服（缝纫编织工坊）",
+   "page": 76,
+   "tracks": [
+    74
+   ],
+   "segments": [
+    {
+     "fr": "Bonjour, je téléphone pour les cours de couture et de tricot.",
+     "en": "Hello, I'm calling about the sewing and knitting classes.",
+     "zh": "您好，我打电话是想问缝纫和编织课。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Oui, bonjour, monsieur.",
+     "en": "Yes, hello, sir.",
+     "zh": "好的，先生您好。",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Je voudrais des informations.",
+     "en": "I'd like some information.",
+     "zh": "我想了解一些信息。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Qu'est-ce que vous proposez dans votre atelier ?",
+     "en": "What do you offer in your workshop?",
+     "zh": "你们工坊提供什么课程？",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Nous proposons de faire un vêtement par saison, du 1er septembre au 30 juillet.",
+     "en": "We offer to make one garment per season, from 1 September to 30 July.",
+     "zh": "我们每个季节做一件衣服，从 9 月 1 日到 7 月 30 日。",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Par exemple, en été, nous proposons de faire une robe ou une jupe, en automne nous faisons un imperméable,",
+     "en": "For example, in summer we offer to make a dress or a skirt, in autumn we make a raincoat,",
+     "zh": "比如，夏天我们做一条连衣裙或半身裙，秋天做一件雨衣，",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "en hiver, nous tricotons un pull et au printemps nous faisons un pantalon.",
+     "en": "in winter we knit a jumper and in spring we make a pair of trousers.",
+     "zh": "冬天织一件毛衣，春天做一条长裤。",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Et pour le cours début septembre ?",
+     "en": "And for the class at the beginning of September?",
+     "zh": "那 9 月初的课呢？",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Début septembre, c'est l'été, il fait chaud ici, il fait 30 degrés, on va faire une jupe.",
+     "en": "Early September is summer, it's hot here, it's 30 degrees, we're going to make a skirt.",
+     "zh": "9 月初还是夏天，这里很热，有 30 度，我们要做一条半身裙。",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Parfait, ma femme et mes filles vont être contentes !",
+     "en": "Perfect, my wife and daughters are going to be happy!",
+     "zh": "太好了，我妻子和女儿们会很高兴的！",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Vous aussi, parce qu'en hiver, nous allons tricoter un pull pour homme.",
+     "en": "You too, because in winter we're going to knit a men's jumper.",
+     "zh": "您也会的，因为冬天我们要织一件男式毛衣。",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Un pull chaud parce que dans notre région, il fait froid et il neige !",
+     "en": "A warm jumper, because in our region it's cold and it snows!",
+     "zh": "一件暖和的毛衣，因为我们这个地区又冷又下雪！",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Oui, et l'hiver va être difficile, il va faire moins 10 degrés !",
+     "en": "Yes, and the winter is going to be hard, it's going to be minus 10 degrees!",
+     "zh": "是啊，今年冬天会很难熬，气温会到零下 10 度！",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Et l'imperméable, c'est pour homme ou pour femme ?",
+     "en": "And the raincoat, is it for men or for women?",
+     "zh": "那雨衣是男式的还是女式的？",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Vous choisissez !",
+     "en": "You choose!",
+     "zh": "您来选！",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Alors, je choisis pour homme, parce que je n'ai pas d'imperméable.",
+     "en": "Then I choose men's, because I don't have a raincoat.",
+     "zh": "那我选男式的，因为我没有雨衣。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Quand il pleut, j'ai un parapluie mais un imperméable, c'est pratique aussi quand il y a du vent ou des orages !",
+     "en": "When it rains I have an umbrella, but a raincoat is also handy when it's windy or stormy!",
+     "zh": "下雨的时候我有伞，不过刮风或有雷雨的时候，雨衣也很实用！",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Oui !",
+     "en": "Yes!",
+     "zh": "是的！",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Et comment je fais pour l'inscription ?",
+     "en": "And how do I sign up?",
+     "zh": "那我怎么报名呢？",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Vous allez sur notre site internet ou vous venez à l'atelier.",
+     "en": "You go to our website or you come to the workshop.",
+     "zh": "您可以上我们的网站，或者来工坊。",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Je viens à l'atelier, je préfère.",
+     "en": "I'll come to the workshop, I prefer that.",
+     "zh": "我去工坊吧，我更喜欢这样。",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "C'est possible demain ?",
+     "en": "Is tomorrow possible?",
+     "zh": "明天可以吗？",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Non, demain, je vais fermer l'atelier, j'ai beaucoup de travail, une robe à finir pour demain soir.",
+     "en": "No, tomorrow I'm going to close the workshop; I have a lot of work, a dress to finish by tomorrow evening.",
+     "zh": "不行，明天我要关门，我有很多活儿，有条连衣裙明晚前要做完。",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "C'est possible lundi matin ou aujourd'hui !",
+     "en": "Monday morning or today is possible!",
+     "zh": "周一上午或者今天可以！",
+     "speaker": "La femme"
+    },
+    {
+     "fr": "Ah, aujourd'hui, c'est parfait !",
+     "en": "Ah, today is perfect!",
+     "zh": "啊，今天正好！",
+     "speaker": "L'homme"
+    },
+    {
+     "fr": "Il y a deux ou trois nuages mais il fait beau, je vais venir à pied.",
+     "en": "There are two or three clouds but the weather is nice; I'm going to come on foot.",
+     "zh": "天上有两三朵云，不过天气很好，我走路过去。",
+     "speaker": "L'homme"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : des vêtements pour un mariage",
+   "titleZh": "5 单元小结：为婚礼买衣服",
+   "page": 78,
+   "tracks": [
+    79
+   ],
+   "segments": [
+    {
+     "fr": "Bonjour, messieurs-dames.",
+     "en": "Hello, sir, madam.",
+     "zh": "先生、女士，你们好。",
+     "speaker": "Le vendeur"
+    },
+    {
+     "fr": "Bonjour, monsieur.",
+     "en": "Hello, sir.",
+     "zh": "您好，先生。",
+     "speaker": "La cliente"
+    },
+    {
+     "fr": "Mon mari et moi, nous cherchons des vêtements pour un mariage.",
+     "en": "My husband and I are looking for clothes for a wedding.",
+     "zh": "我和我丈夫想找参加婚礼穿的衣服。",
+     "speaker": "La cliente"
+    },
+    {
+     "fr": "Notre neveu va se marier début juin.",
+     "en": "Our nephew is getting married at the beginning of June.",
+     "zh": "我们的侄子 6 月初要结婚。",
+     "speaker": "La cliente"
+    },
+    {
+     "fr": "Des vêtements élégants alors… un costume pour monsieur et pour vous, madame,",
+     "en": "Elegant clothes then… a suit for the gentleman, and for you, madam,",
+     "zh": "那就要优雅的衣服…… 先生穿西装，那您呢，女士，",
+     "speaker": "Le vendeur"
+    },
+    {
+     "fr": "vous préférez une robe longue ou un pantalon avec une veste ?",
+     "en": "do you prefer a long dress or trousers with a jacket?",
+     "zh": "您更喜欢长连衣裙，还是长裤配外套？",
+     "speaker": "Le vendeur"
+    },
+    {
+     "fr": "Les robes longues, je trouve ça joli et c'est à la mode.",
+     "en": "I think long dresses are pretty and they're in fashion.",
+     "zh": "我觉得长连衣裙很好看，而且很流行。",
+     "speaker": "La cliente"
+    },
+    {
+     "fr": "Et à Nice, début juin, il va faire chaud, alors je préfère une robe.",
+     "en": "And in Nice, in early June, it's going to be hot, so I prefer a dress.",
+     "zh": "而且 6 月初的尼斯会很热，所以我更想要连衣裙。",
+     "speaker": "La cliente"
+    },
+    {
+     "fr": "Et vous, monsieur, vous préférez un costume gris, bleu ou beige ?",
+     "en": "And you, sir, do you prefer a grey, blue or beige suit?",
+     "zh": "那您呢，先生，您更喜欢灰色、蓝色还是米色的西装？",
+     "speaker": "Le vendeur"
+    },
+    {
+     "fr": "Au printemps, je n'aime pas porter des vêtements gris.",
+     "en": "In spring, I don't like wearing grey clothes.",
+     "zh": "春天我不喜欢穿灰色的衣服。",
+     "speaker": "Le client"
+    },
+    {
+     "fr": "Alors, un costume beige ou bleu, s'il vous plaît.",
+     "en": "So, a beige or blue suit, please.",
+     "zh": "所以请给我一套米色或蓝色的西装。",
+     "speaker": "Le client"
+    },
+    {
+     "fr": "D'accord. Vous faites quelle taille ?",
+     "en": "All right. What size are you?",
+     "zh": "好的。你们穿多大码？",
+     "speaker": "Le vendeur"
+    },
+    {
+     "fr": "Moi, je fais du 44.",
+     "en": "I'm a 44.",
+     "zh": "我穿 44 码。",
+     "speaker": "Le client"
+    },
+    {
+     "fr": "Et moi, je fais du 40.",
+     "en": "And I'm a 40.",
+     "zh": "我穿 40 码。",
+     "speaker": "La cliente"
+    },
+    {
+     "fr": "Très bien. Ah ! Monsieur, nous vendons aussi des chaussures avec les costumes.",
+     "en": "Very good. Ah! Sir, we also sell shoes to go with the suits.",
+     "zh": "很好。啊！先生，我们也卖搭配西装的鞋子。",
+     "speaker": "Le vendeur"
+    },
+    {
+     "fr": "Parfait ! Des chaussures noires, s'il vous plaît.",
+     "en": "Perfect! Black shoes, please.",
+     "zh": "太好了！请给我黑色的鞋。",
+     "speaker": "Le client"
+    },
+    {
+     "fr": "Vous chaussez du combien ?",
+     "en": "What shoe size are you?",
+     "zh": "您穿多大码的鞋？",
+     "speaker": "Le vendeur"
+    },
+    {
+     "fr": "Je chausse du 45.",
+     "en": "I take a 45.",
+     "zh": "我穿 45 码。",
+     "speaker": "Le client"
+    },
+    {
+     "fr": "La robe te va bien, Rose !",
+     "en": "The dress suits you, Rose!",
+     "zh": "这条裙子你穿很合适，Rose！",
+     "speaker": "Le client"
+    },
+    {
+     "fr": "Merci ! Et toi, quel costume tu préfères ?",
+     "en": "Thanks! And you, which suit do you prefer?",
+     "zh": "谢谢！你呢，你更喜欢哪套西装？",
+     "speaker": "La cliente"
+    },
+    {
+     "fr": "Le costume bleu.",
+     "en": "The blue suit.",
+     "zh": "蓝色那套。",
+     "speaker": "Le client"
+    },
+    {
+     "fr": "Il te va bien !",
+     "en": "It suits you!",
+     "zh": "你穿很合适！",
+     "speaker": "La cliente"
+    },
+    {
+     "fr": "Oui, c'est vrai…",
+     "en": "Yes, that's true…",
+     "zh": "嗯，确实……",
+     "speaker": "Le client"
+    },
+    {
+     "fr": "Avec ta robe et mon costume, on va être élégants au mariage !",
+     "en": "With your dress and my suit, we're going to look elegant at the wedding!",
+     "zh": "你穿这条裙子，我穿这套西装，我们在婚礼上会很优雅！",
+     "speaker": "Le client"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les consonnes [ʃ] et [ʒ]",
+   "titleZh": "5 发音：辅音 [ʃ] 和 [ʒ]",
+   "page": 78,
+   "tracks": [
+    76,
+    77,
+    78
+   ],
+   "segments": [
+    {
+     "fr": "jupe",
+     "en": "skirt",
+     "zh": "半身裙"
+    },
+    {
+     "fr": "chemise",
+     "en": "shirt",
+     "zh": "衬衫"
+    },
+    {
+     "fr": "acheter / acheter",
+     "en": "to buy / to buy",
+     "zh": "买 / 买（相同）"
+    },
+    {
+     "fr": "chaud / Jo",
+     "en": "hot / Jo",
+     "zh": "热 / Jo（人名）"
+    },
+    {
+     "fr": "beige / beige",
+     "en": "beige / beige",
+     "zh": "米色 / 米色（相同）"
+    },
+    {
+     "fr": "chant / gens",
+     "en": "singing / people",
+     "zh": "歌唱 / 人们"
+    },
+    {
+     "fr": "bouge / bouche",
+     "en": "move / mouth",
+     "zh": "动 / 嘴"
+    },
+    {
+     "fr": "Vous cherchez quelque chose ?",
+     "en": "Are you looking for something?",
+     "zh": "您在找什么东西吗？"
+    },
+    {
+     "fr": "Je porte une jolie jupe jaune au mois de juin.",
+     "en": "I wear a pretty yellow skirt in the month of June.",
+     "zh": "六月里我穿一条漂亮的黄色半身裙。"
+    },
+    {
+     "fr": "Il ne fait pas chaud dans cette région, le temps change chaque jour.",
+     "en": "It's not hot in this region; the weather changes every day.",
+     "zh": "这个地区不热，天气每天都在变。"
+    },
+    {
+     "fr": "J'achète un chapeau beige pour le mariage de Jules et Charlotte.",
+     "en": "I'm buying a beige hat for Jules and Charlotte's wedding.",
+     "zh": "我为 Jules 和 Charlotte 的婚礼买一顶米色的帽子。"
+    }
+   ]
+  },
+  {
+   "title": "5E Vous participez ?",
+   "titleZh": "5E 你们参加吗？（Valentin 的生日凑份子）",
+   "page": 80,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Bienvenue sur la cagnotte « Anniversaire de Valentin »",
+     "en": "Welcome to the \"Valentin's birthday\" money pot",
+     "zh": "欢迎来到“Valentin 生日”凑份子页面"
+    },
+    {
+     "fr": "C'est bientôt l'anniversaire de Valentin ! Il va avoir 30 ans.",
+     "en": "It's Valentin's birthday soon! He's going to be 30.",
+     "zh": "Valentin 的生日快到了！他要 30 岁了。"
+    },
+    {
+     "fr": "Vous êtes d'accord pour acheter un cadeau ensemble ? Si oui, participez !",
+     "en": "Do you agree to buy a present together? If so, chip in!",
+     "zh": "你们同意一起买一份礼物吗？同意的话就参加吧！"
+    },
+    {
+     "fr": "Il adore le tennis et les objets high-tech, alors, voilà mes idées pour le cadeau :",
+     "en": "He loves tennis and high-tech gadgets, so here are my ideas for the present:",
+     "zh": "他非常喜欢网球和高科技产品，所以这是我对礼物的想法："
+    },
+    {
+     "fr": "un grand sac de sport ou un sac à dos pour son ordinateur portable ;",
+     "en": "a big sports bag or a backpack for his laptop;",
+     "zh": "一个大运动包，或者一个装笔记本电脑的双肩包；"
+    },
+    {
+     "fr": "une jolie tenue pour le tennis ;",
+     "en": "a nice tennis outfit;",
+     "zh": "一套漂亮的网球服；"
+    },
+    {
+     "fr": "une petite enceinte Bluetooth pour écouter de la musique ;",
+     "en": "a small Bluetooth speaker for listening to music;",
+     "zh": "一个听音乐用的小蓝牙音箱；"
+    },
+    {
+     "fr": "une montre connectée ; des écouteurs sans fil ; une tablette ;",
+     "en": "a smartwatch; wireless earphones; a tablet;",
+     "zh": "一块智能手表；一副无线耳机；一台平板电脑；"
+    },
+    {
+     "fr": "une batterie externe pour son smartphone.",
+     "en": "a power bank for his smartphone.",
+     "zh": "一个给他手机用的充电宝。"
+    },
+    {
+     "fr": "J'aime beaucoup la montre connectée !",
+     "en": "I really like the smartwatch!",
+     "zh": "我很喜欢智能手表！"
+    },
+    {
+     "fr": "Et il y a des montres bleues, sa couleur préférée.",
+     "en": "And there are blue watches, his favourite colour.",
+     "zh": "而且有蓝色的手表，那是他最喜欢的颜色。"
+    },
+    {
+     "fr": "C'est très utile, ça sert à téléphoner, à se repérer avec le GPS, à se connecter à Internet.",
+     "en": "It's very useful: you can use it to make calls, find your way with GPS and connect to the Internet.",
+     "zh": "它很有用，可以打电话、用 GPS 定位、上网。"
+    },
+    {
+     "fr": "Ou vous préférez un autre cadeau ?",
+     "en": "Or do you prefer another present?",
+     "zh": "或者你们更想送别的礼物？"
+    },
+    {
+     "fr": "J'attends vos réponses ou vos idées ! Merci !",
+     "en": "I'm waiting for your answers or your ideas! Thanks!",
+     "zh": "我等你们的回复或想法！谢谢！"
+    }
+   ]
+  },
+  {
+   "title": "5F Quel cadeau pour Valentin ?",
+   "titleZh": "5F 给 Valentin 送什么礼物？（语音留言）",
+   "page": 81,
+   "tracks": [
+    80
+   ],
+   "segments": [
+    {
+     "fr": "Salut ! Pour le sac et la tenue… non… mais la montre connectée, c'est une bonne idée !",
+     "en": "Hi! The bag and the outfit… no… but the smartwatch is a good idea!",
+     "zh": "嗨！包和衣服嘛…… 不行…… 不过智能手表是个好主意！",
+     "speaker": "Inès"
+    },
+    {
+     "fr": "C'est un beau cadeau pour les 30 ans de Valentin. Ciao !",
+     "en": "It's a lovely present for Valentin's 30th birthday. Ciao!",
+     "zh": "作为 Valentin 30 岁的生日礼物很不错。拜拜！",
+     "speaker": "Inès"
+    },
+    {
+     "fr": "Salut les amis ! Je suis d'accord avec Inès !",
+     "en": "Hi friends! I agree with Inès!",
+     "zh": "嗨，朋友们！我同意 Inès 的看法！",
+     "speaker": "Pablo"
+    },
+    {
+     "fr": "La montre connectée, il va adorer, c'est un objet moderne et utile !",
+     "en": "The smartwatch, he's going to love it; it's a modern, useful thing!",
+     "zh": "智能手表他一定会喜欢，又现代又实用！",
+     "speaker": "Pablo"
+    },
+    {
+     "fr": "Je participe aussi ! Merci Coline !",
+     "en": "I'm chipping in too! Thanks, Coline!",
+     "zh": "我也参加！谢谢 Coline！",
+     "speaker": "Pablo"
+    },
+    {
+     "fr": "La montre connectée, c'est l'objet idéal pour son anniversaire !",
+     "en": "The smartwatch is the ideal thing for his birthday!",
+     "zh": "智能手表是最理想的生日礼物！",
+     "speaker": "Marie"
+    },
+    {
+     "fr": "J'aime bien aussi la tablette, mais j'ai une autre idée !",
+     "en": "I quite like the tablet too, but I have another idea!",
+     "zh": "我也挺喜欢平板电脑的，不过我有另一个想法！",
+     "speaker": "Marie"
+    },
+    {
+     "fr": "C'est super pour un professeur, non ?",
+     "en": "It's great for a teacher, isn't it?",
+     "zh": "这对老师来说很棒，不是吗？",
+     "speaker": "Marie"
+    },
+    {
+     "fr": "Qu'est-ce que c'est ? À quoi ça sert ?",
+     "en": "What is it? What is it for?",
+     "zh": "这是什么？有什么用？",
+     "speaker": "Pablo"
+    },
+    {
+     "fr": "C'est un scanner portable ! C'est pour numériser des documents !",
+     "en": "It's a portable scanner! It's for scanning documents!",
+     "zh": "这是一个便携式扫描仪！用来扫描文件的！",
+     "speaker": "Marie"
+    },
+    {
+     "fr": "C'est rapide et pratique !",
+     "en": "It's fast and handy!",
+     "zh": "又快又方便！",
+     "speaker": "Marie"
+    },
+    {
+     "fr": "Merci pour vos réponses !",
+     "en": "Thanks for your answers!",
+     "zh": "谢谢你们的回复！",
+     "speaker": "Coline"
+    },
+    {
+     "fr": "Et merci pour ton idée Marie, mais… la montre connectée, c'est le cadeau parfait pour Valentin !",
+     "en": "And thanks for your idea, Marie, but… the smartwatch is the perfect present for Valentin!",
+     "zh": "也谢谢你的主意，Marie，不过…… 智能手表才是送给 Valentin 的完美礼物！",
+     "speaker": "Coline"
+    }
+   ]
+  },
+  {
+   "title": "5G Personnalisez vos objets !",
+   "titleZh": "5G 定制你的物品！（杂志文章）",
+   "page": 82,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Tout le monde a un porte-monnaie, un porte-clés, un téléphone portable, des cadres photo…",
+     "en": "Everyone has a purse, a key ring, a mobile phone, photo frames…",
+     "zh": "每个人都有零钱包、钥匙扣、手机、相框……"
+    },
+    {
+     "fr": "Mais ces objets ne sont pas uniques.",
+     "en": "But these objects are not unique.",
+     "zh": "但这些物品并不是独一无二的。"
+    },
+    {
+     "fr": "Alors aujourd'hui, les gens personnalisent leurs objets, c'est à la mode !",
+     "en": "So today people personalise their things; it's in fashion!",
+     "zh": "所以现在人们会定制自己的物品，这很流行！"
+    },
+    {
+     "fr": "Cette coque de téléphone avec la photo de votre chat est originale, ce sac à dos avec le prénom de votre enfant aussi ou cet étui pour tablette.",
+     "en": "This phone case with a photo of your cat is original, so is this backpack with your child's first name, or this tablet case.",
+     "zh": "这个印着您家猫咪照片的手机壳很有创意，这个印着您孩子名字的双肩包也是，还有这个平板电脑保护套。"
+    },
+    {
+     "fr": "C'est possible de personnaliser des objets petits ou grands, lourds ou légers, carrés, ronds ou rectangulaires…",
+     "en": "You can personalise objects that are small or big, heavy or light, square, round or rectangular…",
+     "zh": "无论物品是小是大、是重是轻、是方的、圆的还是长方形的，都可以定制……"
+    },
+    {
+     "fr": "et des objets de marques aussi, par exemple des portefeuilles ou des valises.",
+     "en": "and branded items too, for example wallets or suitcases.",
+     "zh": "品牌商品也可以，比如钱包或行李箱。"
+    },
+    {
+     "fr": "Personnaliser les objets du quotidien est original et pratique !",
+     "en": "Personalising everyday objects is original and practical!",
+     "zh": "定制日常用品既有创意又实用！"
+    }
+   ]
+  },
+  {
+   "title": "Vocabulaire : les objets du quotidien",
+   "titleZh": "5 词汇练习：描述日常物品",
+   "page": 83,
+   "tracks": [
+    82
+   ],
+   "segments": [
+    {
+     "fr": "Où est mon porte-monnaie ? Il est petit et vert.",
+     "en": "Where's my purse? It's small and green.",
+     "zh": "我的零钱包在哪儿？它又小又是绿色的。"
+    },
+    {
+     "fr": "Je prends mon sac de sport bleu aujourd'hui. Oh là là ! Il est lourd !",
+     "en": "I'm taking my blue sports bag today. Oh dear! It's heavy!",
+     "zh": "今天我带我的蓝色运动包。哎呀！真重！"
+    },
+    {
+     "fr": "J'utilise toujours ce porte-clés, il est rond, il est pratique.",
+     "en": "I always use this key ring; it's round, it's handy.",
+     "zh": "我一直用这个钥匙扣，它是圆的，很实用。"
+    },
+    {
+     "fr": "Je vais acheter un cadre pour mettre une photo de mes enfants, un cadre rectangulaire.",
+     "en": "I'm going to buy a frame to put a photo of my children in, a rectangular frame.",
+     "zh": "我要买一个相框来放孩子们的照片，一个长方形的相框。"
+    },
+    {
+     "fr": "J'ai un portefeuille, il est carré et marron.",
+     "en": "I have a wallet; it's square and brown.",
+     "zh": "我有一个钱包，它是方形的、棕色的。"
+    },
+    {
+     "fr": "J'adore mon sac à dos jaune. Il est grand et à la mode !",
+     "en": "I love my yellow backpack. It's big and fashionable!",
+     "zh": "我很喜欢我的黄色双肩包。它又大又时髦！"
+    },
+    {
+     "fr": "Cette valise verte est légère, elle est super !",
+     "en": "This green suitcase is light, it's great!",
+     "zh": "这个绿色行李箱很轻，太棒了！"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Jules et son père",
+   "titleZh": "5 单元小结：Jules 和爸爸买东西",
+   "page": 84,
+   "tracks": [
+    86
+   ],
+   "segments": [
+    {
+     "fr": "Papa, qu'est-ce que c'est cet objet ?",
+     "en": "Dad, what's this thing?",
+     "zh": "爸爸，这个东西是什么？",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "C'est une batterie externe.",
+     "en": "It's a power bank.",
+     "zh": "这是充电宝。",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "À quoi ça sert ?",
+     "en": "What's it for?",
+     "zh": "它有什么用？",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "C'est une batterie portable pour les smartphones.",
+     "en": "It's a portable battery for smartphones.",
+     "zh": "是给智能手机用的便携电池。",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Ah… Et regarde ces écouteurs sans fil. J'adore !",
+     "en": "Ah… And look at these wireless earphones. I love them!",
+     "zh": "啊…… 你看这副无线耳机。我太喜欢了！",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "Papa, est-ce que…",
+     "en": "Dad, can…",
+     "zh": "爸爸，能不能……",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "Non, Jules, on est ici pour acheter une petite enceinte pour ta tante.",
+     "en": "No, Jules, we're here to buy a small speaker for your aunt.",
+     "zh": "不行，Jules，我们是来给你姑姑买小音箱的。",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Mais, c'est bientôt mon anniversaire et j'aimerais avoir des écouteurs sans fil.",
+     "en": "But it's my birthday soon and I'd like to have wireless earphones.",
+     "zh": "可是我的生日快到了，我想要一副无线耳机。",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "Tu as dix ans et tu n'as pas de téléphone portable !",
+     "en": "You're ten years old and you don't have a mobile phone!",
+     "zh": "你才十岁，而且你没有手机！",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Voilà les enceintes…",
+     "en": "Here are the speakers…",
+     "zh": "音箱在这儿……",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Alors, tu préfères l'enceinte rouge ou l'enceinte bleue ?",
+     "en": "So, do you prefer the red speaker or the blue speaker?",
+     "zh": "那你更喜欢红色的音箱还是蓝色的音箱？",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "L'enceinte rouge !",
+     "en": "The red speaker!",
+     "zh": "红色的音箱！",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "Oui… Et c'est ta couleur préférée…",
+     "en": "Yes… And it's your favourite colour…",
+     "zh": "嗯…… 这是你最喜欢的颜色……",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "C'est d'accord, on achète l'enceinte rouge !",
+     "en": "All right, we'll buy the red speaker!",
+     "zh": "好吧，我们买红色的音箱！",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Allez, viens, on va payer.",
+     "en": "Come on, let's go and pay.",
+     "zh": "走吧，我们去付钱。",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Et Papa, cet étui, ça sert à quoi ?",
+     "en": "And Dad, this case, what's it for?",
+     "zh": "爸爸，这个套子是干什么用的？",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "C'est pour mettre une tablette.",
+     "en": "It's for putting a tablet in.",
+     "zh": "是用来装平板电脑的。",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Tu as un étui, toi ?",
+     "en": "Do you have a case?",
+     "zh": "你有保护套吗？",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "Oui, j'ai un étui personnalisé, avec une photo de nous au ski.",
+     "en": "Yes, I have a personalised case, with a photo of us skiing.",
+     "zh": "有，我有一个定制的保护套，上面有我们滑雪时的照片。",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Ah oui !",
+     "en": "Oh yes!",
+     "zh": "啊，对！",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "C'est une belle photo !",
+     "en": "It's a lovely photo!",
+     "zh": "那张照片很好看！",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "J'aimerais bien avoir cette photo dans ma chambre !",
+     "en": "I'd really like to have that photo in my bedroom!",
+     "zh": "我很想把这张照片放在我的房间里！",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "Oui, c'est une bonne idée !",
+     "en": "Yes, that's a good idea!",
+     "zh": "嗯，好主意！",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Alors, on va acheter un cadre photo aussi…",
+     "en": "So we're going to buy a photo frame too…",
+     "zh": "那我们也买一个相框吧……",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Regarde, il y a des cadres carrés, rectangulaires et ronds.",
+     "en": "Look, there are square, rectangular and round frames.",
+     "zh": "你看，有方形的、长方形的和圆形的相框。",
+     "speaker": "Son père"
+    },
+    {
+     "fr": "Le cadre rond ! Il me plaît !",
+     "en": "The round frame! I like it!",
+     "zh": "圆形的相框！我喜欢！",
+     "speaker": "Jules"
+    },
+    {
+     "fr": "D'accord ! Ce cadre est très bien et il est léger.",
+     "en": "OK! This frame is very nice and it's light.",
+     "zh": "好！这个相框很不错，而且很轻。",
+     "speaker": "Son père"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les liaisons obligatoires avec l'adjectif",
+   "titleZh": "5 发音：形容词后的必须联诵",
+   "page": 84,
+   "tracks": [
+    83,
+    84,
+    85
+   ],
+   "segments": [
+    {
+     "fr": "Un petit ami",
+     "en": "a boyfriend (a little friend)",
+     "zh": "一个男朋友（小朋友）"
+    },
+    {
+     "fr": "un petit garçon",
+     "en": "a little boy",
+     "zh": "一个小男孩"
+    },
+    {
+     "fr": "un petit ordinateur",
+     "en": "a small computer",
+     "zh": "一台小电脑"
+    },
+    {
+     "fr": "un petit téléphone",
+     "en": "a small phone",
+     "zh": "一部小电话"
+    },
+    {
+     "fr": "des gros écouteurs",
+     "en": "big earphones",
+     "zh": "大耳机"
+    },
+    {
+     "fr": "des gros sacs",
+     "en": "big bags",
+     "zh": "大包"
+    },
+    {
+     "fr": "un bon anniversaire",
+     "en": "a happy birthday",
+     "zh": "生日快乐"
+    },
+    {
+     "fr": "un bon cadeau",
+     "en": "a good present",
+     "zh": "一份好礼物"
+    },
+    {
+     "fr": "un bon appareil photo",
+     "en": "a good camera",
+     "zh": "一台好相机"
+    },
+    {
+     "fr": "un joyeux anniversaire",
+     "en": "a happy birthday",
+     "zh": "生日快乐"
+    },
+    {
+     "fr": "un petit enfant",
+     "en": "a small child",
+     "zh": "一个小孩子"
+    },
+    {
+     "fr": "des gros objets",
+     "en": "big objects",
+     "zh": "大件物品"
+    },
+    {
+     "fr": "un grand ami",
+     "en": "a great friend",
+     "zh": "一位好朋友"
+    },
+    {
+     "fr": "un mauvais exemple",
+     "en": "a bad example",
+     "zh": "一个坏榜样"
+    },
+    {
+     "fr": "Nous achetons un petit appareil photo.",
+     "en": "We're buying a small camera.",
+     "zh": "我们买一台小相机。"
+    },
+    {
+     "fr": "Nos petits-enfants ont un grand ordinateur.",
+     "en": "Our grandchildren have a big computer.",
+     "zh": "我们的孙子孙女有一台大电脑。"
+    },
+    {
+     "fr": "Mes bons amis me souhaitent un joyeux anniversaire.",
+     "en": "My good friends wish me a happy birthday.",
+     "zh": "我的好朋友们祝我生日快乐。"
+    },
+    {
+     "fr": "Les jeunes étudiants ont des nouveaux objets connectés.",
+     "en": "The young students have new connected devices.",
+     "zh": "年轻的大学生们有新的智能设备。"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "word": "le vêtement",
+   "ipa": "/lə vɛt.mɑ̃/",
+   "zh": "衣服（复数 les vêtements）",
+   "en": "garment; clothes"
+  },
+  {
+   "word": "la chemise",
+   "ipa": "/la ʃə.miz/",
+   "zh": "衬衫",
+   "en": "shirt",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le costume",
+   "ipa": "/lə kɔs.tym/",
+   "zh": "西装（一套）",
+   "en": "suit",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le gilet",
+   "ipa": "/lə ʒi.lɛ/",
+   "zh": "开衫；背心",
+   "en": "cardigan; waistcoat",
+   "vocabTrack": 75
+  },
+  {
+   "word": "l'imperméable (m.)",
+   "ipa": "/lɛ̃.pɛʁ.me.abl/",
+   "zh": "雨衣",
+   "en": "raincoat",
+   "vocabTrack": 75
+  },
+  {
+   "word": "la jupe",
+   "ipa": "/la ʒyp/",
+   "zh": "半身裙",
+   "en": "skirt",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le manteau",
+   "ipa": "/lə mɑ̃.to/",
+   "zh": "大衣",
+   "en": "coat",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le pantalon",
+   "ipa": "/lə pɑ̃.ta.lɔ̃/",
+   "zh": "长裤",
+   "en": "trousers",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le jean",
+   "ipa": "/lə dʒin/",
+   "zh": "牛仔裤",
+   "en": "jeans",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le pull",
+   "ipa": "/lə pyl/",
+   "zh": "毛衣；套头衫",
+   "en": "jumper, sweater",
+   "vocabTrack": 75
+  },
+  {
+   "word": "la robe",
+   "ipa": "/la ʁɔb/",
+   "zh": "连衣裙",
+   "en": "dress",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le short",
+   "ipa": "/lə ʃɔʁt/",
+   "zh": "短裤",
+   "en": "shorts",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le tee-shirt",
+   "ipa": "/lə ti.ʃœʁt/",
+   "zh": "T 恤",
+   "en": "T-shirt",
+   "vocabTrack": 75
+  },
+  {
+   "word": "la veste",
+   "ipa": "/la vɛst/",
+   "zh": "外套；夹克",
+   "en": "jacket",
+   "vocabTrack": 75
+  },
+  {
+   "word": "l'accessoire (m.)",
+   "ipa": "/lak.sɛ.swaʁ/",
+   "zh": "配饰；配件",
+   "en": "accessory"
+  },
+  {
+   "word": "le bijou",
+   "ipa": "/lə bi.ʒu/",
+   "zh": "首饰（复数 les bijoux）",
+   "en": "jewel; jewellery",
+   "vocabTrack": 75
+  },
+  {
+   "word": "la ceinture",
+   "ipa": "/la sɛ̃.tyʁ/",
+   "zh": "腰带",
+   "en": "belt",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le chapeau",
+   "ipa": "/lə ʃa.po/",
+   "zh": "帽子",
+   "en": "hat",
+   "vocabTrack": 75
+  },
+  {
+   "word": "les chaussures (f.)",
+   "ipa": "/le ʃo.syʁ/",
+   "zh": "鞋子",
+   "en": "shoes",
+   "vocabTrack": 75
+  },
+  {
+   "word": "les baskets (f.)",
+   "ipa": "/le bas.kɛt/",
+   "zh": "运动鞋",
+   "en": "trainers, sneakers",
+   "vocabTrack": 75
+  },
+  {
+   "word": "les bottes (f.)",
+   "ipa": "/le bɔt/",
+   "zh": "靴子",
+   "en": "boots",
+   "vocabTrack": 75
+  },
+  {
+   "word": "la cravate",
+   "ipa": "/la kʁa.vat/",
+   "zh": "领带",
+   "en": "tie",
+   "vocabTrack": 75
+  },
+  {
+   "word": "les lunettes de soleil (f.)",
+   "ipa": "/le ly.nɛt də sɔ.lɛj/",
+   "zh": "太阳镜",
+   "en": "sunglasses",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le parapluie",
+   "ipa": "/lə pa.ʁa.plɥi/",
+   "zh": "雨伞",
+   "en": "umbrella",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le sac à main",
+   "ipa": "/lə sak a mɛ̃/",
+   "zh": "手提包",
+   "en": "handbag",
+   "vocabTrack": 75
+  },
+  {
+   "word": "blanc",
+   "ipa": "/blɑ̃/",
+   "zh": "白色的（阴性 blanche）",
+   "en": "white",
+   "vocabTrack": 75
+  },
+  {
+   "word": "bleu",
+   "ipa": "/blø/",
+   "zh": "蓝色的（阴性 bleue）",
+   "en": "blue",
+   "vocabTrack": 75
+  },
+  {
+   "word": "gris",
+   "ipa": "/ɡʁi/",
+   "zh": "灰色的（阴性 grise）",
+   "en": "grey",
+   "vocabTrack": 75
+  },
+  {
+   "word": "jaune",
+   "ipa": "/ʒon/",
+   "zh": "黄色的",
+   "en": "yellow",
+   "vocabTrack": 75
+  },
+  {
+   "word": "marron",
+   "ipa": "/ma.ʁɔ̃/",
+   "zh": "棕色的（不变形）",
+   "en": "brown",
+   "vocabTrack": 75
+  },
+  {
+   "word": "noir",
+   "ipa": "/nwaʁ/",
+   "zh": "黑色的（阴性 noire）",
+   "en": "black",
+   "vocabTrack": 75
+  },
+  {
+   "word": "rose",
+   "ipa": "/ʁoz/",
+   "zh": "粉色的",
+   "en": "pink",
+   "vocabTrack": 75
+  },
+  {
+   "word": "rouge",
+   "ipa": "/ʁuʒ/",
+   "zh": "红色的",
+   "en": "red",
+   "vocabTrack": 75
+  },
+  {
+   "word": "vert",
+   "ipa": "/vɛʁ/",
+   "zh": "绿色的（阴性 verte）",
+   "en": "green",
+   "vocabTrack": 75
+  },
+  {
+   "word": "en coton (m.)",
+   "ipa": "/ɑ̃ kɔ.tɔ̃/",
+   "zh": "棉质的",
+   "en": "(made of) cotton",
+   "vocabTrack": 75
+  },
+  {
+   "word": "en cuir (m.)",
+   "ipa": "/ɑ̃ kɥiʁ/",
+   "zh": "皮质的",
+   "en": "(made of) leather",
+   "vocabTrack": 75
+  },
+  {
+   "word": "en jean (m.)",
+   "ipa": "/ɑ̃ dʒin/",
+   "zh": "牛仔布的",
+   "en": "(made of) denim",
+   "vocabTrack": 75
+  },
+  {
+   "word": "en laine (f.)",
+   "ipa": "/ɑ̃ lɛn/",
+   "zh": "羊毛的",
+   "en": "(made of) wool",
+   "vocabTrack": 75
+  },
+  {
+   "word": "la mode",
+   "ipa": "/la mɔd/",
+   "zh": "时尚",
+   "en": "fashion"
+  },
+  {
+   "word": "à la mode",
+   "ipa": "/a la mɔd/",
+   "zh": "流行的；时髦的（C'est à la mode.）",
+   "en": "fashionable, in fashion"
+  },
+  {
+   "word": "mettre",
+   "ipa": "/mɛtʁ/",
+   "zh": "穿上；戴上；放（je mets, nous mettons）",
+   "en": "to put on; to put"
+  },
+  {
+   "word": "porter",
+   "ipa": "/pɔʁ.te/",
+   "zh": "穿着；戴着",
+   "en": "to wear"
+  },
+  {
+   "word": "acheter",
+   "ipa": "/aʃ.te/",
+   "zh": "买（j'achète）",
+   "en": "to buy"
+  },
+  {
+   "word": "vendre",
+   "ipa": "/vɑ̃dʁ/",
+   "zh": "卖（je vends, nous vendons）",
+   "en": "to sell"
+  },
+  {
+   "word": "choisir",
+   "ipa": "/ʃwa.ziʁ/",
+   "zh": "选择（je choisis, vous choisissez）",
+   "en": "to choose"
+  },
+  {
+   "word": "le prix",
+   "ipa": "/lə pʁi/",
+   "zh": "价格",
+   "en": "price"
+  },
+  {
+   "word": "cher / chère",
+   "ipa": "/ʃɛʁ/",
+   "zh": "贵的（C'est cher. / Ce n'est pas cher.）",
+   "en": "expensive"
+  },
+  {
+   "word": "bon marché",
+   "ipa": "/bɔ̃ maʁ.ʃe/",
+   "zh": "便宜的（不变形）",
+   "en": "cheap, inexpensive"
+  },
+  {
+   "word": "la pointure",
+   "ipa": "/la pwɛ̃.tyʁ/",
+   "zh": "鞋码（Quelle est ta pointure ?）",
+   "en": "shoe size"
+  },
+  {
+   "word": "chausser",
+   "ipa": "/ʃo.se/",
+   "zh": "穿（多大码的鞋）：Je chausse du 39.",
+   "en": "to take (a shoe size)"
+  },
+  {
+   "word": "plaire",
+   "ipa": "/plɛʁ/",
+   "zh": "使喜欢（Il me plaît. 我喜欢它。）",
+   "en": "to please, to appeal to"
+  },
+  {
+   "word": "joli / jolie",
+   "ipa": "/ʒɔ.li/",
+   "zh": "漂亮的（Je trouve ça joli.）",
+   "en": "pretty"
+  },
+  {
+   "word": "élégant / élégante",
+   "ipa": "/e.le.ɡɑ̃/ /e.le.ɡɑ̃t/",
+   "zh": "优雅的",
+   "en": "elegant"
+  },
+  {
+   "word": "long / longue",
+   "ipa": "/lɔ̃/ /lɔ̃ɡ/",
+   "zh": "长的",
+   "en": "long"
+  },
+  {
+   "word": "court / courte",
+   "ipa": "/kuʁ/ /kuʁt/",
+   "zh": "短的",
+   "en": "short"
+  },
+  {
+   "word": "beau / belle",
+   "ipa": "/bo/ /bɛl/",
+   "zh": "漂亮的；美的（放在名词前）",
+   "en": "beautiful, lovely"
+  },
+  {
+   "word": "la saison",
+   "ipa": "/la sɛ.zɔ̃/",
+   "zh": "季节",
+   "en": "season"
+  },
+  {
+   "word": "le printemps",
+   "ipa": "/lə pʁɛ̃.tɑ̃/",
+   "zh": "春天（au printemps 在春天）",
+   "en": "spring"
+  },
+  {
+   "word": "l'été (m.)",
+   "ipa": "/le.te/",
+   "zh": "夏天（en été 在夏天）",
+   "en": "summer"
+  },
+  {
+   "word": "l'automne (m.)",
+   "ipa": "/lo.tɔn/",
+   "zh": "秋天（en automne 在秋天）",
+   "en": "autumn"
+  },
+  {
+   "word": "l'hiver (m.)",
+   "ipa": "/li.vɛʁ/",
+   "zh": "冬天（en hiver 在冬天）",
+   "en": "winter"
+  },
+  {
+   "word": "le degré",
+   "ipa": "/lə də.ɡʁe/",
+   "zh": "度（Il fait 30 degrés.）",
+   "en": "degree",
+   "vocabTrack": 75
+  },
+  {
+   "word": "la neige",
+   "ipa": "/la nɛʒ/",
+   "zh": "雪",
+   "en": "snow",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le nuage",
+   "ipa": "/lə nɥaʒ/",
+   "zh": "云",
+   "en": "cloud",
+   "vocabTrack": 75
+  },
+  {
+   "word": "l'orage (m.)",
+   "ipa": "/lɔ.ʁaʒ/",
+   "zh": "雷雨；暴风雨",
+   "en": "thunderstorm",
+   "vocabTrack": 75
+  },
+  {
+   "word": "la pluie",
+   "ipa": "/la plɥi/",
+   "zh": "雨",
+   "en": "rain",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le soleil",
+   "ipa": "/lə sɔ.lɛj/",
+   "zh": "太阳；阳光（Il y a du soleil.）",
+   "en": "sun",
+   "vocabTrack": 75
+  },
+  {
+   "word": "le vent",
+   "ipa": "/lə vɑ̃/",
+   "zh": "风（Il y a du vent.）",
+   "en": "wind",
+   "vocabTrack": 75
+  },
+  {
+   "word": "il fait chaud",
+   "ipa": "/il fɛ ʃo/",
+   "zh": "天气热",
+   "en": "it's hot"
+  },
+  {
+   "word": "il fait froid",
+   "ipa": "/il fɛ fʁwa/",
+   "zh": "天气冷",
+   "en": "it's cold"
+  },
+  {
+   "word": "il fait beau",
+   "ipa": "/il fɛ bo/",
+   "zh": "天气好",
+   "en": "the weather is nice"
+  },
+  {
+   "word": "il pleut",
+   "ipa": "/il plø/",
+   "zh": "下雨（动词 pleuvoir）",
+   "en": "it's raining"
+  },
+  {
+   "word": "il neige",
+   "ipa": "/il nɛʒ/",
+   "zh": "下雪（动词 neiger）",
+   "en": "it's snowing"
+  },
+  {
+   "word": "aller + infinitif",
+   "ipa": "/a.le/",
+   "zh": "最近将来时：将要做…（Je vais fermer l'atelier.）",
+   "en": "to be going to (near future)"
+  },
+  {
+   "word": "venir",
+   "ipa": "/və.niʁ/",
+   "zh": "来（je viens, nous venons, ils viennent）",
+   "en": "to come"
+  },
+  {
+   "word": "l'objet (m.)",
+   "ipa": "/lɔb.ʒɛ/",
+   "zh": "物品；东西",
+   "en": "object, item"
+  },
+  {
+   "word": "la batterie externe",
+   "ipa": "/la ba.tʁi ɛks.tɛʁn/",
+   "zh": "充电宝",
+   "en": "power bank",
+   "vocabTrack": 81
+  },
+  {
+   "word": "les écouteurs sans fil (m.)",
+   "ipa": "/le.z‿e.ku.tœʁ sɑ̃ fil/",
+   "zh": "无线耳机",
+   "en": "wireless earphones",
+   "vocabTrack": 81
+  },
+  {
+   "word": "l'enceinte Bluetooth (f.)",
+   "ipa": "/lɑ̃.sɛ̃t blu.tus/",
+   "zh": "蓝牙音箱",
+   "en": "Bluetooth speaker",
+   "vocabTrack": 81
+  },
+  {
+   "word": "la montre connectée",
+   "ipa": "/la mɔ̃tʁ kɔ.nɛk.te/",
+   "zh": "智能手表",
+   "en": "smartwatch",
+   "vocabTrack": 81
+  },
+  {
+   "word": "l'ordinateur portable (m.)",
+   "ipa": "/lɔʁ.di.na.tœʁ pɔʁ.tabl/",
+   "zh": "笔记本电脑",
+   "en": "laptop",
+   "vocabTrack": 81
+  },
+  {
+   "word": "la tablette",
+   "ipa": "/la ta.blɛt/",
+   "zh": "平板电脑",
+   "en": "tablet",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le téléphone portable",
+   "ipa": "/lə te.le.fɔn pɔʁ.tabl/",
+   "zh": "手机",
+   "en": "mobile phone",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le smartphone",
+   "ipa": "/lə smaʁt.fon/",
+   "zh": "智能手机",
+   "en": "smartphone",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le cadre photo",
+   "ipa": "/lə kadʁ fɔ.to/",
+   "zh": "相框",
+   "en": "photo frame",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le porte-clés",
+   "ipa": "/lə pɔʁ.tə.kle/",
+   "zh": "钥匙扣",
+   "en": "key ring",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le portefeuille",
+   "ipa": "/lə pɔʁ.tə.fœj/",
+   "zh": "钱包（放纸币、卡）",
+   "en": "wallet",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le porte-monnaie",
+   "ipa": "/lə pɔʁt.mɔ.nɛ/",
+   "zh": "零钱包",
+   "en": "purse, coin purse",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le sac à dos",
+   "ipa": "/lə sak a do/",
+   "zh": "双肩包",
+   "en": "backpack",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le sac de sport",
+   "ipa": "/lə sak də spɔʁ/",
+   "zh": "运动包",
+   "en": "sports bag",
+   "vocabTrack": 81
+  },
+  {
+   "word": "la valise",
+   "ipa": "/la va.liz/",
+   "zh": "行李箱",
+   "en": "suitcase",
+   "vocabTrack": 81
+  },
+  {
+   "word": "la forme",
+   "ipa": "/la fɔʁm/",
+   "zh": "形状",
+   "en": "shape",
+   "vocabTrack": 81
+  },
+  {
+   "word": "carré",
+   "ipa": "/ka.ʁe/",
+   "zh": "方形的（阴性 carrée）",
+   "en": "square",
+   "vocabTrack": 81
+  },
+  {
+   "word": "rond",
+   "ipa": "/ʁɔ̃/",
+   "zh": "圆形的（阴性 ronde /ʁɔ̃d/）",
+   "en": "round",
+   "vocabTrack": 81
+  },
+  {
+   "word": "rectangulaire",
+   "ipa": "/ʁɛk.tɑ̃.ɡy.lɛʁ/",
+   "zh": "长方形的",
+   "en": "rectangular",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le poids",
+   "ipa": "/lə pwa/",
+   "zh": "重量",
+   "en": "weight",
+   "vocabTrack": 81
+  },
+  {
+   "word": "léger",
+   "ipa": "/le.ʒe/",
+   "zh": "轻的（阴性 légère /le.ʒɛʁ/）",
+   "en": "light",
+   "vocabTrack": 81
+  },
+  {
+   "word": "lourd",
+   "ipa": "/luʁ/",
+   "zh": "重的（阴性 lourde /luʁd/）",
+   "en": "heavy",
+   "vocabTrack": 81
+  },
+  {
+   "word": "la taille",
+   "ipa": "/la taj/",
+   "zh": "大小；尺码（Vous faites quelle taille ?）",
+   "en": "size",
+   "vocabTrack": 81
+  },
+  {
+   "word": "petit",
+   "ipa": "/pə.ti/",
+   "zh": "小的（阴性 petite /pə.tit/，放在名词前）",
+   "en": "small",
+   "vocabTrack": 81
+  },
+  {
+   "word": "grand",
+   "ipa": "/ɡʁɑ̃/",
+   "zh": "大的（阴性 grande /ɡʁɑ̃d/，放在名词前）",
+   "en": "big, large",
+   "vocabTrack": 81
+  },
+  {
+   "word": "le cadeau",
+   "ipa": "/lə ka.do/",
+   "zh": "礼物（复数 les cadeaux）",
+   "en": "present, gift"
+  },
+  {
+   "word": "l'anniversaire (m.)",
+   "ipa": "/la.ni.vɛʁ.sɛʁ/",
+   "zh": "生日",
+   "en": "birthday"
+  },
+  {
+   "word": "servir à",
+   "ipa": "/sɛʁ.vi.ʁ‿a/",
+   "zh": "用来…（À quoi ça sert ? Ça sert à téléphoner.）",
+   "en": "to be used for"
+  },
+  {
+   "word": "utile",
+   "ipa": "/y.til/",
+   "zh": "有用的",
+   "en": "useful"
+  },
+  {
+   "word": "pratique",
+   "ipa": "/pʁa.tik/",
+   "zh": "实用的；方便的",
+   "en": "practical, handy"
+  },
+  {
+   "word": "l'étui (m.)",
+   "ipa": "/le.tɥi/",
+   "zh": "保护套；盒子",
+   "en": "case"
+  },
+  {
+   "word": "la coque",
+   "ipa": "/la kɔk/",
+   "zh": "手机壳",
+   "en": "phone case"
+  },
+  {
+   "word": "ce, cet, cette, ces",
+   "ipa": "/sə sɛt sɛt se/",
+   "zh": "指示形容词：这个、这些（ce sac, cet étui, cette valise, ces objets）",
+   "en": "this, that; these, those"
+  },
+  {
+   "word": "qu'est-ce que c'est ?",
+   "ipa": "/kɛs kə sɛ/",
+   "zh": "这是什么？",
+   "en": "what is it?"
+  },
+  {
+   "word": "pourquoi / parce que",
+   "ipa": "/puʁ.kwa/ /paʁs kə/",
+   "zh": "为什么 / 因为",
+   "en": "why / because"
+  }
+ ]
+}

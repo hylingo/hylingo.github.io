@@ -1,0 +1,2143 @@
+{
+ "unit": 9,
+ "sets": [
+  {
+   "title": "9A Qu'est-ce qu'on fait ?",
+   "titleZh": "9A 我们做什么？（5 个特别的度假点子）",
+   "page": 130,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "5 idées originales de vacances !",
+     "en": "5 original holiday ideas!",
+     "zh": "5 个特别的度假点子！"
+    },
+    {
+     "fr": "Les vacances à vélo",
+     "en": "Cycling holidays",
+     "zh": "骑自行车度假"
+    },
+    {
+     "fr": "Vous êtes sportif/sportive ? Pensez aux vacances à vélo.",
+     "en": "Are you sporty? Think about a cycling holiday.",
+     "zh": "您爱运动吗？考虑一下骑车度假吧。"
+    },
+    {
+     "fr": "C'est plus écologique que l'avion ou la voiture.",
+     "en": "It's greener than the plane or the car.",
+     "zh": "这比坐飞机或开车更环保。"
+    },
+    {
+     "fr": "La nuit, vous dormez sous une tente dans un camping ou dans une chambre d'hôtes.",
+     "en": "At night, you sleep in a tent at a campsite or in a guest room.",
+     "zh": "晚上，您在露营地的帐篷里或民宿里睡觉。"
+    },
+    {
+     "fr": "Mais la météo peut être un problème.",
+     "en": "But the weather can be a problem.",
+     "zh": "不过天气可能是个问题。"
+    },
+    {
+     "fr": "Voyager en van",
+     "en": "Travelling by van",
+     "zh": "开房车旅行"
+    },
+    {
+     "fr": "Vous détestez organiser vos vacances ? Vous aimez être indépendant(e) ?",
+     "en": "Do you hate organising your holidays? Do you like being independent?",
+     "zh": "您讨厌安排假期吗？您喜欢自由自在吗？"
+    },
+    {
+     "fr": "Avec un van, vous avez le transport et l'hébergement.",
+     "en": "With a van, you have both transport and accommodation.",
+     "zh": "有了房车，交通和住宿就都有了。"
+    },
+    {
+     "fr": "Vous pouvez aller à la mer ou à la montagne. C'est très pratique !",
+     "en": "You can go to the sea or to the mountains. It's very practical!",
+     "zh": "您可以去海边，也可以去山里。非常方便！"
+    },
+    {
+     "fr": "L'échange de maisons ou d'appartements",
+     "en": "Swapping houses or flats",
+     "zh": "交换房屋或公寓"
+    },
+    {
+     "fr": "Vous voulez partir en vacances avec votre famille ?",
+     "en": "Do you want to go on holiday with your family?",
+     "zh": "您想和家人一起去度假吗？"
+    },
+    {
+     "fr": "Vous pouvez échanger votre maison ou votre appartement.",
+     "en": "You can swap your house or your flat.",
+     "zh": "您可以交换自己的房子或公寓。"
+    },
+    {
+     "fr": "Vous vivez dans le logement d'une autre famille et cette famille vit chez vous.",
+     "en": "You live in another family's home and that family lives in yours.",
+     "zh": "您住在另一家人的住处，那家人住在您家。"
+    },
+    {
+     "fr": "Ces logements sont aussi confortables que des locations, mais ils sont gratuits !",
+     "en": "These homes are as comfortable as rentals, but they are free!",
+     "zh": "这些住处和租的房子一样舒适，但是免费！"
+    },
+    {
+     "fr": "Le wwoofing",
+     "en": "Wwoofing",
+     "zh": "农场换宿（wwoofing）"
+    },
+    {
+     "fr": "Vous aimez la campagne et vous n'avez pas beaucoup d'argent ?",
+     "en": "Do you like the countryside and not have much money?",
+     "zh": "您喜欢乡村，但钱不多？"
+    },
+    {
+     "fr": "Avec le wwoofing, vous travaillez quatre heures par jour dans une ferme biologique et vous y dormez et mangez gratuitement.",
+     "en": "With wwoofing, you work four hours a day on an organic farm and you sleep and eat there for free.",
+     "zh": "参加农场换宿，您每天在有机农场工作四小时，就能在那里免费吃住。"
+    },
+    {
+     "fr": "C'est possible de « wwoofer » dans beaucoup de pays !",
+     "en": "You can \"wwoof\" in lots of countries!",
+     "zh": "在很多国家都可以“wwoof”！"
+    },
+    {
+     "fr": "La micro-aventure",
+     "en": "The micro-adventure",
+     "zh": "微冒险"
+    },
+    {
+     "fr": "Vous êtes courageux/courageuse et vous adorez l'aventure ?",
+     "en": "Are you brave and do you love adventure?",
+     "zh": "您很勇敢，又热爱冒险吗？"
+    },
+    {
+     "fr": "Choisissez la micro-aventure et faites une expérience différente près de chez vous.",
+     "en": "Choose a micro-adventure and try something different close to home.",
+     "zh": "那就选择微冒险，在家附近来一次不一样的体验。"
+    },
+    {
+     "fr": "Sport extrême, nuit dans un igloo : vivez quelques heures extraordinaires !",
+     "en": "Extreme sport, a night in an igloo: enjoy a few extraordinary hours!",
+     "zh": "极限运动、在冰屋里过夜：度过几个小时的非凡时光吧！"
+    }
+   ]
+  },
+  {
+   "title": "9B Hôtel Atlantique, j'écoute !",
+   "titleZh": "9B 大西洋酒店，您请讲！（电话订房）",
+   "page": 131,
+   "tracks": [
+    130
+   ],
+   "segments": [
+    {
+     "fr": "Hôtel Atlantique, j'écoute !",
+     "en": "Hôtel Atlantique, how can I help?",
+     "zh": "大西洋酒店，您请讲！",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Bonjour, madame.",
+     "en": "Hello, madam.",
+     "zh": "您好，女士。",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Je voudrais réserver une chambre dans votre hôtel pour les vacances.",
+     "en": "I'd like to book a room in your hotel for the holidays.",
+     "zh": "我想在你们酒店订一个假期住的房间。",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Oui, bien sûr ! À quelles dates ?",
+     "en": "Yes, of course! For which dates?",
+     "zh": "好的，当然！哪几天？",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Du 18 au 23 août.",
+     "en": "From the 18th to the 23rd of August.",
+     "zh": "8 月 18 日到 23 日。",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Je regarde…",
+     "en": "Let me have a look…",
+     "zh": "我看一下……",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Alors, pour une arrivée le 18 août et un départ le 23, oui, nous avons encore des chambres.",
+     "en": "So, arriving on 18 August and leaving on the 23rd, yes, we still have rooms.",
+     "zh": "嗯，8 月 18 日入住、23 日退房，有的，我们还有房间。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "C'est pour combien de personnes ?",
+     "en": "How many people is it for?",
+     "zh": "一共几位？",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Nous sommes deux adultes, un enfant et un bébé.",
+     "en": "We are two adults, one child and a baby.",
+     "zh": "我们是两个大人、一个孩子和一个婴儿。",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Vous souhaitez une chambre familiale ?",
+     "en": "Would you like a family room?",
+     "zh": "您想要家庭房吗？",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "C'est une chambre avec un lit double et deux lits simples.",
+     "en": "It's a room with a double bed and two single beds.",
+     "zh": "就是有一张双人床和两张单人床的房间。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Mais on peut aussi mettre un lit bébé.",
+     "en": "But we can also put in a cot.",
+     "zh": "不过我们也可以加一张婴儿床。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Oui, c'est parfait.",
+     "en": "Yes, that's perfect.",
+     "zh": "好的，太好了。",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Vous voulez une chambre avec vue sur la mer ou une chambre avec vue sur rue ?",
+     "en": "Do you want a room with a sea view or a room with a street view?",
+     "zh": "您要海景房还是街景房？",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Combien elles coûtent ?",
+     "en": "How much do they cost?",
+     "zh": "它们多少钱？",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Les chambres avec vue sur la mer sont à 170 euros la nuit, et les chambres avec vue sur rue sont à 140 euros la nuit.",
+     "en": "Sea-view rooms are 170 euros a night, and street-view rooms are 140 euros a night.",
+     "zh": "海景房每晚 170 欧元，街景房每晚 140 欧元。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Je vais prendre une chambre avec vue sur rue, elles sont moins chères que les chambres avec vue sur la mer.",
+     "en": "I'll take a street-view room; they're cheaper than the sea-view rooms.",
+     "zh": "我要一间街景房，它们比海景房便宜。",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Le petit déjeuner est compris ?",
+     "en": "Is breakfast included?",
+     "zh": "含早餐吗？",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Non, c'est 7,50 euros par jour et par personne.",
+     "en": "No, it's 7.50 euros per day per person.",
+     "zh": "不含，每人每天 7.50 欧元。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "D'accord. Nous avons un petit chien.",
+     "en": "OK. We have a small dog.",
+     "zh": "好的。我们有一只小狗。",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Les animaux sont acceptés, je crois ?",
+     "en": "Pets are allowed, I think?",
+     "zh": "我想你们是可以带动物的吧？",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Oui, les petits animaux.",
+     "en": "Yes, small animals.",
+     "zh": "可以，小型动物可以。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Et il y a un parking privé ?",
+     "en": "And is there a private car park?",
+     "zh": "那有私人停车场吗？",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Non, mais il y a un parking public à côté de l'hôtel.",
+     "en": "No, but there's a public car park next to the hotel.",
+     "zh": "没有，但酒店旁边有一个公共停车场。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Et pour les activités ?",
+     "en": "And what about activities?",
+     "zh": "那活动方面呢？",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Je ne connais pas la région, qu'est-ce qu'on peut faire ?",
+     "en": "I don't know the area; what can we do?",
+     "zh": "我不熟悉这个地区，可以做些什么？",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Beaucoup de choses !",
+     "en": "Lots of things!",
+     "zh": "很多事情！",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Il y a des villages traditionnels à visiter.",
+     "en": "There are traditional villages to visit.",
+     "zh": "有一些传统村庄可以参观。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "La mer est à 10 minutes à pied.",
+     "en": "The sea is a 10-minute walk away.",
+     "zh": "走路 10 分钟就到海边。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Vous pouvez bronzer et vous baigner.",
+     "en": "You can sunbathe and go swimming.",
+     "zh": "您可以晒太阳、下海游泳。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Vous pouvez aussi faire du sport : de la randonnée dans les montagnes ou du surf.",
+     "en": "You can also do sport: hiking in the mountains or surfing.",
+     "zh": "您也可以运动：去山里徒步，或者冲浪。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Et il y a beaucoup de restaurants pour goûter la cuisine locale !",
+     "en": "And there are lots of restaurants where you can try the local food!",
+     "zh": "还有很多餐厅可以品尝当地菜！",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Ah oui ? Et quels restaurants ?",
+     "en": "Oh really? Which restaurants?",
+     "zh": "是吗？有哪些餐厅？",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "Il y a par exemple « Le Bistrot de la mer » et « Chez Albert » mais la cuisine est meilleure au « Bistrot de la mer » que « Chez Albert ».",
+     "en": "For example there's \"Le Bistrot de la mer\" and \"Chez Albert\", but the food is better at \"Bistrot de la mer\" than at \"Chez Albert\".",
+     "zh": "比如有“Le Bistrot de la mer”和“Chez Albert”，不过“Bistrot de la mer”的菜比“Chez Albert”的更好吃。",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "D'accord, alors je réserve une chambre.",
+     "en": "OK, then I'll book a room.",
+     "zh": "好的，那我订一间房。",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "À quel nom s'il vous plaît ?",
+     "en": "In what name, please?",
+     "zh": "请问用什么名字预订？",
+     "speaker": "La réceptionniste"
+    },
+    {
+     "fr": "Jérôme Cassotti. C - A - S - S - O - T - T - I",
+     "en": "Jérôme Cassotti. C - A - S - S - O - T - T - I",
+     "zh": "Jérôme Cassotti。C - A - S - S - O - T - T - I",
+     "speaker": "Le touriste"
+    },
+    {
+     "fr": "C'est noté ! Bonne journée, monsieur !",
+     "en": "Got it! Have a nice day, sir!",
+     "zh": "记下了！祝您愉快，先生！",
+     "speaker": "La réceptionniste"
+    }
+   ]
+  },
+  {
+   "title": "9C À l'aéroport",
+   "titleZh": "9C 在机场（Loïc 和 Marina 度假归来）",
+   "page": 132,
+   "tracks": [
+    131
+   ],
+   "segments": [
+    {
+     "fr": "Tiens ! Salut Marina !",
+     "en": "Hey! Hi Marina!",
+     "zh": "咦！嗨，Marina！",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "Qu'est-ce que tu fais à l'aéroport ?",
+     "en": "What are you doing at the airport?",
+     "zh": "你在机场做什么？",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "Je rentre de vacances !",
+     "en": "I'm coming back from holiday!",
+     "zh": "我度假回来！",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Tu arrives d'où ?",
+     "en": "Where are you arriving from?",
+     "zh": "你从哪儿来？",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "J'arrive de Nouvelle-Zélande.",
+     "en": "I've just come from New Zealand.",
+     "zh": "我从新西兰来。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Génial ! Qu'est-ce que tu as fait ?",
+     "en": "Great! What did you do?",
+     "zh": "太棒了！你都做了什么？",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "Beaucoup de choses ! J'ai fait de la randonnée.",
+     "en": "Lots of things! I went hiking.",
+     "zh": "很多事情！我去徒步了。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "J'ai visité des villes et des musées. J'ai vu des amis.",
+     "en": "I visited towns and museums. I saw some friends.",
+     "zh": "我参观了一些城市和博物馆，还见了朋友。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Tu as des amis en Nouvelle-Zélande ?",
+     "en": "You have friends in New Zealand?",
+     "zh": "你在新西兰有朋友？",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "Oui, Yvonne et Nathan.",
+     "en": "Yes, Yvonne and Nathan.",
+     "zh": "有，Yvonne 和 Nathan。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Yvonne vient d'Irlande et Nathan vient des États-Unis.",
+     "en": "Yvonne comes from Ireland and Nathan comes from the United States.",
+     "zh": "Yvonne 来自爱尔兰，Nathan 来自美国。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Mais ils habitent en Nouvelle-Zélande, dans l'île du Sud, dans un petit village à la campagne.",
+     "en": "But they live in New Zealand, on the South Island, in a little village in the countryside.",
+     "zh": "不过他们住在新西兰南岛乡下的一个小村子里。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Tu as aimé ?",
+     "en": "Did you like it?",
+     "zh": "你喜欢吗？",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "Oui, j'ai adoré. C'est vraiment un pays génial.",
+     "en": "Yes, I loved it. It's a really great country.",
+     "zh": "喜欢，我特别喜欢。那真是个很棒的国家。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "C'est magnifique, les gens sont très gentils et on mange bien.",
+     "en": "It's beautiful, the people are very kind and the food is good.",
+     "zh": "那里非常美，人很友善，吃得也好。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Tu as pris des photos ?",
+     "en": "Did you take photos?",
+     "zh": "你拍照了吗？",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "Oui, beaucoup.",
+     "en": "Yes, lots.",
+     "zh": "拍了，很多。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Et toi, qu'est-ce que tu fais à l'aéroport ?",
+     "en": "And you, what are you doing at the airport?",
+     "zh": "你呢，你在机场做什么？",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Je reviens du Danemark, de Copenhague.",
+     "en": "I'm coming back from Denmark, from Copenhagen.",
+     "zh": "我从丹麦哥本哈根回来。",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "Je ne connais pas Copenhague.",
+     "en": "I don't know Copenhagen.",
+     "zh": "我没去过哥本哈根。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "C'est très sympa et très animé.",
+     "en": "It's very nice and very lively.",
+     "zh": "那儿很不错，很热闹。",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "Il y a beaucoup de cafés et de restaurants. Tu dois y aller !",
+     "en": "There are lots of cafés and restaurants. You must go there!",
+     "zh": "有很多咖啡馆和餐厅。你一定要去！",
+     "speaker": "Loïc"
+    },
+    {
+     "fr": "Ah oui, mais pas aujourd'hui !",
+     "en": "Oh yes, but not today!",
+     "zh": "好啊，但不是今天！",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "J'ai fait 25 heures d'avion et je suis fatiguée.",
+     "en": "I've been on a plane for 25 hours and I'm tired.",
+     "zh": "我坐了 25 个小时飞机，很累。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Je vais rentrer chez moi.",
+     "en": "I'm going to go home.",
+     "zh": "我要回家了。",
+     "speaker": "Marina"
+    },
+    {
+     "fr": "Ok, à la prochaine !",
+     "en": "OK, see you next time!",
+     "zh": "好，下次见！",
+     "speaker": "Loïc"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les consonnes [f] et [v]",
+   "titleZh": "9 发音：辅音 [f] 和 [v]",
+   "page": 134,
+   "tracks": [
+    133,
+    134,
+    135
+   ],
+   "segments": [
+    {
+     "fr": "enfant",
+     "en": "child",
+     "zh": "孩子"
+    },
+    {
+     "fr": "vacances",
+     "en": "holidays",
+     "zh": "假期"
+    },
+    {
+     "fr": "fou, vous",
+     "en": "crazy, you",
+     "zh": "疯的 / 您（[f] 和 [v] 不同）"
+    },
+    {
+     "fr": "photos, photos",
+     "en": "photos, photos",
+     "zh": "照片 / 照片（相同）"
+    },
+    {
+     "fr": "positif, positive",
+     "en": "positive (m.), positive (f.)",
+     "zh": "积极的（阳性 / 阴性）"
+    },
+    {
+     "fr": "je vais, je fais",
+     "en": "I go, I do",
+     "zh": "我去 / 我做"
+    },
+    {
+     "fr": "vélo, vélo",
+     "en": "bike, bike",
+     "zh": "自行车 / 自行车（相同）"
+    },
+    {
+     "fr": "Les enfants font des photos dans la ferme familiale.",
+     "en": "The children take photos on the family farm.",
+     "zh": "孩子们在自家农场里拍照。"
+    },
+    {
+     "fr": "Nous voyageons dans une voiture neuve pendant les vacances.",
+     "en": "We travel in a brand-new car during the holidays.",
+     "zh": "假期里我们开着一辆新车旅行。"
+    },
+    {
+     "fr": "Vivez une aventure à vélo, faites des efforts, soyez actif et positif !",
+     "en": "Have an adventure by bike, make an effort, be active and positive!",
+     "zh": "来一场自行车冒险吧，加把劲，保持活力和积极！"
+    },
+    {
+     "fr": "Vous voulez faire des efforts avec des activités sportives difficiles.",
+     "en": "You want to push yourself with difficult sports activities.",
+     "zh": "您想通过有难度的体育活动来锻炼自己。"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Aurélia, Bérénice et Leïla",
+   "titleZh": "9 单元小结：Aurélia、Bérénice 和 Leïla 商量假期",
+   "page": 134,
+   "tracks": [
+    136
+   ],
+   "segments": [
+    {
+     "fr": "On part en vacances ensemble cet été ?",
+     "en": "Shall we go on holiday together this summer?",
+     "zh": "今年夏天我们一起去度假吗？",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "Oui !",
+     "en": "Yes!",
+     "zh": "好啊！",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Comme d'habitude !",
+     "en": "As usual!",
+     "zh": "跟往常一样！",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "On va où ? Vous avez des idées ?",
+     "en": "Where shall we go? Do you have any ideas?",
+     "zh": "我们去哪儿？你们有想法吗？",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "On peut faire du camping dans le sud de la France !",
+     "en": "We could go camping in the south of France!",
+     "zh": "我们可以去法国南部露营！",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Ah non, je déteste le camping !",
+     "en": "Oh no, I hate camping!",
+     "zh": "啊不，我讨厌露营！",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "Avec les enfants, ce n'est pas pratique.",
+     "en": "With the children, it's not practical.",
+     "zh": "带着孩子不方便。",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "Je préfère l'hôtel, c'est plus confortable !",
+     "en": "I prefer a hotel, it's more comfortable!",
+     "zh": "我更喜欢酒店，更舒服！",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "Mais le camping est moins cher.",
+     "en": "But camping is cheaper.",
+     "zh": "可是露营更便宜。",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Alors, on peut louer une maison, c'est moins cher que l'hôtel et plus confortable que le camping !",
+     "en": "Then we could rent a house; it's cheaper than a hotel and more comfortable than camping!",
+     "zh": "那我们可以租一栋房子，比酒店便宜，又比露营舒服！",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "Ok, mais où ?",
+     "en": "OK, but where?",
+     "zh": "好，但是去哪儿？",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "Dans le sud de la France ?",
+     "en": "In the south of France?",
+     "zh": "法国南部？",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Et pourquoi pas à l'étranger ?",
+     "en": "And why not abroad?",
+     "zh": "为什么不去国外呢？",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "Ah oui, je suis d'accord ! On va au Sénégal ?",
+     "en": "Oh yes, I agree! Shall we go to Senegal?",
+     "zh": "对，我同意！我们去塞内加尔？",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "C'est magnifique le Sénégal, mais je ne veux pas prendre l'avion.",
+     "en": "Senegal is beautiful, but I don't want to fly.",
+     "zh": "塞内加尔很美，但我不想坐飞机。",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Ce n'est pas écologique.",
+     "en": "It's not environmentally friendly.",
+     "zh": "那不环保。",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "J'ai une idée. Mon amie Hélène vient de Belgique.",
+     "en": "I have an idea. My friend Hélène comes from Belgium.",
+     "zh": "我有个主意。我的朋友 Hélène 是比利时人。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "Elle a une maison de vacances dans la campagne belge et elle la loue.",
+     "en": "She has a holiday house in the Belgian countryside and she rents it out.",
+     "zh": "她在比利时乡下有一栋度假屋，而且对外出租。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "C'est à Mélin, un très beau village près de Bruxelles.",
+     "en": "It's in Mélin, a very pretty village near Brussels.",
+     "zh": "在 Mélin，布鲁塞尔附近一个很漂亮的村子。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "Pourquoi pas, qu'est-ce qu'on peut faire en Belgique ?",
+     "en": "Why not, what can we do in Belgium?",
+     "zh": "也行啊，在比利时可以做什么？",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "On peut visiter Bruxelles et Gand.",
+     "en": "We can visit Brussels and Ghent.",
+     "zh": "可以游览布鲁塞尔和根特。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "Ce sont des villes très animées.",
+     "en": "They are very lively cities.",
+     "zh": "那是两座很热闹的城市。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "On peut aussi aller une journée à la mer pour bronzer et se baigner.",
+     "en": "We can also spend a day at the seaside to sunbathe and swim.",
+     "zh": "我们也可以去海边玩一天，晒太阳、游泳。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "Et sa maison, elle est comment ?",
+     "en": "And her house, what's it like?",
+     "zh": "她的房子怎么样？",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Il y a combien de chambres ?",
+     "en": "How many bedrooms are there?",
+     "zh": "有几间卧室？",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Elle est grande.",
+     "en": "It's big.",
+     "zh": "房子很大。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "Il y a trois chambres avec des lits doubles, et une grande chambre avec quatre lits simples.",
+     "en": "There are three bedrooms with double beds, and one big bedroom with four single beds.",
+     "zh": "有三间带双人床的卧室，还有一间放着四张单人床的大卧室。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "C'est parfait pour nous et les enfants !",
+     "en": "That's perfect for us and the children!",
+     "zh": "对我们和孩子们来说太合适了！",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "Et les animaux sont acceptés ? Pour mon chien…",
+     "en": "And are pets allowed? For my dog…",
+     "zh": "那可以带动物吗？我的狗……",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Je pense. Elle a aussi un chien.",
+     "en": "I think so. She has a dog too.",
+     "zh": "我想可以。她自己也有一只狗。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "Et combien ça coûte ?",
+     "en": "And how much does it cost?",
+     "zh": "那要多少钱？",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "800 euros la semaine, je crois.",
+     "en": "800 euros a week, I think.",
+     "zh": "我记得是一周 800 欧元。",
+     "speaker": "Leïla"
+    },
+    {
+     "fr": "C'est bon pour moi.",
+     "en": "That's fine by me.",
+     "zh": "我没问题。",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "Pour moi aussi. On y va quand ?",
+     "en": "For me too. When shall we go?",
+     "zh": "我也是。我们什么时候去？",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Du 8 au 15 août ?",
+     "en": "From the 8th to the 15th of August?",
+     "zh": "8 月 8 日到 15 日？",
+     "speaker": "Aurélia"
+    },
+    {
+     "fr": "Parfait !",
+     "en": "Perfect!",
+     "zh": "太好了！",
+     "speaker": "Bérénice"
+    },
+    {
+     "fr": "Super, j'appelle Hélène pour réserver !",
+     "en": "Great, I'll call Hélène to book!",
+     "zh": "太棒了，我给 Hélène 打电话预订！",
+     "speaker": "Leïla"
+    }
+   ]
+  },
+  {
+   "title": "9E Visitez la France avec ses peintres !",
+   "titleZh": "9E 跟着画家游法国",
+   "page": 136,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Gustave Courbet est né en Franche-Comté.",
+     "en": "Gustave Courbet was born in Franche-Comté.",
+     "zh": "Gustave Courbet 出生在弗朗什-孔泰。"
+    },
+    {
+     "fr": "À 20 ans, il est allé à Paris, mais il est revenu dans cette région à 30 ans.",
+     "en": "At 20 he went to Paris, but he came back to this region at 30.",
+     "zh": "20 岁时他去了巴黎，但 30 岁时又回到了这个地区。"
+    },
+    {
+     "fr": "Sur ce tableau, il y a une rivière, des maisons et de l'herbe verte.",
+     "en": "In this painting there is a river, some houses and green grass.",
+     "zh": "这幅画上有一条河、几栋房子和绿色的草地。"
+    },
+    {
+     "fr": "Avec ses forêts et sa nature, c'est une belle région !",
+     "en": "With its forests and its nature, it's a beautiful region!",
+     "zh": "这里有森林和大自然，是个美丽的地区！"
+    },
+    {
+     "fr": "Paul Cézanne est né en Provence.",
+     "en": "Paul Cézanne was born in Provence.",
+     "zh": "Paul Cézanne 出生在普罗旺斯。"
+    },
+    {
+     "fr": "Après ses études, il est parti à Paris, mais il est souvent retourné dans sa région.",
+     "en": "After his studies he left for Paris, but he often went back to his region.",
+     "zh": "学业结束后他去了巴黎，但经常回到家乡。"
+    },
+    {
+     "fr": "Sur cette peinture, on voit des arbres, des champs et la montagne Sainte-Victoire.",
+     "en": "In this painting we can see trees, fields and the Sainte-Victoire mountain.",
+     "zh": "在这幅画上，可以看到树木、田野和圣维克多山。"
+    },
+    {
+     "fr": "C'est un endroit parfait pour la randonnée !",
+     "en": "It's a perfect place for hiking!",
+     "zh": "这是个徒步的绝佳去处！"
+    },
+    {
+     "fr": "Claude Monet a habité plusieurs années en Normandie.",
+     "en": "Claude Monet lived in Normandy for several years.",
+     "zh": "Claude Monet 在诺曼底住过好几年。"
+    },
+    {
+     "fr": "Il est mort dans un petit village normand, Giverny.",
+     "en": "He died in a little Norman village, Giverny.",
+     "zh": "他在诺曼底的小村庄吉维尼去世。"
+    },
+    {
+     "fr": "Sur ce tableau, on voit un chemin, des fleurs, la plage et la mer.",
+     "en": "In this painting we can see a path, flowers, the beach and the sea.",
+     "zh": "这幅画上可以看到一条小路、花、海滩和大海。"
+    },
+    {
+     "fr": "En Normandie, la mer est froide, mais c'est très joli !",
+     "en": "In Normandy the sea is cold, but it's very pretty!",
+     "zh": "在诺曼底，海水很冷，但景色很美！"
+    },
+    {
+     "fr": "Berthe Morisot a fait beaucoup de peintures de la campagne près de Paris.",
+     "en": "Berthe Morisot painted many pictures of the countryside near Paris.",
+     "zh": "Berthe Morisot 画了很多巴黎近郊乡村的画。"
+    },
+    {
+     "fr": "Ici, c'est un lac dans le bois de Boulogne.",
+     "en": "Here, it's a lake in the Bois de Boulogne.",
+     "zh": "这里画的是布洛涅森林里的一个湖。"
+    },
+    {
+     "fr": "Deux femmes font du bateau.",
+     "en": "Two women are boating.",
+     "zh": "两位女士在划船。"
+    },
+    {
+     "fr": "Il y a aussi deux canards.",
+     "en": "There are also two ducks.",
+     "zh": "还有两只鸭子。"
+    },
+    {
+     "fr": "Ce bois est très agréable pour se promener !",
+     "en": "This wood is a very pleasant place for a walk!",
+     "zh": "这片树林非常适合散步！"
+    }
+   ]
+  },
+  {
+   "title": "9F Retour de vacances",
+   "titleZh": "9F 度假归来（Damien 和 Laurence 通电话）",
+   "page": 137,
+   "tracks": [
+    137
+   ],
+   "segments": [
+    {
+     "fr": "Allô, Laurence, c'est Damien. Tu vas bien ?",
+     "en": "Hello, Laurence, it's Damien. Are you well?",
+     "zh": "喂，Laurence，我是 Damien。你好吗？",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Salut Damien ! Oui, très bien et toi ?",
+     "en": "Hi Damien! Yes, very well, and you?",
+     "zh": "嗨，Damien！我很好，你呢？",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Très bien, merci. Tu es rentrée de Martinique ?",
+     "en": "Very well, thanks. Are you back from Martinique?",
+     "zh": "很好，谢谢。你从马提尼克回来了？",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Oui, hier.",
+     "en": "Yes, yesterday.",
+     "zh": "对，昨天回来的。",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Alors… Raconte !",
+     "en": "So… tell me all about it!",
+     "zh": "那……快讲讲！",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "C'est magnifique !",
+     "en": "It's beautiful!",
+     "zh": "那里太美了！",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Les plages sont superbes et il y a beaucoup de plantes et de fleurs.",
+     "en": "The beaches are superb and there are lots of plants and flowers.",
+     "zh": "海滩美极了，还有很多植物和花。",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Tu as fait de la plongée ?",
+     "en": "Did you go diving?",
+     "zh": "你去潜水了吗？",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Oui avec Éva, ma copine martiniquaise.",
+     "en": "Yes, with Éva, my friend from Martinique.",
+     "zh": "去了，和我的马提尼克朋友 Éva 一起。",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Elle connaît des lieux incroyables pour la plongée.",
+     "en": "She knows some incredible places for diving.",
+     "zh": "她知道一些特别棒的潜水地点。",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Nous sommes allées dans le sud de l'île et nous avons vu des poissons rouges, jaunes, bleus, blancs.",
+     "en": "We went to the south of the island and we saw red, yellow, blue and white fish.",
+     "zh": "我们去了岛的南部，看到了红的、黄的、蓝的、白的鱼。",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Génial !",
+     "en": "Great!",
+     "zh": "太棒了！",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Et toi, qu'est-ce que tu as fait finalement ?",
+     "en": "And you, what did you do in the end?",
+     "zh": "你呢，你最后做了什么？",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Qu'est-ce que vous avez décidé, ta femme et toi ?",
+     "en": "What did you and your wife decide?",
+     "zh": "你和你太太是怎么决定的？",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Nous sommes allés chez mon cousin, à la campagne.",
+     "en": "We went to my cousin's, in the countryside.",
+     "zh": "我们去了乡下我表兄家。",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Il habite où ?",
+     "en": "Where does he live?",
+     "zh": "他住在哪儿？",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "En Suisse. Il habite dans une ferme à 50 kilomètres de Lausanne.",
+     "en": "In Switzerland. He lives on a farm 50 kilometres from Lausanne.",
+     "zh": "在瑞士。他住在离洛桑 50 公里的一个农场里。",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Dans une ferme ? Il a des animaux ?",
+     "en": "On a farm? Does he have animals?",
+     "zh": "住在农场？他养动物吗？",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Oui, des vaches.",
+     "en": "Yes, cows.",
+     "zh": "养，有奶牛。",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Mais aussi deux chats, un chien, des lapins et des poules !",
+     "en": "But also two cats, a dog, rabbits and hens!",
+     "zh": "还有两只猫、一条狗、几只兔子和母鸡！",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Les enfants ont adoré !",
+     "en": "The children loved it!",
+     "zh": "孩子们喜欢极了！",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Et toi, tu as aimé ?",
+     "en": "And you, did you like it?",
+     "zh": "那你呢，你喜欢吗？",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Moi, tu sais, j'aime bien la campagne.",
+     "en": "Me, you know, I quite like the countryside.",
+     "zh": "我嘛，你知道，我还挺喜欢乡村的。",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "J'adore entendre les petits oiseaux le matin, mais je préfère les vacances à la mer.",
+     "en": "I love hearing the little birds in the morning, but I prefer holidays by the sea.",
+     "zh": "我很喜欢早上听小鸟叫，但我更喜欢去海边度假。",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Ah ? Tu n'as pas aimé la vie à la ferme ?",
+     "en": "Oh? You didn't like life on the farm?",
+     "zh": "哦？你不喜欢农场生活？",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Si, c'est bien, mais j'aime mieux bronzer et nager.",
+     "en": "Yes I did, it's nice, but I'd rather sunbathe and swim.",
+     "zh": "喜欢啊，挺好的，但我更喜欢晒太阳和游泳。",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Damien, je suis désolée, je dois partir maintenant.",
+     "en": "Damien, I'm sorry, I have to go now.",
+     "zh": "Damien，不好意思，我现在得走了。",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "J'ai un rendez-vous.",
+     "en": "I have an appointment.",
+     "zh": "我有个约。",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "On déjeune ensemble cette semaine pour finir cette conversation ?",
+     "en": "Shall we have lunch together this week to finish this conversation?",
+     "zh": "这周我们一起吃午饭，把话聊完？",
+     "speaker": "Laurence"
+    },
+    {
+     "fr": "Avec plaisir ! Jeudi midi ?",
+     "en": "With pleasure! Thursday lunchtime?",
+     "zh": "很乐意！周四中午？",
+     "speaker": "Damien"
+    },
+    {
+     "fr": "Parfait, à jeudi !",
+     "en": "Perfect, see you Thursday!",
+     "zh": "好的，周四见！",
+     "speaker": "Laurence"
+    }
+   ]
+  },
+  {
+   "title": "9G Bonjour de Marseille !",
+   "titleZh": "9G 来自马赛的问候（Carole 的明信片）",
+   "page": 138,
+   "tracks": [],
+   "segments": [
+    {
+     "fr": "Salut Mehdi !",
+     "en": "Hi Mehdi!",
+     "zh": "嗨，Mehdi！"
+    },
+    {
+     "fr": "Je suis en vacances chez des amis à Marseille. C'est génial !",
+     "en": "I'm on holiday at some friends' place in Marseille. It's great!",
+     "zh": "我在马赛的朋友家度假。太棒了！"
+    },
+    {
+     "fr": "Je vais à la plage, je me baigne dans les Calanques et je bronze !",
+     "en": "I go to the beach, I swim in the Calanques and I sunbathe!",
+     "zh": "我去海滩，在 Calanques 峡湾里游泳，还晒太阳！"
+    },
+    {
+     "fr": "Hier, il ne faisait pas beau. Il y avait des nuages.",
+     "en": "Yesterday the weather wasn't nice. It was cloudy.",
+     "zh": "昨天天气不好，有云。"
+    },
+    {
+     "fr": "Ce n'est pas normal à Marseille !",
+     "en": "That's not normal in Marseille!",
+     "zh": "这在马赛可不正常！"
+    },
+    {
+     "fr": "Alors, j'ai visité le Mucem. C'était très intéressant !",
+     "en": "So I visited the Mucem. It was very interesting!",
+     "zh": "于是我参观了 Mucem 博物馆。非常有意思！"
+    },
+    {
+     "fr": "Aujourd'hui, j'ai pris le bateau. J'ai visité le château d'If.",
+     "en": "Today I took the boat. I visited the Château d'If.",
+     "zh": "今天我坐了船，参观了伊夫堡。"
+    },
+    {
+     "fr": "Tu sais, c'est la prison du « Comte de Monte-Cristo », le roman d'Alexandre Dumas.",
+     "en": "You know, it's the prison in \"The Count of Monte Cristo\", the novel by Alexandre Dumas.",
+     "zh": "你知道的，就是大仲马的小说《基督山伯爵》里的那座监狱。"
+    },
+    {
+     "fr": "Il se trouve sur une île à 4 kilomètres de Marseille.",
+     "en": "It's on an island 4 kilometres from Marseille.",
+     "zh": "它在离马赛 4 公里的一座岛上。"
+    },
+    {
+     "fr": "Et demain, je vais faire une randonnée à cheval avec mes amis pour découvrir la Provence.",
+     "en": "And tomorrow I'm going horse riding with my friends to explore Provence.",
+     "zh": "明天我要和朋友们骑马郊游，去看看普罗旺斯。"
+    },
+    {
+     "fr": "On va pique-niquer, je suis très contente !",
+     "en": "We're going to have a picnic, I'm really happy!",
+     "zh": "我们还要野餐，我特别开心！"
+    },
+    {
+     "fr": "À bientôt, Carole",
+     "en": "See you soon, Carole",
+     "zh": "回头见，Carole"
+    }
+   ]
+  },
+  {
+   "title": "Phonie-graphie : les consonnes [k] et [g]",
+   "titleZh": "9 发音：辅音 [k] 和 [g]",
+   "page": 140,
+   "tracks": [
+    139,
+    140,
+    141
+   ],
+   "segments": [
+    {
+     "fr": "carte",
+     "en": "card; map",
+     "zh": "卡片；地图"
+    },
+    {
+     "fr": "groupe",
+     "en": "group",
+     "zh": "小组"
+    },
+    {
+     "fr": "gare, car",
+     "en": "station, coach",
+     "zh": "火车站 / 大巴（[g] 和 [k] 不同）"
+    },
+    {
+     "fr": "carte, carte",
+     "en": "card, card",
+     "zh": "卡片 / 卡片（相同）"
+    },
+    {
+     "fr": "guide, guide",
+     "en": "guide, guide",
+     "zh": "导游；指南 / 同上（相同）"
+    },
+    {
+     "fr": "bac, bague",
+     "en": "baccalauréat; tub, ring",
+     "zh": "高中会考；盆 / 戒指"
+    },
+    {
+     "fr": "il coûte, il goûte",
+     "en": "it costs, he tastes",
+     "zh": "它值（多少钱）/ 他品尝"
+    },
+    {
+     "fr": "Quatre amis pique-niquent dans un camping à la campagne.",
+     "en": "Four friends are having a picnic at a campsite in the countryside.",
+     "zh": "四个朋友在乡下的露营地野餐。"
+    },
+    {
+     "fr": "Nous regardons en groupe un guide sur un blog.",
+     "en": "As a group, we are looking at a guide on a blog.",
+     "zh": "我们一群人一起看博客上的一篇指南。"
+    },
+    {
+     "fr": "Qui est d'accord pour goûter des gâteaux ce week-end ?",
+     "en": "Who's up for tasting some cakes this weekend?",
+     "zh": "这个周末谁愿意来尝蛋糕？"
+    },
+    {
+     "fr": "Chaque été, nous organisons des vacances agréables et peu fatigantes.",
+     "en": "Every summer we organise pleasant holidays that aren't too tiring.",
+     "zh": "每年夏天，我们都安排愉快又不太累的假期。"
+    }
+   ]
+  },
+  {
+   "title": "L'essentiel : Carl et Élisa",
+   "titleZh": "9 单元小结：Carl 和 Élisa 看科西嘉的照片",
+   "page": 140,
+   "tracks": [
+    142
+   ],
+   "segments": [
+    {
+     "fr": "Tu as des photos de tes vacances en Corse ?",
+     "en": "Do you have photos of your holiday in Corsica?",
+     "zh": "你有在科西嘉度假的照片吗？",
+     "speaker": "Carl"
+    },
+    {
+     "fr": "Oui bien sûr. Regarde, là, c'est Calvi.",
+     "en": "Yes, of course. Look, there, that's Calvi.",
+     "zh": "当然有。你看，这是 Calvi。",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Tu vois la mer et la plage.",
+     "en": "You can see the sea and the beach.",
+     "zh": "你能看到大海和海滩。",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Tu es allée à la plage ?",
+     "en": "Did you go to the beach?",
+     "zh": "你去海滩了吗？",
+     "speaker": "Carl"
+    },
+    {
+     "fr": "Oui ! Je suis restée une semaine à Calvi et je suis allée à la plage tous les jours.",
+     "en": "Yes! I stayed in Calvi for a week and I went to the beach every day.",
+     "zh": "去了！我在 Calvi 待了一个星期，每天都去海滩。",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "C'était super !",
+     "en": "It was great!",
+     "zh": "太棒了！",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Et là, c'est où ?",
+     "en": "And there, where's that?",
+     "zh": "那这张呢，是在哪儿？",
+     "speaker": "Carl"
+    },
+    {
+     "fr": "Ben, après Calvi, je suis allée à la montagne avec des amis.",
+     "en": "Well, after Calvi, I went to the mountains with some friends.",
+     "zh": "嗯，离开 Calvi 以后，我和朋友们去了山里。",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Elles sont belles les montagnes corses !",
+     "en": "The Corsican mountains are beautiful!",
+     "zh": "科西嘉的山真美！",
+     "speaker": "Carl"
+    },
+    {
+     "fr": "Oui ! Et regarde, là, c'est le lac de Nino.",
+     "en": "Yes! And look, there, that's Lake Nino.",
+     "zh": "是啊！你看，这是 Nino 湖。",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Et on voit aussi une petite rivière.",
+     "en": "And you can also see a little river.",
+     "zh": "还能看到一条小河。",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Ah oui ! C'est magnifique !",
+     "en": "Oh yes! It's beautiful!",
+     "zh": "真的！太美了！",
+     "speaker": "Carl"
+    },
+    {
+     "fr": "Et regarde ces photos !",
+     "en": "And look at these photos!",
+     "zh": "再看看这些照片！",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Avec mes amis, nous avons loué une ferme près d'Ajaccio.",
+     "en": "With my friends, we rented a farm near Ajaccio.",
+     "zh": "我和朋友们在 Ajaccio 附近租了一个农场。",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Oh, les champs, les arbres, les vaches…",
+     "en": "Oh, the fields, the trees, the cows…",
+     "zh": "哦，田野、树木、奶牛……",
+     "speaker": "Carl"
+    },
+    {
+     "fr": "C'est vraiment la campagne !",
+     "en": "It's really the countryside!",
+     "zh": "真是地道的乡村啊！",
+     "speaker": "Carl"
+    },
+    {
+     "fr": "Mais vous avez fait une randonnée à cheval ?",
+     "en": "But did you go horse riding?",
+     "zh": "咦，你们还骑马郊游了？",
+     "speaker": "Carl"
+    },
+    {
+     "fr": "Oui, c'était génial !",
+     "en": "Yes, it was great!",
+     "zh": "是啊，特别棒！",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Il ne faisait pas très beau mais c'était agréable.",
+     "en": "The weather wasn't very nice, but it was pleasant.",
+     "zh": "天气不太好，但很惬意。",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Et toi, qu'est-ce que tu as fait ?",
+     "en": "And you, what did you do?",
+     "zh": "你呢，你做了什么？",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Je suis parti en Grèce mais je vais peut-être aller en Corse l'année prochaine.",
+     "en": "I went to Greece, but I might go to Corsica next year.",
+     "zh": "我去了希腊，不过明年我也许会去科西嘉。",
+     "speaker": "Carl"
+    },
+    {
+     "fr": "Oui, c'est vraiment sympa la Corse !",
+     "en": "Yes, Corsica is really nice!",
+     "zh": "好啊，科西嘉真的很不错！",
+     "speaker": "Élisa"
+    },
+    {
+     "fr": "Il y a la mer, la montagne et la campagne.",
+     "en": "There's the sea, the mountains and the countryside.",
+     "zh": "有海，有山，还有乡村。",
+     "speaker": "Élisa"
+    }
+   ]
+  },
+  {
+   "title": "Vie pratique : voyager",
+   "titleZh": "9 生活实用：火车站广播",
+   "page": 142,
+   "tracks": [
+    143
+   ],
+   "segments": [
+    {
+     "fr": "Voie 1, le TGV n° 3635 à destination de Paris-Montparnasse va partir.",
+     "en": "Platform 1, TGV number 3635 to Paris-Montparnasse is about to depart.",
+     "zh": "1 号站台，开往巴黎蒙帕纳斯的 3635 次 TGV 即将发车。"
+    },
+    {
+     "fr": "Prenez garde à la fermeture automatique des portes.",
+     "en": "Mind the automatic closing of the doors.",
+     "zh": "请注意车门将自动关闭。"
+    },
+    {
+     "fr": "Attention au départ.",
+     "en": "Stand clear, the train is departing.",
+     "zh": "列车即将开动，请注意。"
+    }
+   ]
+  }
+ ],
+ "words": [
+  {
+   "word": "les vacances (f.)",
+   "ipa": "/le va.kɑ̃s/",
+   "zh": "假期（总用复数）：partir en vacances",
+   "en": "holidays"
+  },
+  {
+   "word": "la campagne",
+   "ipa": "/la kɑ̃.paɲ/",
+   "zh": "乡村：à la campagne",
+   "en": "the countryside",
+   "vocabTrack": 132
+  },
+  {
+   "word": "l'île (f.)",
+   "ipa": "/lil/",
+   "zh": "岛",
+   "en": "island",
+   "vocabTrack": 132
+  },
+  {
+   "word": "la mer",
+   "ipa": "/la mɛʁ/",
+   "zh": "大海：à la mer",
+   "en": "the sea",
+   "vocabTrack": 132
+  },
+  {
+   "word": "la montagne",
+   "ipa": "/la mɔ̃.taɲ/",
+   "zh": "山：à la montagne",
+   "en": "the mountains",
+   "vocabTrack": 132
+  },
+  {
+   "word": "le village",
+   "ipa": "/lə vi.laʒ/",
+   "zh": "村庄",
+   "en": "village",
+   "vocabTrack": 132
+  },
+  {
+   "word": "le camping",
+   "ipa": "/lə kɑ̃.piŋ/",
+   "zh": "露营；露营地",
+   "en": "camping; campsite",
+   "vocabTrack": 132
+  },
+  {
+   "word": "la chambre d'hôtes",
+   "ipa": "/la ʃɑ̃bʁ dot/",
+   "zh": "民宿（住在房东家的客房）",
+   "en": "guest room, B&B",
+   "vocabTrack": 132
+  },
+  {
+   "word": "l'échange (m.) d'appartements / de maisons",
+   "ipa": "/le.ʃɑ̃ʒ da.paʁ.tə.mɑ̃ / də mɛ.zɔ̃/",
+   "zh": "交换公寓 / 房屋",
+   "en": "flat / house swap",
+   "vocabTrack": 132
+  },
+  {
+   "word": "la ferme",
+   "ipa": "/la fɛʁm/",
+   "zh": "农场",
+   "en": "farm",
+   "vocabTrack": 132
+  },
+  {
+   "word": "l'hôtel (m.)",
+   "ipa": "/lo.tɛl/",
+   "zh": "酒店",
+   "en": "hotel",
+   "vocabTrack": 132
+  },
+  {
+   "word": "la location",
+   "ipa": "/la lɔ.ka.sjɔ̃/",
+   "zh": "租赁；出租的度假房",
+   "en": "rental",
+   "vocabTrack": 132
+  },
+  {
+   "word": "la tente",
+   "ipa": "/la tɑ̃t/",
+   "zh": "帐篷",
+   "en": "tent",
+   "vocabTrack": 132
+  },
+  {
+   "word": "l'avion (m.)",
+   "ipa": "/la.vjɔ̃/",
+   "zh": "飞机：prendre l'avion",
+   "en": "plane",
+   "vocabTrack": 132
+  },
+  {
+   "word": "l'aéroport (m.)",
+   "ipa": "/la.e.ʁɔ.pɔʁ/",
+   "zh": "机场：à l'aéroport",
+   "en": "airport",
+   "vocabTrack": 132
+  },
+  {
+   "word": "le van",
+   "ipa": "/lə van/",
+   "zh": "房车；面包车",
+   "en": "van",
+   "vocabTrack": 132
+  },
+  {
+   "word": "l'arrivée (f.)",
+   "ipa": "/la.ʁi.ve/",
+   "zh": "到达；入住",
+   "en": "arrival",
+   "vocabTrack": 132
+  },
+  {
+   "word": "le départ",
+   "ipa": "/lə de.paʁ/",
+   "zh": "出发；退房",
+   "en": "departure",
+   "vocabTrack": 132
+  },
+  {
+   "word": "la chambre (simple / double / familiale)",
+   "ipa": "/la ʃɑ̃bʁ sɛ̃pl / dubl / fa.mi.ljal/",
+   "zh": "房间（单人 / 双人 / 家庭房）",
+   "en": "room (single / double / family)",
+   "vocabTrack": 132
+  },
+  {
+   "word": "le lit simple / double",
+   "ipa": "/lə li sɛ̃pl / dubl/",
+   "zh": "单人床 / 双人床",
+   "en": "single / double bed",
+   "vocabTrack": 132
+  },
+  {
+   "word": "le lit bébé",
+   "ipa": "/lə li be.be/",
+   "zh": "婴儿床",
+   "en": "cot",
+   "vocabTrack": 132
+  },
+  {
+   "word": "le parking",
+   "ipa": "/lə paʁ.kiŋ/",
+   "zh": "停车场",
+   "en": "car park",
+   "vocabTrack": 132
+  },
+  {
+   "word": "le petit déjeuner compris",
+   "ipa": "/lə pə.ti de.ʒœ.ne kɔ̃.pʁi/",
+   "zh": "含早餐",
+   "en": "breakfast included",
+   "vocabTrack": 132
+  },
+  {
+   "word": "les animaux acceptés",
+   "ipa": "/le.z‿a.ni.mo ak.sɛp.te/",
+   "zh": "可携带动物",
+   "en": "pets allowed",
+   "vocabTrack": 132
+  },
+  {
+   "word": "réserver une chambre",
+   "ipa": "/ʁe.zɛʁ.ve yn ʃɑ̃bʁ/",
+   "zh": "订房间",
+   "en": "to book a room",
+   "vocabTrack": 132
+  },
+  {
+   "word": "se baigner",
+   "ipa": "/sə bɛ.ɲe/",
+   "zh": "下水游泳；泡水",
+   "en": "to bathe, to go for a swim",
+   "vocabTrack": 132
+  },
+  {
+   "word": "bronzer",
+   "ipa": "/bʁɔ̃.ze/",
+   "zh": "晒太阳；晒黑",
+   "en": "to sunbathe, to tan",
+   "vocabTrack": 132
+  },
+  {
+   "word": "faire de la randonnée",
+   "ipa": "/fɛʁ də la ʁɑ̃.dɔ.ne/",
+   "zh": "徒步",
+   "en": "to go hiking",
+   "vocabTrack": 132
+  },
+  {
+   "word": "faire du surf",
+   "ipa": "/fɛʁ dy sœʁf/",
+   "zh": "冲浪",
+   "en": "to surf",
+   "vocabTrack": 132
+  },
+  {
+   "word": "goûter la cuisine locale",
+   "ipa": "/ɡu.te la kɥi.zin lɔ.kal/",
+   "zh": "品尝当地菜",
+   "en": "to taste the local food",
+   "vocabTrack": 132
+  },
+  {
+   "word": "prendre des photos",
+   "ipa": "/pʁɑ̃dʁ de fɔ.to/",
+   "zh": "拍照",
+   "en": "to take photos",
+   "vocabTrack": 132
+  },
+  {
+   "word": "visiter un musée / un village (traditionnel)",
+   "ipa": "/vi.zi.te œ̃ my.ze / œ̃ vi.laʒ tʁa.di.sjɔ.nɛl/",
+   "zh": "参观博物馆 / （传统）村庄",
+   "en": "to visit a museum / a (traditional) village",
+   "vocabTrack": 132
+  },
+  {
+   "word": "le transport",
+   "ipa": "/lə tʁɑ̃s.pɔʁ/",
+   "zh": "交通",
+   "en": "transport"
+  },
+  {
+   "word": "l'hébergement (m.)",
+   "ipa": "/le.bɛʁ.ʒə.mɑ̃/",
+   "zh": "住宿",
+   "en": "accommodation"
+  },
+  {
+   "word": "le vélo",
+   "ipa": "/lə ve.lo/",
+   "zh": "自行车：à vélo",
+   "en": "bike"
+  },
+  {
+   "word": "louer",
+   "ipa": "/lwe/",
+   "zh": "租；出租",
+   "en": "to rent"
+  },
+  {
+   "word": "coûter",
+   "ipa": "/ku.te/",
+   "zh": "值（多少钱）：Combien ça coûte ?",
+   "en": "to cost"
+  },
+  {
+   "word": "la nuit",
+   "ipa": "/la nɥi/",
+   "zh": "夜晚；（住宿的）一晚",
+   "en": "night"
+  },
+  {
+   "word": "la vue",
+   "ipa": "/la vy/",
+   "zh": "景观：vue sur la mer 海景",
+   "en": "view"
+  },
+  {
+   "word": "l'enfant (m./f.)",
+   "ipa": "/lɑ̃.fɑ̃/",
+   "zh": "孩子",
+   "en": "child"
+  },
+  {
+   "word": "la région",
+   "ipa": "/la ʁe.ʒjɔ̃/",
+   "zh": "地区；大区",
+   "en": "region"
+  },
+  {
+   "word": "à l'étranger",
+   "ipa": "/a le.tʁɑ̃.ʒe/",
+   "zh": "在国外；去国外",
+   "en": "abroad"
+  },
+  {
+   "word": "plus … que",
+   "ipa": "/ply … kə/",
+   "zh": "比…更…：plus confortable que",
+   "en": "more … than"
+  },
+  {
+   "word": "moins … que",
+   "ipa": "/mwɛ̃ … kə/",
+   "zh": "不如…；比…更不…：moins cher que",
+   "en": "less … than"
+  },
+  {
+   "word": "aussi … que",
+   "ipa": "/o.si … kə/",
+   "zh": "和…一样…：aussi pratique que",
+   "en": "as … as"
+  },
+  {
+   "word": "meilleur / meilleure",
+   "ipa": "/mɛ.jœʁ/",
+   "zh": "更好的（bon 的比较级）",
+   "en": "better"
+  },
+  {
+   "word": "cher / chère",
+   "ipa": "/ʃɛʁ/",
+   "zh": "贵的；亲爱的（信的开头：Cher Mehdi）",
+   "en": "expensive; dear"
+  },
+  {
+   "word": "confortable",
+   "ipa": "/kɔ̃.fɔʁ.tabl/",
+   "zh": "舒适的",
+   "en": "comfortable"
+  },
+  {
+   "word": "pratique",
+   "ipa": "/pʁa.tik/",
+   "zh": "方便的；实用的",
+   "en": "practical, convenient"
+  },
+  {
+   "word": "écologique",
+   "ipa": "/e.kɔ.lɔ.ʒik/",
+   "zh": "环保的",
+   "en": "eco-friendly"
+  },
+  {
+   "word": "gratuit / gratuite",
+   "ipa": "/ɡʁa.tɥi/ /ɡʁa.tɥit/",
+   "zh": "免费的",
+   "en": "free (of charge)"
+  },
+  {
+   "word": "partir",
+   "ipa": "/paʁ.tiʁ/",
+   "zh": "出发；离开（je suis parti(e)）",
+   "en": "to leave, to go away"
+  },
+  {
+   "word": "arriver",
+   "ipa": "/a.ʁi.ve/",
+   "zh": "到达；arriver de 从…来",
+   "en": "to arrive"
+  },
+  {
+   "word": "venir",
+   "ipa": "/və.niʁ/",
+   "zh": "来；venir de 来自",
+   "en": "to come"
+  },
+  {
+   "word": "revenir",
+   "ipa": "/ʁə.və.niʁ/",
+   "zh": "回来（je reviens du Danemark）",
+   "en": "to come back"
+  },
+  {
+   "word": "rentrer",
+   "ipa": "/ʁɑ̃.tʁe/",
+   "zh": "回家；回来（je suis rentré(e)）",
+   "en": "to return, to go home"
+  },
+  {
+   "word": "de, d', du, des",
+   "ipa": "/də d dy de/",
+   "zh": "从；来自（de + 城市/阴性国家，du + 阳性国家，des + 复数国家，d' + 元音）",
+   "en": "from (before cities and countries)"
+  },
+  {
+   "word": "génial / géniale",
+   "ipa": "/ʒe.njal/",
+   "zh": "很棒的",
+   "en": "great"
+  },
+  {
+   "word": "magnifique",
+   "ipa": "/ma.ɲi.fik/",
+   "zh": "极美的；壮丽的",
+   "en": "magnificent, beautiful"
+  },
+  {
+   "word": "gentil / gentille",
+   "ipa": "/ʒɑ̃.ti/ /ʒɑ̃.tij/",
+   "zh": "友善的；和气的",
+   "en": "kind, nice"
+  },
+  {
+   "word": "sympa",
+   "ipa": "/sɛ̃.pa/",
+   "zh": "不错的；讨人喜欢的（口语）",
+   "en": "nice (informal)"
+  },
+  {
+   "word": "animé / animée",
+   "ipa": "/a.ni.me/",
+   "zh": "热闹的",
+   "en": "lively"
+  },
+  {
+   "word": "les gens (m.)",
+   "ipa": "/le ʒɑ̃/",
+   "zh": "人们",
+   "en": "people"
+  },
+  {
+   "word": "le paysage",
+   "ipa": "/lə pe.i.zaʒ/",
+   "zh": "风景",
+   "en": "landscape"
+  },
+  {
+   "word": "le peintre",
+   "ipa": "/lə pɛ̃tʁ/",
+   "zh": "画家",
+   "en": "painter"
+  },
+  {
+   "word": "le tableau",
+   "ipa": "/lə ta.blo/",
+   "zh": "画；画作",
+   "en": "painting"
+  },
+  {
+   "word": "joli / jolie",
+   "ipa": "/ʒɔ.li/",
+   "zh": "漂亮的",
+   "en": "pretty"
+  },
+  {
+   "word": "beau / belle",
+   "ipa": "/bo/ /bɛl/",
+   "zh": "美的；il fait beau 天气好",
+   "en": "beautiful"
+  },
+  {
+   "word": "agréable",
+   "ipa": "/a.ɡʁe.abl/",
+   "zh": "宜人的；令人愉快的",
+   "en": "pleasant"
+  },
+  {
+   "word": "se promener",
+   "ipa": "/sə pʁɔ.mə.ne/",
+   "zh": "散步",
+   "en": "to go for a walk"
+  },
+  {
+   "word": "le champ",
+   "ipa": "/lə ʃɑ̃/",
+   "zh": "田野",
+   "en": "field",
+   "vocabTrack": 138
+  },
+  {
+   "word": "le chemin",
+   "ipa": "/lə ʃə.mɛ̃/",
+   "zh": "小路",
+   "en": "path",
+   "vocabTrack": 138
+  },
+  {
+   "word": "la forêt",
+   "ipa": "/la fɔ.ʁɛ/",
+   "zh": "森林",
+   "en": "forest",
+   "vocabTrack": 138
+  },
+  {
+   "word": "le lac",
+   "ipa": "/lə lak/",
+   "zh": "湖",
+   "en": "lake",
+   "vocabTrack": 138
+  },
+  {
+   "word": "la plage",
+   "ipa": "/la plaʒ/",
+   "zh": "海滩",
+   "en": "beach",
+   "vocabTrack": 138
+  },
+  {
+   "word": "la rivière",
+   "ipa": "/la ʁi.vjɛʁ/",
+   "zh": "河",
+   "en": "river",
+   "vocabTrack": 138
+  },
+  {
+   "word": "l'arbre (m.)",
+   "ipa": "/laʁbʁ/",
+   "zh": "树",
+   "en": "tree",
+   "vocabTrack": 138
+  },
+  {
+   "word": "la fleur",
+   "ipa": "/la flœʁ/",
+   "zh": "花",
+   "en": "flower",
+   "vocabTrack": 138
+  },
+  {
+   "word": "l'herbe (f.)",
+   "ipa": "/lɛʁb/",
+   "zh": "草",
+   "en": "grass",
+   "vocabTrack": 138
+  },
+  {
+   "word": "la plante",
+   "ipa": "/la plɑ̃t/",
+   "zh": "植物",
+   "en": "plant",
+   "vocabTrack": 138
+  },
+  {
+   "word": "faire du bateau",
+   "ipa": "/fɛʁ dy ba.to/",
+   "zh": "划船；乘船游玩",
+   "en": "to go boating",
+   "vocabTrack": 138
+  },
+  {
+   "word": "faire de la plongée",
+   "ipa": "/fɛʁ də la plɔ̃.ʒe/",
+   "zh": "潜水",
+   "en": "to go diving",
+   "vocabTrack": 138
+  },
+  {
+   "word": "pique-niquer",
+   "ipa": "/pik.ni.ke/",
+   "zh": "野餐",
+   "en": "to have a picnic",
+   "vocabTrack": 138
+  },
+  {
+   "word": "le canard",
+   "ipa": "/lə ka.naʁ/",
+   "zh": "鸭子",
+   "en": "duck",
+   "vocabTrack": 138
+  },
+  {
+   "word": "le chat",
+   "ipa": "/lə ʃa/",
+   "zh": "猫",
+   "en": "cat",
+   "vocabTrack": 138
+  },
+  {
+   "word": "le cheval",
+   "ipa": "/lə ʃə.val/",
+   "zh": "马（复数 les chevaux）",
+   "en": "horse",
+   "vocabTrack": 138
+  },
+  {
+   "word": "le chien",
+   "ipa": "/lə ʃjɛ̃/",
+   "zh": "狗",
+   "en": "dog",
+   "vocabTrack": 138
+  },
+  {
+   "word": "le lapin",
+   "ipa": "/lə la.pɛ̃/",
+   "zh": "兔子",
+   "en": "rabbit",
+   "vocabTrack": 138
+  },
+  {
+   "word": "l'oiseau (m.)",
+   "ipa": "/lwa.zo/",
+   "zh": "鸟",
+   "en": "bird",
+   "vocabTrack": 138
+  },
+  {
+   "word": "le poisson",
+   "ipa": "/lə pwa.sɔ̃/",
+   "zh": "鱼",
+   "en": "fish",
+   "vocabTrack": 138
+  },
+  {
+   "word": "la poule",
+   "ipa": "/la pul/",
+   "zh": "母鸡",
+   "en": "hen",
+   "vocabTrack": 138
+  },
+  {
+   "word": "la vache",
+   "ipa": "/la vaʃ/",
+   "zh": "奶牛",
+   "en": "cow",
+   "vocabTrack": 138
+  },
+  {
+   "word": "aller",
+   "ipa": "/a.le/",
+   "zh": "去（复合过去时用 être：je suis allé(e)）",
+   "en": "to go"
+  },
+  {
+   "word": "retourner",
+   "ipa": "/ʁə.tuʁ.ne/",
+   "zh": "返回；再去（il est retourné）",
+   "en": "to go back"
+  },
+  {
+   "word": "sortir",
+   "ipa": "/sɔʁ.tiʁ/",
+   "zh": "出去（il est sorti）",
+   "en": "to go out"
+  },
+  {
+   "word": "nager",
+   "ipa": "/na.ʒe/",
+   "zh": "游泳",
+   "en": "to swim"
+  },
+  {
+   "word": "préférer",
+   "ipa": "/pʁe.fe.ʁe/",
+   "zh": "更喜欢：Je préfère la mer.",
+   "en": "to prefer"
+  },
+  {
+   "word": "aimer mieux",
+   "ipa": "/e.me mjø/",
+   "zh": "更喜欢：J'aime mieux bronzer.",
+   "en": "to like better, to prefer"
+  },
+  {
+   "word": "raconter",
+   "ipa": "/ʁa.kɔ̃.te/",
+   "zh": "讲述：Raconte !",
+   "en": "to tell (a story)"
+  },
+  {
+   "word": "c'était",
+   "ipa": "/se.tɛ/",
+   "zh": "（过去）那是；当时很…（c'est 的未完成过去时）",
+   "en": "it was"
+  },
+  {
+   "word": "il y avait",
+   "ipa": "/i.l‿j‿a.vɛ/",
+   "zh": "（过去）有（il y a 的未完成过去时）",
+   "en": "there was / there were"
+  },
+  {
+   "word": "il faisait",
+   "ipa": "/il fə.zɛ/",
+   "zh": "（过去）天气…（il fait 的未完成过去时）：il faisait beau",
+   "en": "it was (weather)"
+  },
+  {
+   "word": "le nuage",
+   "ipa": "/lə nɥaʒ/",
+   "zh": "云",
+   "en": "cloud"
+  },
+  {
+   "word": "hier",
+   "ipa": "/jɛʁ/",
+   "zh": "昨天",
+   "en": "yesterday"
+  },
+  {
+   "word": "demain",
+   "ipa": "/də.mɛ̃/",
+   "zh": "明天",
+   "en": "tomorrow"
+  },
+  {
+   "word": "la carte postale",
+   "ipa": "/la kaʁt pɔs.tal/",
+   "zh": "明信片",
+   "en": "postcard"
+  },
+  {
+   "word": "bisous",
+   "ipa": "/bi.zu/",
+   "zh": "亲亲（信末用语）",
+   "en": "kisses (to end a message)"
+  },
+  {
+   "word": "je t'embrasse",
+   "ipa": "/ʒə tɑ̃.bʁas/",
+   "zh": "拥抱你；吻你（信末用语）",
+   "en": "love (lit. I kiss you)"
+  },
+  {
+   "word": "le billet de train",
+   "ipa": "/lə bi.jɛ də tʁɛ̃/",
+   "zh": "火车票",
+   "en": "train ticket"
+  },
+  {
+   "word": "la voie",
+   "ipa": "/la vwa/",
+   "zh": "站台；轨道：voie 1",
+   "en": "platform, track"
+  }
+ ]
+}
